@@ -21,8 +21,8 @@ DESCRIPTOR = _descriptor.FileDescriptor(
   name='base_gcmessages.proto',
   package='csgo',
   syntax='proto2',
-  serialized_options=_b('H\001\220\001\000'),
-  serialized_pb=_b('\n\x15\x62\x61se_gcmessages.proto\x12\x04\x63sgo\x1a\x13steammessages.proto\"}\n\x1d\x43GCStorePurchaseInit_LineItem\x12\x13\n\x0bitem_def_id\x18\x01 \x01(\r\x12\x10\n\x08quantity\x18\x02 \x01(\r\x12\x1e\n\x16\x63ost_in_local_currency\x18\x03 \x01(\r\x12\x15\n\rpurchase_type\x18\x04 \x01(\r\"\x87\x01\n\x17\x43MsgGCStorePurchaseInit\x12\x0f\n\x07\x63ountry\x18\x01 \x01(\t\x12\x10\n\x08language\x18\x02 \x01(\x05\x12\x10\n\x08\x63urrency\x18\x03 \x01(\x05\x12\x37\n\nline_items\x18\x04 \x03(\x0b\x32#.csgo.CGCStorePurchaseInit_LineItem\"`\n\x1f\x43MsgGCStorePurchaseInitResponse\x12\x0e\n\x06result\x18\x01 \x01(\x05\x12\x0e\n\x06txn_id\x18\x02 \x01(\x04\x12\x0b\n\x03url\x18\x03 \x01(\t\x12\x10\n\x08item_ids\x18\x04 \x03(\x04\"P\n\x0e\x43SOPartyInvite\x12\x16\n\x08group_id\x18\x01 \x01(\x04\x42\x04\x80\xa6\x1d\x01\x12\x11\n\tsender_id\x18\x02 \x01(\x06\x12\x13\n\x0bsender_name\x18\x03 \x01(\t\"P\n\x0e\x43SOLobbyInvite\x12\x16\n\x08group_id\x18\x01 \x01(\x04\x42\x04\x80\xa6\x1d\x01\x12\x11\n\tsender_id\x18\x02 \x01(\x06\x12\x13\n\x0bsender_name\x18\x03 \x01(\t\"&\n\x13\x43MsgSystemBroadcast\x12\x0f\n\x07message\x18\x01 \x01(\t\"R\n\x11\x43MsgInviteToParty\x12\x10\n\x08steam_id\x18\x01 \x01(\x06\x12\x16\n\x0e\x63lient_version\x18\x02 \x01(\r\x12\x13\n\x0bteam_invite\x18\x03 \x01(\r\";\n\x15\x43MsgInvitationCreated\x12\x10\n\x08group_id\x18\x01 \x01(\x04\x12\x10\n\x08steam_id\x18\x02 \x01(\x06\"h\n\x17\x43MsgPartyInviteResponse\x12\x10\n\x08party_id\x18\x01 \x01(\x04\x12\x0e\n\x06\x61\x63\x63\x65pt\x18\x02 \x01(\x08\x12\x16\n\x0e\x63lient_version\x18\x03 \x01(\r\x12\x13\n\x0bteam_invite\x18\x04 \x01(\r\"%\n\x11\x43MsgKickFromParty\x12\x10\n\x08steam_id\x18\x01 \x01(\x06\"\x10\n\x0e\x43MsgLeaveParty\"\x15\n\x13\x43MsgServerAvailable\"*\n\x16\x43MsgLANServerAvailable\x12\x10\n\x08lobby_id\x18\x01 \x01(\x06\"\xb4\x01\n\x18\x43SOEconGameAccountClient\x12$\n\x19\x61\x64\x64itional_backpack_slots\x18\x01 \x01(\r:\x01\x30\x12\"\n\x1a\x62onus_xp_timestamp_refresh\x18\x0c \x01(\x07\x12\x1a\n\x12\x62onus_xp_usedflags\x18\r \x01(\r\x12\x16\n\x0e\x65levated_state\x18\x0e \x01(\r\x12\x1a\n\x12\x65levated_timestamp\x18\x0f \x01(\r\"r\n\x18\x43SOItemCriteriaCondition\x12\n\n\x02op\x18\x01 \x01(\x05\x12\r\n\x05\x66ield\x18\x02 \x01(\t\x12\x10\n\x08required\x18\x03 \x01(\x08\x12\x13\n\x0b\x66loat_value\x18\x04 \x01(\x02\x12\x14\n\x0cstring_value\x18\x05 \x01(\t\"\xb6\x02\n\x0f\x43SOItemCriteria\x12\x12\n\nitem_level\x18\x01 \x01(\r\x12\x14\n\x0citem_quality\x18\x02 \x01(\x05\x12\x16\n\x0eitem_level_set\x18\x03 \x01(\x08\x12\x18\n\x10item_quality_set\x18\x04 \x01(\x08\x12\x19\n\x11initial_inventory\x18\x05 \x01(\r\x12\x18\n\x10initial_quantity\x18\x06 \x01(\r\x12\x1b\n\x13ignore_enabled_flag\x18\x08 \x01(\x08\x12\x32\n\nconditions\x18\t \x03(\x0b\x32\x1e.csgo.CSOItemCriteriaCondition\x12\x13\n\x0bitem_rarity\x18\n \x01(\x05\x12\x17\n\x0fitem_rarity_set\x18\x0b \x01(\x08\x12\x13\n\x0brecent_only\x18\x0c \x01(\x08\"\xdf\x03\n\rCSOItemRecipe\x12\x11\n\tdef_index\x18\x01 \x01(\r\x12\x0c\n\x04name\x18\x02 \x01(\t\x12\x0b\n\x03n_a\x18\x03 \x01(\t\x12\x13\n\x0b\x64\x65sc_inputs\x18\x04 \x01(\t\x12\x14\n\x0c\x64\x65sc_outputs\x18\x05 \x01(\t\x12\x0c\n\x04\x64i_a\x18\x06 \x01(\t\x12\x0c\n\x04\x64i_b\x18\x07 \x01(\t\x12\x0c\n\x04\x64i_c\x18\x08 \x01(\t\x12\x0c\n\x04\x64o_a\x18\t \x01(\t\x12\x0c\n\x04\x64o_b\x18\n \x01(\t\x12\x0c\n\x04\x64o_c\x18\x0b \x01(\t\x12\x1f\n\x17requires_all_same_class\x18\x0c \x01(\x08\x12\x1e\n\x16requires_all_same_slot\x18\r \x01(\x08\x12\x1e\n\x16\x63lass_usage_for_output\x18\x0e \x01(\x05\x12\x1d\n\x15slot_usage_for_output\x18\x0f \x01(\x05\x12\x16\n\x0eset_for_output\x18\x10 \x01(\x05\x12\x33\n\x14input_items_criteria\x18\x14 \x03(\x0b\x32\x15.csgo.CSOItemCriteria\x12\x34\n\x15output_items_criteria\x18\x15 \x03(\x0b\x32\x15.csgo.CSOItemCriteria\x12\x1e\n\x16input_item_dupe_counts\x18\x16 \x03(\r\"R\n\x15\x43MsgDevNewItemRequest\x12\x10\n\x08receiver\x18\x01 \x01(\x06\x12\'\n\x08\x63riteria\x18\x02 \x01(\x0b\x32\x15.csgo.CSOItemCriteria\"\x8c\x01\n\x1f\x43MsgIncrementKillCountAttribute\x12\x19\n\x11killer_account_id\x18\x01 \x01(\x07\x12\x19\n\x11victim_account_id\x18\x02 \x01(\x07\x12\x0f\n\x07item_id\x18\x03 \x01(\x04\x12\x12\n\nevent_type\x18\x04 \x01(\r\x12\x0e\n\x06\x61mount\x18\x05 \x01(\r\"\x86\x01\n\x10\x43MsgApplySticker\x12\x17\n\x0fsticker_item_id\x18\x01 \x01(\x04\x12\x14\n\x0citem_item_id\x18\x02 \x01(\x04\x12\x14\n\x0csticker_slot\x18\x03 \x01(\r\x12\x17\n\x0f\x62\x61seitem_defidx\x18\x04 \x01(\r\x12\x14\n\x0csticker_wear\x18\x05 \x01(\x02\"S\n\x17\x43MsgModifyItemAttribute\x12\x0f\n\x07item_id\x18\x01 \x01(\x04\x12\x13\n\x0b\x61ttr_defidx\x18\x02 \x01(\r\x12\x12\n\nattr_value\x18\x03 \x01(\r\"]\n\x15\x43MsgApplyStatTrakSwap\x12\x14\n\x0ctool_item_id\x18\x01 \x01(\x04\x12\x16\n\x0eitem_1_item_id\x18\x02 \x01(\x04\x12\x16\n\x0eitem_2_item_id\x18\x03 \x01(\x04\"J\n\x14\x43MsgApplyStrangePart\x12\x1c\n\x14strange_part_item_id\x18\x01 \x01(\x04\x12\x14\n\x0citem_item_id\x18\x02 \x01(\x04\"K\n\x17\x43MsgApplyPennantUpgrade\x12\x17\n\x0fupgrade_item_id\x18\x01 \x01(\x04\x12\x17\n\x0fpennant_item_id\x18\x02 \x01(\x04\"C\n\x13\x43MsgApplyEggEssence\x12\x17\n\x0f\x65ssence_item_id\x18\x01 \x01(\x04\x12\x13\n\x0b\x65gg_item_id\x18\x02 \x01(\x04\"M\n\x14\x43SOEconItemAttribute\x12\x11\n\tdef_index\x18\x01 \x01(\r\x12\r\n\x05value\x18\x02 \x01(\r\x12\x13\n\x0bvalue_bytes\x18\x03 \x01(\x0c\":\n\x13\x43SOEconItemEquipped\x12\x11\n\tnew_class\x18\x01 \x01(\r\x12\x10\n\x08new_slot\x18\x02 \x01(\r\"\xae\x03\n\x0b\x43SOEconItem\x12\n\n\x02id\x18\x01 \x01(\x04\x12\x12\n\naccount_id\x18\x02 \x01(\r\x12\x11\n\tinventory\x18\x03 \x01(\r\x12\x11\n\tdef_index\x18\x04 \x01(\r\x12\x10\n\x08quantity\x18\x05 \x01(\r\x12\r\n\x05level\x18\x06 \x01(\r\x12\x0f\n\x07quality\x18\x07 \x01(\r\x12\x10\n\x05\x66lags\x18\x08 \x01(\r:\x01\x30\x12\x0e\n\x06origin\x18\t \x01(\r\x12\x13\n\x0b\x63ustom_name\x18\n \x01(\t\x12\x13\n\x0b\x63ustom_desc\x18\x0b \x01(\t\x12-\n\tattribute\x18\x0c \x03(\x0b\x32\x1a.csgo.CSOEconItemAttribute\x12(\n\rinterior_item\x18\r \x01(\x0b\x32\x11.csgo.CSOEconItem\x12\x15\n\x06in_use\x18\x0e \x01(\x08:\x05\x66\x61lse\x12\x10\n\x05style\x18\x0f \x01(\r:\x01\x30\x12\x16\n\x0boriginal_id\x18\x10 \x01(\x04:\x01\x30\x12\x31\n\x0e\x65quipped_state\x18\x12 \x03(\x0b\x32\x19.csgo.CSOEconItemEquipped\x12\x0e\n\x06rarity\x18\x13 \x01(\r\"a\n\x1b\x43MsgAdjustItemEquippedState\x12\x0f\n\x07item_id\x18\x01 \x01(\x04\x12\x11\n\tnew_class\x18\x02 \x01(\r\x12\x10\n\x08new_slot\x18\x03 \x01(\r\x12\x0c\n\x04swap\x18\x04 \x01(\x08\"^\n CMsgAdjustItemEquippedStateMulti\x12\x10\n\x08t_equips\x18\x01 \x03(\x04\x12\x11\n\tct_equips\x18\x02 \x03(\x04\x12\x15\n\rnoteam_equips\x18\x03 \x03(\x04\"\"\n\rCMsgSortItems\x12\x11\n\tsort_type\x18\x01 \x01(\r\"^\n\x10\x43SOEconClaimCode\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x11\n\tcode_type\x18\x02 \x01(\r\x12\x15\n\rtime_acquired\x18\x03 \x01(\r\x12\x0c\n\x04\x63ode\x18\x04 \x01(\t\"E\n\x14\x43MsgStoreGetUserData\x12\x1b\n\x13price_sheet_version\x18\x01 \x01(\x07\x12\x10\n\x08\x63urrency\x18\x02 \x01(\x05\"\x99\x01\n\x1c\x43MsgStoreGetUserDataResponse\x12\x0e\n\x06result\x18\x01 \x01(\x05\x12\x1b\n\x13\x63urrency_deprecated\x18\x02 \x01(\x05\x12\x1a\n\x12\x63ountry_deprecated\x18\x03 \x01(\t\x12\x1b\n\x13price_sheet_version\x18\x04 \x01(\x07\x12\x13\n\x0bprice_sheet\x18\x08 \x01(\x0c\"\x86\x01\n\x14\x43MsgUpdateItemSchema\x12\x12\n\nitems_game\x18\x01 \x01(\x0c\x12\x1b\n\x13item_schema_version\x18\x02 \x01(\x07\x12%\n\x1ditems_game_url_DEPRECATED2013\x18\x03 \x01(\t\x12\x16\n\x0eitems_game_url\x18\x04 \x01(\t\"!\n\x0b\x43MsgGCError\x12\x12\n\nerror_text\x18\x01 \x01(\t\"\x1d\n\x1b\x43MsgRequestInventoryRefresh\".\n\x0f\x43MsgConVarValue\x12\x0c\n\x04name\x18\x01 \x01(\t\x12\r\n\x05value\x18\x02 \x01(\t\">\n\x14\x43MsgReplicateConVars\x12&\n\x07\x63onvars\x18\x01 \x03(\x0b\x32\x15.csgo.CMsgConVarValue\"\x8e\x01\n\x0b\x43MsgUseItem\x12\x0f\n\x07item_id\x18\x01 \x01(\x04\x12\x17\n\x0ftarget_steam_id\x18\x02 \x01(\x06\x12\x1f\n\x17gift__potential_targets\x18\x03 \x03(\r\x12\x18\n\x10\x64uel__class_lock\x18\x04 \x01(\r\x12\x1a\n\x12initiator_steam_id\x18\x05 \x01(\x06\"d\n\x1b\x43MsgReplayUploadedToYouTube\x12\x13\n\x0byoutube_url\x18\x01 \x01(\t\x12\x1c\n\x14youtube_account_name\x18\x02 \x01(\t\x12\x12\n\nsession_id\x18\x03 \x01(\x04\".\n\x17\x43MsgConsumableExhausted\x12\x13\n\x0bitem_def_id\x18\x01 \x01(\x05\"\x9e\x01\n CMsgItemAcknowledged__DEPRECATED\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x11\n\tinventory\x18\x02 \x01(\r\x12\x11\n\tdef_index\x18\x03 \x01(\r\x12\x0f\n\x07quality\x18\x04 \x01(\r\x12\x0e\n\x06rarity\x18\x05 \x01(\r\x12\x0e\n\x06origin\x18\x06 \x01(\r\x12\x0f\n\x07item_id\x18\x07 \x01(\x04\"\xa2\x01\n\x14\x43MsgSetItemPositions\x12?\n\x0eitem_positions\x18\x01 \x03(\x0b\x32\'.csgo.CMsgSetItemPositions.ItemPosition\x1aI\n\x0cItemPosition\x12\x16\n\x0elegacy_item_id\x18\x01 \x01(\r\x12\x10\n\x08position\x18\x02 \x01(\r\x12\x0f\n\x07item_id\x18\x03 \x01(\x04\"\xb8\x01\n\x11\x43MsgGCReportAbuse\x12\x17\n\x0ftarget_steam_id\x18\x01 \x01(\x06\x12\x13\n\x0b\x64\x65scription\x18\x04 \x01(\t\x12\x0b\n\x03gid\x18\x05 \x01(\x04\x12\x12\n\nabuse_type\x18\x02 \x01(\r\x12\x14\n\x0c\x63ontent_type\x18\x03 \x01(\r\x12\x1d\n\x15target_game_server_ip\x18\x06 \x01(\x07\x12\x1f\n\x17target_game_server_port\x18\x07 \x01(\r\"[\n\x19\x43MsgGCReportAbuseResponse\x12\x17\n\x0ftarget_steam_id\x18\x01 \x01(\x06\x12\x0e\n\x06result\x18\x02 \x01(\r\x12\x15\n\rerror_message\x18\x03 \x01(\t\"f\n\x1a\x43MsgGCNameItemNotification\x12\x16\n\x0eplayer_steamid\x18\x01 \x01(\x06\x12\x16\n\x0eitem_def_index\x18\x02 \x01(\r\x12\x18\n\x10item_name_custom\x18\x03 \x01(\t\"\xb6\x01\n\x1f\x43MsgGCClientDisplayNotification\x12+\n#notification_title_localization_key\x18\x01 \x01(\t\x12*\n\"notification_body_localization_key\x18\x02 \x01(\t\x12\x1b\n\x13\x62ody_substring_keys\x18\x03 \x03(\t\x12\x1d\n\x15\x62ody_substring_values\x18\x04 \x03(\t\"1\n\x17\x43MsgGCShowItemsPickedUp\x12\x16\n\x0eplayer_steamid\x18\x01 \x01(\x06\"|\n CMsgGCIncrementKillCountResponse\x12\x1f\n\x11killer_account_id\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x11\n\tnum_kills\x18\x02 \x01(\r\x12\x10\n\x08item_def\x18\x03 \x01(\r\x12\x12\n\nlevel_type\x18\x04 \x01(\r\"\x8f\x01\n\x18\x43SOEconItemDropRateBonus\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x17\n\x0f\x65xpiration_date\x18\x02 \x01(\x07\x12\r\n\x05\x62onus\x18\x03 \x01(\x02\x12\x13\n\x0b\x62onus_count\x18\x04 \x01(\r\x12\x0f\n\x07item_id\x18\x05 \x01(\x04\x12\x11\n\tdef_index\x18\x06 \x01(\r\"p\n\x19\x43SOEconItemLeagueViewPass\x12\x18\n\naccount_id\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x17\n\tleague_id\x18\x02 \x01(\rB\x04\x80\xa6\x1d\x01\x12\r\n\x05\x61\x64min\x18\x03 \x01(\r\x12\x11\n\titemindex\x18\x04 \x01(\r\"O\n\x16\x43SOEconItemEventTicket\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x10\n\x08\x65vent_id\x18\x02 \x01(\r\x12\x0f\n\x07item_id\x18\x03 \x01(\x04\"A\n\'CMsgGCItemPreviewItemBoughtNotification\x12\x16\n\x0eitem_def_index\x18\x01 \x01(\r\"+\n\x19\x43MsgGCStorePurchaseCancel\x12\x0e\n\x06txn_id\x18\x01 \x01(\x04\"3\n!CMsgGCStorePurchaseCancelResponse\x12\x0e\n\x06result\x18\x01 \x01(\r\"-\n\x1b\x43MsgGCStorePurchaseFinalize\x12\x0e\n\x06txn_id\x18\x01 \x01(\x04\"G\n#CMsgGCStorePurchaseFinalizeResponse\x12\x0e\n\x06result\x18\x01 \x01(\r\x12\x10\n\x08item_ids\x18\x02 \x03(\x04\"I\n\x1b\x43MsgGCBannedWordListRequest\x12\x19\n\x11\x62\x61n_list_group_id\x18\x01 \x01(\r\x12\x0f\n\x07word_id\x18\x02 \x01(\r\"\x1c\n\x1a\x43MsgGCRequestAnnouncements\"\x82\x01\n\"CMsgGCRequestAnnouncementsResponse\x12\x1a\n\x12\x61nnouncement_title\x18\x01 \x01(\t\x12\x14\n\x0c\x61nnouncement\x18\x02 \x01(\t\x12\x17\n\x0fnextmatch_title\x18\x03 \x01(\t\x12\x11\n\tnextmatch\x18\x04 \x01(\t\"z\n\x10\x43MsgGCBannedWord\x12\x0f\n\x07word_id\x18\x01 \x01(\r\x12G\n\tword_type\x18\x02 \x01(\x0e\x32\x17.csgo.GC_BannedWordType:\x1bGC_BANNED_WORD_DISABLE_WORD\x12\x0c\n\x04word\x18\x03 \x01(\t\"d\n\x1c\x43MsgGCBannedWordListResponse\x12\x19\n\x11\x62\x61n_list_group_id\x18\x01 \x01(\r\x12)\n\tword_list\x18\x02 \x03(\x0b\x32\x16.csgo.CMsgGCBannedWord\"Z\n!CMsgGCToGCBannedWordListBroadcast\x12\x35\n\tbroadcast\x18\x01 \x01(\x0b\x32\".csgo.CMsgGCBannedWordListResponse\"3\n\x1f\x43MsgGCToGCBannedWordListUpdated\x12\x10\n\x08group_id\x18\x01 \x01(\r\"\x92\x01\n.CSOEconDefaultEquippedDefinitionInstanceClient\x12\x18\n\naccount_id\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x17\n\x0fitem_definition\x18\x02 \x01(\r\x12\x16\n\x08\x63lass_id\x18\x03 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x15\n\x07slot_id\x18\x04 \x01(\rB\x04\x80\xa6\x1d\x01\"?\n\x17\x43MsgGCToGCDirtySDOCache\x12\x10\n\x08sdo_type\x18\x01 \x01(\r\x12\x12\n\nkey_uint64\x18\x02 \x01(\x04\"G\n\x1f\x43MsgGCToGCDirtyMultipleSDOCache\x12\x10\n\x08sdo_type\x18\x01 \x01(\r\x12\x12\n\nkey_uint64\x18\x02 \x03(\x04\"H\n\x11\x43MsgGCCollectItem\x12\x1a\n\x12\x63ollection_item_id\x18\x01 \x01(\x04\x12\x17\n\x0fsubject_item_id\x18\x02 \x01(\x04\"\x14\n\x12\x43MsgSDONoMemcached\"/\n\x1b\x43MsgGCToGCUpdateSQLKeyValue\x12\x10\n\x08key_name\x18\x01 \x01(\t\"-\n\x19\x43MsgGCToGCIsTrustedServer\x12\x10\n\x08steam_id\x18\x01 \x01(\x06\"7\n!CMsgGCToGCIsTrustedServerResponse\x12\x12\n\nis_trusted\x18\x01 \x01(\x08\"8\n!CMsgGCToGCBroadcastConsoleCommand\x12\x13\n\x0b\x63on_command\x18\x01 \x01(\t\"4\n\x1a\x43MsgGCServerVersionUpdated\x12\x16\n\x0eserver_version\x18\x01 \x01(\r\"4\n\x1a\x43MsgGCClientVersionUpdated\x12\x16\n\x0e\x63lient_version\x18\x01 \x01(\r\" \n\x1e\x43MsgGCToGCWebAPIAccountChanged\"^\n\"CMsgGCToGCRequestPassportItemGrant\x12\x10\n\x08steam_id\x18\x01 \x01(\x06\x12\x11\n\tleague_id\x18\x02 \x01(\r\x12\x13\n\x0breward_flag\x18\x03 \x01(\x05\"\xed\x04\n\x12\x43MsgGameServerInfo\x12\x1d\n\x15server_public_ip_addr\x18\x01 \x01(\x07\x12\x1e\n\x16server_private_ip_addr\x18\x02 \x01(\x07\x12\x13\n\x0bserver_port\x18\x03 \x01(\r\x12\x16\n\x0eserver_tv_port\x18\x04 \x01(\r\x12\x12\n\nserver_key\x18\x05 \x01(\t\x12\x1a\n\x12server_hibernation\x18\x06 \x01(\x08\x12\x45\n\x0bserver_type\x18\x07 \x01(\x0e\x32#.csgo.CMsgGameServerInfo.ServerType:\x0bUNSPECIFIED\x12\x15\n\rserver_region\x18\x08 \x01(\r\x12\x16\n\x0eserver_loadavg\x18\t \x01(\x02\x12 \n\x18server_tv_broadcast_time\x18\n \x01(\x02\x12\x18\n\x10server_game_time\x18\x0b \x01(\x02\x12\'\n\x1fserver_relay_connected_steam_id\x18\x0c \x01(\x06\x12\x17\n\x0frelay_slots_max\x18\r \x01(\r\x12\x18\n\x10relays_connected\x18\x0e \x01(\x05\x12\x1f\n\x17relay_clients_connected\x18\x0f \x01(\x05\x12$\n\x1crelayed_game_server_steam_id\x18\x10 \x01(\x06\x12\x1a\n\x12parent_relay_count\x18\x11 \x01(\r\x12\x16\n\x0etv_secret_code\x18\x12 \x01(\x06\"2\n\nServerType\x12\x0f\n\x0bUNSPECIFIED\x10\x00\x12\x08\n\x04GAME\x10\x01\x12\t\n\x05PROXY\x10\x02*\xc7\x03\n\nEGCBaseMsg\x12\x1a\n\x15k_EMsgGCSystemMessage\x10\xa1\x1f\x12\x1d\n\x18k_EMsgGCReplicateConVars\x10\xa2\x1f\x12\x1a\n\x15k_EMsgGCConVarUpdated\x10\xa3\x1f\x12\x14\n\x0fk_EMsgGCInQueue\x10\xa8\x1f\x12\x1a\n\x15k_EMsgGCInviteToParty\x10\x95#\x12\x1e\n\x19k_EMsgGCInvitationCreated\x10\x96#\x12 \n\x1bk_EMsgGCPartyInviteResponse\x10\x97#\x12\x1a\n\x15k_EMsgGCKickFromParty\x10\x98#\x12\x17\n\x12k_EMsgGCLeaveParty\x10\x99#\x12\x1c\n\x17k_EMsgGCServerAvailable\x10\x9a#\x12\"\n\x1dk_EMsgGCClientConnectToServer\x10\x9b#\x12\x1b\n\x16k_EMsgGCGameServerInfo\x10\x9c#\x12\x12\n\rk_EMsgGCError\x10\x9d#\x12%\n k_EMsgGCReplay_UploadedToYouTube\x10\x9e#\x12\x1f\n\x1ak_EMsgGCLANServerAvailable\x10\x9f#*Y\n\x17\x45GCBaseProtoObjectTypes\x12\x1e\n\x19k_EProtoObjectPartyInvite\x10\xe9\x07\x12\x1e\n\x19k_EProtoObjectLobbyInvite\x10\xea\x07*T\n\x11GC_BannedWordType\x12\x1f\n\x1bGC_BANNED_WORD_DISABLE_WORD\x10\x00\x12\x1e\n\x1aGC_BANNED_WORD_ENABLE_WORD\x10\x01\x42\x05H\x01\x90\x01\x00')
+  serialized_options=None,
+  serialized_pb=_b('\n\x15\x62\x61se_gcmessages.proto\x12\x04\x63sgo\x1a\x13steammessages.proto\"\x98\x01\n\x1d\x43GCStorePurchaseInit_LineItem\x12\x13\n\x0bitem_def_id\x18\x01 \x01(\r\x12\x10\n\x08quantity\x18\x02 \x01(\r\x12\x1e\n\x16\x63ost_in_local_currency\x18\x03 \x01(\r\x12\x15\n\rpurchase_type\x18\x04 \x01(\r\x12\x19\n\x11supplemental_data\x18\x05 \x01(\x04\"\x87\x01\n\x17\x43MsgGCStorePurchaseInit\x12\x0f\n\x07\x63ountry\x18\x01 \x01(\t\x12\x10\n\x08language\x18\x02 \x01(\x05\x12\x10\n\x08\x63urrency\x18\x03 \x01(\x05\x12\x37\n\nline_items\x18\x04 \x03(\x0b\x32#.csgo.CGCStorePurchaseInit_LineItem\"`\n\x1f\x43MsgGCStorePurchaseInitResponse\x12\x0e\n\x06result\x18\x01 \x01(\x05\x12\x0e\n\x06txn_id\x18\x02 \x01(\x04\x12\x0b\n\x03url\x18\x03 \x01(\t\x12\x10\n\x08item_ids\x18\x04 \x03(\x04\"P\n\x0e\x43SOPartyInvite\x12\x16\n\x08group_id\x18\x01 \x01(\x04\x42\x04\x80\xa6\x1d\x01\x12\x11\n\tsender_id\x18\x02 \x01(\x06\x12\x13\n\x0bsender_name\x18\x03 \x01(\t\"P\n\x0e\x43SOLobbyInvite\x12\x16\n\x08group_id\x18\x01 \x01(\x04\x42\x04\x80\xa6\x1d\x01\x12\x11\n\tsender_id\x18\x02 \x01(\x06\x12\x13\n\x0bsender_name\x18\x03 \x01(\t\"&\n\x13\x43MsgSystemBroadcast\x12\x0f\n\x07message\x18\x01 \x01(\t\"R\n\x11\x43MsgInviteToParty\x12\x10\n\x08steam_id\x18\x01 \x01(\x06\x12\x16\n\x0e\x63lient_version\x18\x02 \x01(\r\x12\x13\n\x0bteam_invite\x18\x03 \x01(\r\";\n\x15\x43MsgInvitationCreated\x12\x10\n\x08group_id\x18\x01 \x01(\x04\x12\x10\n\x08steam_id\x18\x02 \x01(\x06\"h\n\x17\x43MsgPartyInviteResponse\x12\x10\n\x08party_id\x18\x01 \x01(\x04\x12\x0e\n\x06\x61\x63\x63\x65pt\x18\x02 \x01(\x08\x12\x16\n\x0e\x63lient_version\x18\x03 \x01(\r\x12\x13\n\x0bteam_invite\x18\x04 \x01(\r\"%\n\x11\x43MsgKickFromParty\x12\x10\n\x08steam_id\x18\x01 \x01(\x06\"\x10\n\x0e\x43MsgLeaveParty\"\x15\n\x13\x43MsgServerAvailable\"*\n\x16\x43MsgLANServerAvailable\x12\x10\n\x08lobby_id\x18\x01 \x01(\x06\"\xd2\x01\n\x18\x43SOEconGameAccountClient\x12$\n\x19\x61\x64\x64itional_backpack_slots\x18\x01 \x01(\r:\x01\x30\x12\x1c\n\x14trade_ban_expiration\x18\x06 \x01(\x07\x12\"\n\x1a\x62onus_xp_timestamp_refresh\x18\x0c \x01(\x07\x12\x1a\n\x12\x62onus_xp_usedflags\x18\r \x01(\r\x12\x16\n\x0e\x65levated_state\x18\x0e \x01(\r\x12\x1a\n\x12\x65levated_timestamp\x18\x0f \x01(\r\"r\n\x18\x43SOItemCriteriaCondition\x12\n\n\x02op\x18\x01 \x01(\x05\x12\r\n\x05\x66ield\x18\x02 \x01(\t\x12\x10\n\x08required\x18\x03 \x01(\x08\x12\x13\n\x0b\x66loat_value\x18\x04 \x01(\x02\x12\x14\n\x0cstring_value\x18\x05 \x01(\t\"\xb6\x02\n\x0f\x43SOItemCriteria\x12\x12\n\nitem_level\x18\x01 \x01(\r\x12\x14\n\x0citem_quality\x18\x02 \x01(\x05\x12\x16\n\x0eitem_level_set\x18\x03 \x01(\x08\x12\x18\n\x10item_quality_set\x18\x04 \x01(\x08\x12\x19\n\x11initial_inventory\x18\x05 \x01(\r\x12\x18\n\x10initial_quantity\x18\x06 \x01(\r\x12\x1b\n\x13ignore_enabled_flag\x18\x08 \x01(\x08\x12\x32\n\nconditions\x18\t \x03(\x0b\x32\x1e.csgo.CSOItemCriteriaCondition\x12\x13\n\x0bitem_rarity\x18\n \x01(\x05\x12\x17\n\x0fitem_rarity_set\x18\x0b \x01(\x08\x12\x13\n\x0brecent_only\x18\x0c \x01(\x08\"\xdf\x03\n\rCSOItemRecipe\x12\x11\n\tdef_index\x18\x01 \x01(\r\x12\x0c\n\x04name\x18\x02 \x01(\t\x12\x0b\n\x03n_a\x18\x03 \x01(\t\x12\x13\n\x0b\x64\x65sc_inputs\x18\x04 \x01(\t\x12\x14\n\x0c\x64\x65sc_outputs\x18\x05 \x01(\t\x12\x0c\n\x04\x64i_a\x18\x06 \x01(\t\x12\x0c\n\x04\x64i_b\x18\x07 \x01(\t\x12\x0c\n\x04\x64i_c\x18\x08 \x01(\t\x12\x0c\n\x04\x64o_a\x18\t \x01(\t\x12\x0c\n\x04\x64o_b\x18\n \x01(\t\x12\x0c\n\x04\x64o_c\x18\x0b \x01(\t\x12\x1f\n\x17requires_all_same_class\x18\x0c \x01(\x08\x12\x1e\n\x16requires_all_same_slot\x18\r \x01(\x08\x12\x1e\n\x16\x63lass_usage_for_output\x18\x0e \x01(\x05\x12\x1d\n\x15slot_usage_for_output\x18\x0f \x01(\x05\x12\x16\n\x0eset_for_output\x18\x10 \x01(\x05\x12\x33\n\x14input_items_criteria\x18\x14 \x03(\x0b\x32\x15.csgo.CSOItemCriteria\x12\x34\n\x15output_items_criteria\x18\x15 \x03(\x0b\x32\x15.csgo.CSOItemCriteria\x12\x1e\n\x16input_item_dupe_counts\x18\x16 \x03(\r\"R\n\x15\x43MsgDevNewItemRequest\x12\x10\n\x08receiver\x18\x01 \x01(\x06\x12\'\n\x08\x63riteria\x18\x02 \x01(\x0b\x32\x15.csgo.CSOItemCriteria\"\x8c\x01\n\x1f\x43MsgIncrementKillCountAttribute\x12\x19\n\x11killer_account_id\x18\x01 \x01(\x07\x12\x19\n\x11victim_account_id\x18\x02 \x01(\x07\x12\x0f\n\x07item_id\x18\x03 \x01(\x04\x12\x12\n\nevent_type\x18\x04 \x01(\r\x12\x0e\n\x06\x61mount\x18\x05 \x01(\r\"\xa2\x02\n\x10\x43MsgApplySticker\x12\x17\n\x0fsticker_item_id\x18\x01 \x01(\x04\x12\x14\n\x0citem_item_id\x18\x02 \x01(\x04\x12\x14\n\x0csticker_slot\x18\x03 \x01(\r\x12\x17\n\x0f\x62\x61seitem_defidx\x18\x04 \x01(\r\x12\x14\n\x0csticker_wear\x18\x05 \x01(\x02\x12\x18\n\x10sticker_rotation\x18\x06 \x01(\x02\x12\x15\n\rsticker_scale\x18\x07 \x01(\x02\x12\x18\n\x10sticker_offset_x\x18\x08 \x01(\x02\x12\x18\n\x10sticker_offset_y\x18\t \x01(\x02\x12\x18\n\x10sticker_offset_z\x18\n \x01(\x02\x12\x1b\n\x13sticker_wear_target\x18\x0b \x01(\x02\"S\n\x17\x43MsgModifyItemAttribute\x12\x0f\n\x07item_id\x18\x01 \x01(\x04\x12\x13\n\x0b\x61ttr_defidx\x18\x02 \x01(\r\x12\x12\n\nattr_value\x18\x03 \x01(\r\"]\n\x15\x43MsgApplyStatTrakSwap\x12\x14\n\x0ctool_item_id\x18\x01 \x01(\x04\x12\x16\n\x0eitem_1_item_id\x18\x02 \x01(\x04\x12\x16\n\x0eitem_2_item_id\x18\x03 \x01(\x04\"J\n\x14\x43MsgApplyStrangePart\x12\x1c\n\x14strange_part_item_id\x18\x01 \x01(\x04\x12\x14\n\x0citem_item_id\x18\x02 \x01(\x04\"K\n\x17\x43MsgApplyPennantUpgrade\x12\x17\n\x0fupgrade_item_id\x18\x01 \x01(\x04\x12\x17\n\x0fpennant_item_id\x18\x02 \x01(\x04\"C\n\x13\x43MsgApplyEggEssence\x12\x17\n\x0f\x65ssence_item_id\x18\x01 \x01(\x04\x12\x13\n\x0b\x65gg_item_id\x18\x02 \x01(\x04\"M\n\x14\x43SOEconItemAttribute\x12\x11\n\tdef_index\x18\x01 \x01(\r\x12\r\n\x05value\x18\x02 \x01(\r\x12\x13\n\x0bvalue_bytes\x18\x03 \x01(\x0c\":\n\x13\x43SOEconItemEquipped\x12\x11\n\tnew_class\x18\x01 \x01(\r\x12\x10\n\x08new_slot\x18\x02 \x01(\r\"\xae\x03\n\x0b\x43SOEconItem\x12\n\n\x02id\x18\x01 \x01(\x04\x12\x12\n\naccount_id\x18\x02 \x01(\r\x12\x11\n\tinventory\x18\x03 \x01(\r\x12\x11\n\tdef_index\x18\x04 \x01(\r\x12\x10\n\x08quantity\x18\x05 \x01(\r\x12\r\n\x05level\x18\x06 \x01(\r\x12\x0f\n\x07quality\x18\x07 \x01(\r\x12\x10\n\x05\x66lags\x18\x08 \x01(\r:\x01\x30\x12\x0e\n\x06origin\x18\t \x01(\r\x12\x13\n\x0b\x63ustom_name\x18\n \x01(\t\x12\x13\n\x0b\x63ustom_desc\x18\x0b \x01(\t\x12-\n\tattribute\x18\x0c \x03(\x0b\x32\x1a.csgo.CSOEconItemAttribute\x12(\n\rinterior_item\x18\r \x01(\x0b\x32\x11.csgo.CSOEconItem\x12\x15\n\x06in_use\x18\x0e \x01(\x08:\x05\x66\x61lse\x12\x10\n\x05style\x18\x0f \x01(\r:\x01\x30\x12\x16\n\x0boriginal_id\x18\x10 \x01(\x04:\x01\x30\x12\x31\n\x0e\x65quipped_state\x18\x12 \x03(\x0b\x32\x19.csgo.CSOEconItemEquipped\x12\x0e\n\x06rarity\x18\x13 \x01(\r\"\"\n\rCMsgSortItems\x12\x11\n\tsort_type\x18\x01 \x01(\r\"^\n\x10\x43SOEconClaimCode\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x11\n\tcode_type\x18\x02 \x01(\r\x12\x15\n\rtime_acquired\x18\x03 \x01(\r\x12\x0c\n\x04\x63ode\x18\x04 \x01(\t\"E\n\x14\x43MsgStoreGetUserData\x12\x1b\n\x13price_sheet_version\x18\x01 \x01(\x07\x12\x10\n\x08\x63urrency\x18\x02 \x01(\x05\"\x99\x01\n\x1c\x43MsgStoreGetUserDataResponse\x12\x0e\n\x06result\x18\x01 \x01(\x05\x12\x1b\n\x13\x63urrency_deprecated\x18\x02 \x01(\x05\x12\x1a\n\x12\x63ountry_deprecated\x18\x03 \x01(\t\x12\x1b\n\x13price_sheet_version\x18\x04 \x01(\x07\x12\x13\n\x0bprice_sheet\x18\x08 \x01(\x0c\"_\n\x14\x43MsgUpdateItemSchema\x12\x12\n\nitems_game\x18\x01 \x01(\x0c\x12\x1b\n\x13item_schema_version\x18\x02 \x01(\x07\x12\x16\n\x0eitems_game_url\x18\x04 \x01(\t\"!\n\x0b\x43MsgGCError\x12\x12\n\nerror_text\x18\x01 \x01(\t\"\x1d\n\x1b\x43MsgRequestInventoryRefresh\".\n\x0f\x43MsgConVarValue\x12\x0c\n\x04name\x18\x01 \x01(\t\x12\r\n\x05value\x18\x02 \x01(\t\">\n\x14\x43MsgReplicateConVars\x12&\n\x07\x63onvars\x18\x01 \x03(\x0b\x32\x15.csgo.CMsgConVarValue\"\x8e\x01\n\x0b\x43MsgUseItem\x12\x0f\n\x07item_id\x18\x01 \x01(\x04\x12\x17\n\x0ftarget_steam_id\x18\x02 \x01(\x06\x12\x1f\n\x17gift__potential_targets\x18\x03 \x03(\r\x12\x18\n\x10\x64uel__class_lock\x18\x04 \x01(\r\x12\x1a\n\x12initiator_steam_id\x18\x05 \x01(\x06\"d\n\x1b\x43MsgReplayUploadedToYouTube\x12\x13\n\x0byoutube_url\x18\x01 \x01(\t\x12\x1c\n\x14youtube_account_name\x18\x02 \x01(\t\x12\x12\n\nsession_id\x18\x03 \x01(\x04\".\n\x17\x43MsgConsumableExhausted\x12\x13\n\x0bitem_def_id\x18\x01 \x01(\x05\"\x9e\x01\n CMsgItemAcknowledged__DEPRECATED\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x11\n\tinventory\x18\x02 \x01(\r\x12\x11\n\tdef_index\x18\x03 \x01(\r\x12\x0f\n\x07quality\x18\x04 \x01(\r\x12\x0e\n\x06rarity\x18\x05 \x01(\r\x12\x0e\n\x06origin\x18\x06 \x01(\r\x12\x0f\n\x07item_id\x18\x07 \x01(\x04\"\xa2\x01\n\x14\x43MsgSetItemPositions\x12?\n\x0eitem_positions\x18\x01 \x03(\x0b\x32\'.csgo.CMsgSetItemPositions.ItemPosition\x1aI\n\x0cItemPosition\x12\x16\n\x0elegacy_item_id\x18\x01 \x01(\r\x12\x10\n\x08position\x18\x02 \x01(\r\x12\x0f\n\x07item_id\x18\x03 \x01(\x04\"\xb8\x01\n\x11\x43MsgGCReportAbuse\x12\x17\n\x0ftarget_steam_id\x18\x01 \x01(\x06\x12\x13\n\x0b\x64\x65scription\x18\x04 \x01(\t\x12\x0b\n\x03gid\x18\x05 \x01(\x04\x12\x12\n\nabuse_type\x18\x02 \x01(\r\x12\x14\n\x0c\x63ontent_type\x18\x03 \x01(\r\x12\x1d\n\x15target_game_server_ip\x18\x06 \x01(\x07\x12\x1f\n\x17target_game_server_port\x18\x07 \x01(\r\"[\n\x19\x43MsgGCReportAbuseResponse\x12\x17\n\x0ftarget_steam_id\x18\x01 \x01(\x06\x12\x0e\n\x06result\x18\x02 \x01(\r\x12\x15\n\rerror_message\x18\x03 \x01(\t\"f\n\x1a\x43MsgGCNameItemNotification\x12\x16\n\x0eplayer_steamid\x18\x01 \x01(\x06\x12\x16\n\x0eitem_def_index\x18\x02 \x01(\r\x12\x18\n\x10item_name_custom\x18\x03 \x01(\t\"\xb6\x01\n\x1f\x43MsgGCClientDisplayNotification\x12+\n#notification_title_localization_key\x18\x01 \x01(\t\x12*\n\"notification_body_localization_key\x18\x02 \x01(\t\x12\x1b\n\x13\x62ody_substring_keys\x18\x03 \x03(\t\x12\x1d\n\x15\x62ody_substring_values\x18\x04 \x03(\t\"1\n\x17\x43MsgGCShowItemsPickedUp\x12\x16\n\x0eplayer_steamid\x18\x01 \x01(\x06\"|\n CMsgGCIncrementKillCountResponse\x12\x1f\n\x11killer_account_id\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x11\n\tnum_kills\x18\x02 \x01(\r\x12\x10\n\x08item_def\x18\x03 \x01(\r\x12\x12\n\nlevel_type\x18\x04 \x01(\r\"\x8f\x01\n\x18\x43SOEconItemDropRateBonus\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x17\n\x0f\x65xpiration_date\x18\x02 \x01(\x07\x12\r\n\x05\x62onus\x18\x03 \x01(\x02\x12\x13\n\x0b\x62onus_count\x18\x04 \x01(\r\x12\x0f\n\x07item_id\x18\x05 \x01(\x04\x12\x11\n\tdef_index\x18\x06 \x01(\r\"p\n\x19\x43SOEconItemLeagueViewPass\x12\x18\n\naccount_id\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x17\n\tleague_id\x18\x02 \x01(\rB\x04\x80\xa6\x1d\x01\x12\r\n\x05\x61\x64min\x18\x03 \x01(\r\x12\x11\n\titemindex\x18\x04 \x01(\r\"O\n\x16\x43SOEconItemEventTicket\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x10\n\x08\x65vent_id\x18\x02 \x01(\r\x12\x0f\n\x07item_id\x18\x03 \x01(\x04\"A\n\'CMsgGCItemPreviewItemBoughtNotification\x12\x16\n\x0eitem_def_index\x18\x01 \x01(\r\"+\n\x19\x43MsgGCStorePurchaseCancel\x12\x0e\n\x06txn_id\x18\x01 \x01(\x04\"3\n!CMsgGCStorePurchaseCancelResponse\x12\x0e\n\x06result\x18\x01 \x01(\r\"-\n\x1b\x43MsgGCStorePurchaseFinalize\x12\x0e\n\x06txn_id\x18\x01 \x01(\x04\"G\n#CMsgGCStorePurchaseFinalizeResponse\x12\x0e\n\x06result\x18\x01 \x01(\r\x12\x10\n\x08item_ids\x18\x02 \x03(\x04\"I\n\x1b\x43MsgGCBannedWordListRequest\x12\x19\n\x11\x62\x61n_list_group_id\x18\x01 \x01(\r\x12\x0f\n\x07word_id\x18\x02 \x01(\r\"\x1c\n\x1a\x43MsgGCRequestAnnouncements\"\x82\x01\n\"CMsgGCRequestAnnouncementsResponse\x12\x1a\n\x12\x61nnouncement_title\x18\x01 \x01(\t\x12\x14\n\x0c\x61nnouncement\x18\x02 \x01(\t\x12\x17\n\x0fnextmatch_title\x18\x03 \x01(\t\x12\x11\n\tnextmatch\x18\x04 \x01(\t\"z\n\x10\x43MsgGCBannedWord\x12\x0f\n\x07word_id\x18\x01 \x01(\r\x12G\n\tword_type\x18\x02 \x01(\x0e\x32\x17.csgo.GC_BannedWordType:\x1bGC_BANNED_WORD_DISABLE_WORD\x12\x0c\n\x04word\x18\x03 \x01(\t\"d\n\x1c\x43MsgGCBannedWordListResponse\x12\x19\n\x11\x62\x61n_list_group_id\x18\x01 \x01(\r\x12)\n\tword_list\x18\x02 \x03(\x0b\x32\x16.csgo.CMsgGCBannedWord\"Z\n!CMsgGCToGCBannedWordListBroadcast\x12\x35\n\tbroadcast\x18\x01 \x01(\x0b\x32\".csgo.CMsgGCBannedWordListResponse\"3\n\x1f\x43MsgGCToGCBannedWordListUpdated\x12\x10\n\x08group_id\x18\x01 \x01(\r\"?\n\x17\x43MsgGCToGCDirtySDOCache\x12\x10\n\x08sdo_type\x18\x01 \x01(\r\x12\x12\n\nkey_uint64\x18\x02 \x01(\x04\"G\n\x1f\x43MsgGCToGCDirtyMultipleSDOCache\x12\x10\n\x08sdo_type\x18\x01 \x01(\r\x12\x12\n\nkey_uint64\x18\x02 \x03(\x04\"H\n\x11\x43MsgGCCollectItem\x12\x1a\n\x12\x63ollection_item_id\x18\x01 \x01(\x04\x12\x17\n\x0fsubject_item_id\x18\x02 \x01(\x04\"\x14\n\x12\x43MsgSDONoMemcached\"/\n\x1b\x43MsgGCToGCUpdateSQLKeyValue\x12\x10\n\x08key_name\x18\x01 \x01(\t\"-\n\x19\x43MsgGCToGCIsTrustedServer\x12\x10\n\x08steam_id\x18\x01 \x01(\x06\"7\n!CMsgGCToGCIsTrustedServerResponse\x12\x12\n\nis_trusted\x18\x01 \x01(\x08\"8\n!CMsgGCToGCBroadcastConsoleCommand\x12\x13\n\x0b\x63on_command\x18\x01 \x01(\t\"4\n\x1a\x43MsgGCServerVersionUpdated\x12\x16\n\x0eserver_version\x18\x01 \x01(\r\"4\n\x1a\x43MsgGCClientVersionUpdated\x12\x16\n\x0e\x63lient_version\x18\x01 \x01(\r\" \n\x1e\x43MsgGCToGCWebAPIAccountChanged\"^\n\"CMsgGCToGCRequestPassportItemGrant\x12\x10\n\x08steam_id\x18\x01 \x01(\x06\x12\x11\n\tleague_id\x18\x02 \x01(\r\x12\x13\n\x0breward_flag\x18\x03 \x01(\x05\"\xed\x04\n\x12\x43MsgGameServerInfo\x12\x1d\n\x15server_public_ip_addr\x18\x01 \x01(\x07\x12\x1e\n\x16server_private_ip_addr\x18\x02 \x01(\x07\x12\x13\n\x0bserver_port\x18\x03 \x01(\r\x12\x16\n\x0eserver_tv_port\x18\x04 \x01(\r\x12\x12\n\nserver_key\x18\x05 \x01(\t\x12\x1a\n\x12server_hibernation\x18\x06 \x01(\x08\x12\x45\n\x0bserver_type\x18\x07 \x01(\x0e\x32#.csgo.CMsgGameServerInfo.ServerType:\x0bUNSPECIFIED\x12\x15\n\rserver_region\x18\x08 \x01(\r\x12\x16\n\x0eserver_loadavg\x18\t \x01(\x02\x12 \n\x18server_tv_broadcast_time\x18\n \x01(\x02\x12\x18\n\x10server_game_time\x18\x0b \x01(\x02\x12\'\n\x1fserver_relay_connected_steam_id\x18\x0c \x01(\x06\x12\x17\n\x0frelay_slots_max\x18\r \x01(\r\x12\x18\n\x10relays_connected\x18\x0e \x01(\x05\x12\x1f\n\x17relay_clients_connected\x18\x0f \x01(\x05\x12$\n\x1crelayed_game_server_steam_id\x18\x10 \x01(\x06\x12\x1a\n\x12parent_relay_count\x18\x11 \x01(\r\x12\x16\n\x0etv_secret_code\x18\x12 \x01(\x06\"2\n\nServerType\x12\x0f\n\x0bUNSPECIFIED\x10\x00\x12\x08\n\x04GAME\x10\x01\x12\t\n\x05PROXY\x10\x02\"\x85\x01\n\x10\x43SOEconEquipSlot\x12\x18\n\naccount_id\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x16\n\x08\x63lass_id\x18\x02 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x15\n\x07slot_id\x18\x03 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x0f\n\x07item_id\x18\x04 \x01(\x04\x12\x17\n\x0fitem_definition\x18\x05 \x01(\r\"I\n\x13\x43MsgAdjustEquipSlot\x12\x10\n\x08\x63lass_id\x18\x01 \x01(\r\x12\x0f\n\x07slot_id\x18\x02 \x01(\r\x12\x0f\n\x07item_id\x18\x03 \x01(\x04\"T\n\x14\x43MsgAdjustEquipSlots\x12(\n\x05slots\x18\x01 \x03(\x0b\x32\x19.csgo.CMsgAdjustEquipSlot\x12\x12\n\nchange_num\x18\x02 \x01(\r\"R\n\rCMsgOpenCrate\x12\x14\n\x0ctool_item_id\x18\x01 \x01(\x04\x12\x17\n\x0fsubject_item_id\x18\x02 \x01(\x04\x12\x12\n\nfor_rental\x18\x03 \x01(\x08\"\x93\x01\n\x14\x43SOEconRentalHistory\x12\x18\n\naccount_id\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x1b\n\rcrate_item_id\x18\x02 \x01(\x04\x42\x04\x80\xa6\x1d\x01\x12\x17\n\x0f\x63rate_def_index\x18\x03 \x01(\r\x12\x12\n\nissue_date\x18\x04 \x01(\r\x12\x17\n\x0f\x65xpiration_date\x18\x05 \x01(\r\"8\n\x1f\x43MsgAcknowledgeRentalExpiration\x12\x15\n\rcrate_item_id\x18\x01 \x01(\x04*\xc7\x03\n\nEGCBaseMsg\x12\x1a\n\x15k_EMsgGCSystemMessage\x10\xa1\x1f\x12\x1d\n\x18k_EMsgGCReplicateConVars\x10\xa2\x1f\x12\x1a\n\x15k_EMsgGCConVarUpdated\x10\xa3\x1f\x12\x14\n\x0fk_EMsgGCInQueue\x10\xa8\x1f\x12\x1a\n\x15k_EMsgGCInviteToParty\x10\x95#\x12\x1e\n\x19k_EMsgGCInvitationCreated\x10\x96#\x12 \n\x1bk_EMsgGCPartyInviteResponse\x10\x97#\x12\x1a\n\x15k_EMsgGCKickFromParty\x10\x98#\x12\x17\n\x12k_EMsgGCLeaveParty\x10\x99#\x12\x1c\n\x17k_EMsgGCServerAvailable\x10\x9a#\x12\"\n\x1dk_EMsgGCClientConnectToServer\x10\x9b#\x12\x1b\n\x16k_EMsgGCGameServerInfo\x10\x9c#\x12\x12\n\rk_EMsgGCError\x10\x9d#\x12%\n k_EMsgGCReplay_UploadedToYouTube\x10\x9e#\x12\x1f\n\x1ak_EMsgGCLANServerAvailable\x10\x9f#*Y\n\x17\x45GCBaseProtoObjectTypes\x12\x1e\n\x19k_EProtoObjectPartyInvite\x10\xe9\x07\x12\x1e\n\x19k_EProtoObjectLobbyInvite\x10\xea\x07*T\n\x11GC_BannedWordType\x12\x1f\n\x1bGC_BANNED_WORD_DISABLE_WORD\x10\x00\x12\x1e\n\x1aGC_BANNED_WORD_ENABLE_WORD\x10\x01')
   ,
   dependencies=[steammessages__pb2.DESCRIPTOR,])
 
@@ -95,8 +95,8 @@ _EGCBASEMSG = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=8354,
-  serialized_end=8809,
+  serialized_start=8773,
+  serialized_end=9228,
 )
 _sym_db.RegisterEnumDescriptor(_EGCBASEMSG)
 
@@ -118,8 +118,8 @@ _EGCBASEPROTOOBJECTTYPES = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=8811,
-  serialized_end=8900,
+  serialized_start=9230,
+  serialized_end=9319,
 )
 _sym_db.RegisterEnumDescriptor(_EGCBASEPROTOOBJECTTYPES)
 
@@ -141,8 +141,8 @@ _GC_BANNEDWORDTYPE = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=8902,
-  serialized_end=8986,
+  serialized_start=9321,
+  serialized_end=9405,
 )
 _sym_db.RegisterEnumDescriptor(_GC_BANNEDWORDTYPE)
 
@@ -189,8 +189,8 @@ _CMSGGAMESERVERINFO_SERVERTYPE = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=8301,
-  serialized_end=8351,
+  serialized_start=8131,
+  serialized_end=8181,
 )
 _sym_db.RegisterEnumDescriptor(_CMSGGAMESERVERINFO_SERVERTYPE)
 
@@ -230,6 +230,13 @@ _CGCSTOREPURCHASEINIT_LINEITEM = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='supplemental_data', full_name='csgo.CGCStorePurchaseInit_LineItem.supplemental_data', index=4,
+      number=5, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -242,8 +249,8 @@ _CGCSTOREPURCHASEINIT_LINEITEM = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=52,
-  serialized_end=177,
+  serialized_start=53,
+  serialized_end=205,
 )
 
 
@@ -294,8 +301,8 @@ _CMSGGCSTOREPURCHASEINIT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=180,
-  serialized_end=315,
+  serialized_start=208,
+  serialized_end=343,
 )
 
 
@@ -346,8 +353,8 @@ _CMSGGCSTOREPURCHASEINITRESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=317,
-  serialized_end=413,
+  serialized_start=345,
+  serialized_end=441,
 )
 
 
@@ -391,8 +398,8 @@ _CSOPARTYINVITE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=415,
-  serialized_end=495,
+  serialized_start=443,
+  serialized_end=523,
 )
 
 
@@ -436,8 +443,8 @@ _CSOLOBBYINVITE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=497,
-  serialized_end=577,
+  serialized_start=525,
+  serialized_end=605,
 )
 
 
@@ -467,8 +474,8 @@ _CMSGSYSTEMBROADCAST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=579,
-  serialized_end=617,
+  serialized_start=607,
+  serialized_end=645,
 )
 
 
@@ -512,8 +519,8 @@ _CMSGINVITETOPARTY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=619,
-  serialized_end=701,
+  serialized_start=647,
+  serialized_end=729,
 )
 
 
@@ -550,8 +557,8 @@ _CMSGINVITATIONCREATED = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=703,
-  serialized_end=762,
+  serialized_start=731,
+  serialized_end=790,
 )
 
 
@@ -602,8 +609,8 @@ _CMSGPARTYINVITERESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=764,
-  serialized_end=868,
+  serialized_start=792,
+  serialized_end=896,
 )
 
 
@@ -633,8 +640,8 @@ _CMSGKICKFROMPARTY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=870,
-  serialized_end=907,
+  serialized_start=898,
+  serialized_end=935,
 )
 
 
@@ -657,8 +664,8 @@ _CMSGLEAVEPARTY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=909,
-  serialized_end=925,
+  serialized_start=937,
+  serialized_end=953,
 )
 
 
@@ -681,8 +688,8 @@ _CMSGSERVERAVAILABLE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=927,
-  serialized_end=948,
+  serialized_start=955,
+  serialized_end=976,
 )
 
 
@@ -712,8 +719,8 @@ _CMSGLANSERVERAVAILABLE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=950,
-  serialized_end=992,
+  serialized_start=978,
+  serialized_end=1020,
 )
 
 
@@ -732,28 +739,35 @@ _CSOECONGAMEACCOUNTCLIENT = _descriptor.Descriptor(
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
     _descriptor.FieldDescriptor(
-      name='bonus_xp_timestamp_refresh', full_name='csgo.CSOEconGameAccountClient.bonus_xp_timestamp_refresh', index=1,
+      name='trade_ban_expiration', full_name='csgo.CSOEconGameAccountClient.trade_ban_expiration', index=1,
+      number=6, type=7, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='bonus_xp_timestamp_refresh', full_name='csgo.CSOEconGameAccountClient.bonus_xp_timestamp_refresh', index=2,
       number=12, type=7, cpp_type=3, label=1,
       has_default_value=False, default_value=0,
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
     _descriptor.FieldDescriptor(
-      name='bonus_xp_usedflags', full_name='csgo.CSOEconGameAccountClient.bonus_xp_usedflags', index=2,
+      name='bonus_xp_usedflags', full_name='csgo.CSOEconGameAccountClient.bonus_xp_usedflags', index=3,
       number=13, type=13, cpp_type=3, label=1,
       has_default_value=False, default_value=0,
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
     _descriptor.FieldDescriptor(
-      name='elevated_state', full_name='csgo.CSOEconGameAccountClient.elevated_state', index=3,
+      name='elevated_state', full_name='csgo.CSOEconGameAccountClient.elevated_state', index=4,
       number=14, type=13, cpp_type=3, label=1,
       has_default_value=False, default_value=0,
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
     _descriptor.FieldDescriptor(
-      name='elevated_timestamp', full_name='csgo.CSOEconGameAccountClient.elevated_timestamp', index=4,
+      name='elevated_timestamp', full_name='csgo.CSOEconGameAccountClient.elevated_timestamp', index=5,
       number=15, type=13, cpp_type=3, label=1,
       has_default_value=False, default_value=0,
       message_type=None, enum_type=None, containing_type=None,
@@ -771,8 +785,8 @@ _CSOECONGAMEACCOUNTCLIENT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=995,
-  serialized_end=1175,
+  serialized_start=1023,
+  serialized_end=1233,
 )
 
 
@@ -830,8 +844,8 @@ _CSOITEMCRITERIACONDITION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1177,
-  serialized_end=1291,
+  serialized_start=1235,
+  serialized_end=1349,
 )
 
 
@@ -931,8 +945,8 @@ _CSOITEMCRITERIA = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1294,
-  serialized_end=1604,
+  serialized_start=1352,
+  serialized_end=1662,
 )
 
 
@@ -1088,8 +1102,8 @@ _CSOITEMRECIPE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1607,
-  serialized_end=2086,
+  serialized_start=1665,
+  serialized_end=2144,
 )
 
 
@@ -1126,8 +1140,8 @@ _CMSGDEVNEWITEMREQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2088,
-  serialized_end=2170,
+  serialized_start=2146,
+  serialized_end=2228,
 )
 
 
@@ -1185,8 +1199,8 @@ _CMSGINCREMENTKILLCOUNTATTRIBUTE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2173,
-  serialized_end=2313,
+  serialized_start=2231,
+  serialized_end=2371,
 )
 
 
@@ -1232,6 +1246,48 @@ _CMSGAPPLYSTICKER = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='sticker_rotation', full_name='csgo.CMsgApplySticker.sticker_rotation', index=5,
+      number=6, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='sticker_scale', full_name='csgo.CMsgApplySticker.sticker_scale', index=6,
+      number=7, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='sticker_offset_x', full_name='csgo.CMsgApplySticker.sticker_offset_x', index=7,
+      number=8, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='sticker_offset_y', full_name='csgo.CMsgApplySticker.sticker_offset_y', index=8,
+      number=9, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='sticker_offset_z', full_name='csgo.CMsgApplySticker.sticker_offset_z', index=9,
+      number=10, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='sticker_wear_target', full_name='csgo.CMsgApplySticker.sticker_wear_target', index=10,
+      number=11, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -1244,8 +1300,8 @@ _CMSGAPPLYSTICKER = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2316,
-  serialized_end=2450,
+  serialized_start=2374,
+  serialized_end=2664,
 )
 
 
@@ -1289,8 +1345,8 @@ _CMSGMODIFYITEMATTRIBUTE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2452,
-  serialized_end=2535,
+  serialized_start=2666,
+  serialized_end=2749,
 )
 
 
@@ -1334,8 +1390,8 @@ _CMSGAPPLYSTATTRAKSWAP = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2537,
-  serialized_end=2630,
+  serialized_start=2751,
+  serialized_end=2844,
 )
 
 
@@ -1372,8 +1428,8 @@ _CMSGAPPLYSTRANGEPART = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2632,
-  serialized_end=2706,
+  serialized_start=2846,
+  serialized_end=2920,
 )
 
 
@@ -1410,8 +1466,8 @@ _CMSGAPPLYPENNANTUPGRADE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2708,
-  serialized_end=2783,
+  serialized_start=2922,
+  serialized_end=2997,
 )
 
 
@@ -1448,8 +1504,8 @@ _CMSGAPPLYEGGESSENCE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2785,
-  serialized_end=2852,
+  serialized_start=2999,
+  serialized_end=3066,
 )
 
 
@@ -1493,8 +1549,8 @@ _CSOECONITEMATTRIBUTE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2854,
-  serialized_end=2931,
+  serialized_start=3068,
+  serialized_end=3145,
 )
 
 
@@ -1531,8 +1587,8 @@ _CSOECONITEMEQUIPPED = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2933,
-  serialized_end=2991,
+  serialized_start=3147,
+  serialized_end=3205,
 )
 
 
@@ -1681,105 +1737,8 @@ _CSOECONITEM = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2994,
-  serialized_end=3424,
-)
-
-
-_CMSGADJUSTITEMEQUIPPEDSTATE = _descriptor.Descriptor(
-  name='CMsgAdjustItemEquippedState',
-  full_name='csgo.CMsgAdjustItemEquippedState',
-  filename=None,
-  file=DESCRIPTOR,
-  containing_type=None,
-  fields=[
-    _descriptor.FieldDescriptor(
-      name='item_id', full_name='csgo.CMsgAdjustItemEquippedState.item_id', index=0,
-      number=1, type=4, cpp_type=4, label=1,
-      has_default_value=False, default_value=0,
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='new_class', full_name='csgo.CMsgAdjustItemEquippedState.new_class', index=1,
-      number=2, type=13, cpp_type=3, label=1,
-      has_default_value=False, default_value=0,
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='new_slot', full_name='csgo.CMsgAdjustItemEquippedState.new_slot', index=2,
-      number=3, type=13, cpp_type=3, label=1,
-      has_default_value=False, default_value=0,
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='swap', full_name='csgo.CMsgAdjustItemEquippedState.swap', index=3,
-      number=4, type=8, cpp_type=7, label=1,
-      has_default_value=False, default_value=False,
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
-  ],
-  extensions=[
-  ],
-  nested_types=[],
-  enum_types=[
-  ],
-  serialized_options=None,
-  is_extendable=False,
-  syntax='proto2',
-  extension_ranges=[],
-  oneofs=[
-  ],
-  serialized_start=3426,
-  serialized_end=3523,
-)
-
-
-_CMSGADJUSTITEMEQUIPPEDSTATEMULTI = _descriptor.Descriptor(
-  name='CMsgAdjustItemEquippedStateMulti',
-  full_name='csgo.CMsgAdjustItemEquippedStateMulti',
-  filename=None,
-  file=DESCRIPTOR,
-  containing_type=None,
-  fields=[
-    _descriptor.FieldDescriptor(
-      name='t_equips', full_name='csgo.CMsgAdjustItemEquippedStateMulti.t_equips', index=0,
-      number=1, type=4, cpp_type=4, label=3,
-      has_default_value=False, default_value=[],
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='ct_equips', full_name='csgo.CMsgAdjustItemEquippedStateMulti.ct_equips', index=1,
-      number=2, type=4, cpp_type=4, label=3,
-      has_default_value=False, default_value=[],
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='noteam_equips', full_name='csgo.CMsgAdjustItemEquippedStateMulti.noteam_equips', index=2,
-      number=3, type=4, cpp_type=4, label=3,
-      has_default_value=False, default_value=[],
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
-  ],
-  extensions=[
-  ],
-  nested_types=[],
-  enum_types=[
-  ],
-  serialized_options=None,
-  is_extendable=False,
-  syntax='proto2',
-  extension_ranges=[],
-  oneofs=[
-  ],
-  serialized_start=3525,
-  serialized_end=3619,
+  serialized_start=3208,
+  serialized_end=3638,
 )
 
 
@@ -1809,8 +1768,8 @@ _CMSGSORTITEMS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3621,
-  serialized_end=3655,
+  serialized_start=3640,
+  serialized_end=3674,
 )
 
 
@@ -1861,8 +1820,8 @@ _CSOECONCLAIMCODE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3657,
-  serialized_end=3751,
+  serialized_start=3676,
+  serialized_end=3770,
 )
 
 
@@ -1899,8 +1858,8 @@ _CMSGSTOREGETUSERDATA = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3753,
-  serialized_end=3822,
+  serialized_start=3772,
+  serialized_end=3841,
 )
 
 
@@ -1958,8 +1917,8 @@ _CMSGSTOREGETUSERDATARESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3825,
-  serialized_end=3978,
+  serialized_start=3844,
+  serialized_end=3997,
 )
 
 
@@ -1985,14 +1944,7 @@ _CMSGUPDATEITEMSCHEMA = _descriptor.Descriptor(
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
     _descriptor.FieldDescriptor(
-      name='items_game_url_DEPRECATED2013', full_name='csgo.CMsgUpdateItemSchema.items_game_url_DEPRECATED2013', index=2,
-      number=3, type=9, cpp_type=9, label=1,
-      has_default_value=False, default_value=_b("").decode('utf-8'),
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='items_game_url', full_name='csgo.CMsgUpdateItemSchema.items_game_url', index=3,
+      name='items_game_url', full_name='csgo.CMsgUpdateItemSchema.items_game_url', index=2,
       number=4, type=9, cpp_type=9, label=1,
       has_default_value=False, default_value=_b("").decode('utf-8'),
       message_type=None, enum_type=None, containing_type=None,
@@ -2010,8 +1962,8 @@ _CMSGUPDATEITEMSCHEMA = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3981,
-  serialized_end=4115,
+  serialized_start=3999,
+  serialized_end=4094,
 )
 
 
@@ -2041,8 +1993,8 @@ _CMSGGCERROR = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4117,
-  serialized_end=4150,
+  serialized_start=4096,
+  serialized_end=4129,
 )
 
 
@@ -2065,8 +2017,8 @@ _CMSGREQUESTINVENTORYREFRESH = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4152,
-  serialized_end=4181,
+  serialized_start=4131,
+  serialized_end=4160,
 )
 
 
@@ -2103,8 +2055,8 @@ _CMSGCONVARVALUE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4183,
-  serialized_end=4229,
+  serialized_start=4162,
+  serialized_end=4208,
 )
 
 
@@ -2134,8 +2086,8 @@ _CMSGREPLICATECONVARS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4231,
-  serialized_end=4293,
+  serialized_start=4210,
+  serialized_end=4272,
 )
 
 
@@ -2193,8 +2145,8 @@ _CMSGUSEITEM = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4296,
-  serialized_end=4438,
+  serialized_start=4275,
+  serialized_end=4417,
 )
 
 
@@ -2238,8 +2190,8 @@ _CMSGREPLAYUPLOADEDTOYOUTUBE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4440,
-  serialized_end=4540,
+  serialized_start=4419,
+  serialized_end=4519,
 )
 
 
@@ -2269,8 +2221,8 @@ _CMSGCONSUMABLEEXHAUSTED = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4542,
-  serialized_end=4588,
+  serialized_start=4521,
+  serialized_end=4567,
 )
 
 
@@ -2342,8 +2294,8 @@ _CMSGITEMACKNOWLEDGED__DEPRECATED = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4591,
-  serialized_end=4749,
+  serialized_start=4570,
+  serialized_end=4728,
 )
 
 
@@ -2387,8 +2339,8 @@ _CMSGSETITEMPOSITIONS_ITEMPOSITION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4841,
-  serialized_end=4914,
+  serialized_start=4820,
+  serialized_end=4893,
 )
 
 _CMSGSETITEMPOSITIONS = _descriptor.Descriptor(
@@ -2417,8 +2369,8 @@ _CMSGSETITEMPOSITIONS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4752,
-  serialized_end=4914,
+  serialized_start=4731,
+  serialized_end=4893,
 )
 
 
@@ -2490,8 +2442,8 @@ _CMSGGCREPORTABUSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4917,
-  serialized_end=5101,
+  serialized_start=4896,
+  serialized_end=5080,
 )
 
 
@@ -2535,8 +2487,8 @@ _CMSGGCREPORTABUSERESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5103,
-  serialized_end=5194,
+  serialized_start=5082,
+  serialized_end=5173,
 )
 
 
@@ -2580,8 +2532,8 @@ _CMSGGCNAMEITEMNOTIFICATION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5196,
-  serialized_end=5298,
+  serialized_start=5175,
+  serialized_end=5277,
 )
 
 
@@ -2632,8 +2584,8 @@ _CMSGGCCLIENTDISPLAYNOTIFICATION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5301,
-  serialized_end=5483,
+  serialized_start=5280,
+  serialized_end=5462,
 )
 
 
@@ -2663,8 +2615,8 @@ _CMSGGCSHOWITEMSPICKEDUP = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5485,
-  serialized_end=5534,
+  serialized_start=5464,
+  serialized_end=5513,
 )
 
 
@@ -2715,8 +2667,8 @@ _CMSGGCINCREMENTKILLCOUNTRESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5536,
-  serialized_end=5660,
+  serialized_start=5515,
+  serialized_end=5639,
 )
 
 
@@ -2781,8 +2733,8 @@ _CSOECONITEMDROPRATEBONUS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5663,
-  serialized_end=5806,
+  serialized_start=5642,
+  serialized_end=5785,
 )
 
 
@@ -2833,8 +2785,8 @@ _CSOECONITEMLEAGUEVIEWPASS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5808,
-  serialized_end=5920,
+  serialized_start=5787,
+  serialized_end=5899,
 )
 
 
@@ -2878,8 +2830,8 @@ _CSOECONITEMEVENTTICKET = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5922,
-  serialized_end=6001,
+  serialized_start=5901,
+  serialized_end=5980,
 )
 
 
@@ -2909,8 +2861,8 @@ _CMSGGCITEMPREVIEWITEMBOUGHTNOTIFICATION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6003,
-  serialized_end=6068,
+  serialized_start=5982,
+  serialized_end=6047,
 )
 
 
@@ -2940,8 +2892,8 @@ _CMSGGCSTOREPURCHASECANCEL = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6070,
-  serialized_end=6113,
+  serialized_start=6049,
+  serialized_end=6092,
 )
 
 
@@ -2971,8 +2923,8 @@ _CMSGGCSTOREPURCHASECANCELRESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6115,
-  serialized_end=6166,
+  serialized_start=6094,
+  serialized_end=6145,
 )
 
 
@@ -3002,8 +2954,8 @@ _CMSGGCSTOREPURCHASEFINALIZE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6168,
-  serialized_end=6213,
+  serialized_start=6147,
+  serialized_end=6192,
 )
 
 
@@ -3040,8 +2992,8 @@ _CMSGGCSTOREPURCHASEFINALIZERESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6215,
-  serialized_end=6286,
+  serialized_start=6194,
+  serialized_end=6265,
 )
 
 
@@ -3078,8 +3030,8 @@ _CMSGGCBANNEDWORDLISTREQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6288,
-  serialized_end=6361,
+  serialized_start=6267,
+  serialized_end=6340,
 )
 
 
@@ -3102,8 +3054,8 @@ _CMSGGCREQUESTANNOUNCEMENTS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6363,
-  serialized_end=6391,
+  serialized_start=6342,
+  serialized_end=6370,
 )
 
 
@@ -3154,8 +3106,8 @@ _CMSGGCREQUESTANNOUNCEMENTSRESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6394,
-  serialized_end=6524,
+  serialized_start=6373,
+  serialized_end=6503,
 )
 
 
@@ -3199,8 +3151,8 @@ _CMSGGCBANNEDWORD = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6526,
-  serialized_end=6648,
+  serialized_start=6505,
+  serialized_end=6627,
 )
 
 
@@ -3237,8 +3189,8 @@ _CMSGGCBANNEDWORDLISTRESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6650,
-  serialized_end=6750,
+  serialized_start=6629,
+  serialized_end=6729,
 )
 
 
@@ -3268,8 +3220,8 @@ _CMSGGCTOGCBANNEDWORDLISTBROADCAST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6752,
-  serialized_end=6842,
+  serialized_start=6731,
+  serialized_end=6821,
 )
 
 
@@ -3299,60 +3251,8 @@ _CMSGGCTOGCBANNEDWORDLISTUPDATED = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6844,
-  serialized_end=6895,
-)
-
-
-_CSOECONDEFAULTEQUIPPEDDEFINITIONINSTANCECLIENT = _descriptor.Descriptor(
-  name='CSOEconDefaultEquippedDefinitionInstanceClient',
-  full_name='csgo.CSOEconDefaultEquippedDefinitionInstanceClient',
-  filename=None,
-  file=DESCRIPTOR,
-  containing_type=None,
-  fields=[
-    _descriptor.FieldDescriptor(
-      name='account_id', full_name='csgo.CSOEconDefaultEquippedDefinitionInstanceClient.account_id', index=0,
-      number=1, type=13, cpp_type=3, label=1,
-      has_default_value=False, default_value=0,
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=_b('\200\246\035\001'), file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='item_definition', full_name='csgo.CSOEconDefaultEquippedDefinitionInstanceClient.item_definition', index=1,
-      number=2, type=13, cpp_type=3, label=1,
-      has_default_value=False, default_value=0,
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='class_id', full_name='csgo.CSOEconDefaultEquippedDefinitionInstanceClient.class_id', index=2,
-      number=3, type=13, cpp_type=3, label=1,
-      has_default_value=False, default_value=0,
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=_b('\200\246\035\001'), file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='slot_id', full_name='csgo.CSOEconDefaultEquippedDefinitionInstanceClient.slot_id', index=3,
-      number=4, type=13, cpp_type=3, label=1,
-      has_default_value=False, default_value=0,
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=_b('\200\246\035\001'), file=DESCRIPTOR),
-  ],
-  extensions=[
-  ],
-  nested_types=[],
-  enum_types=[
-  ],
-  serialized_options=None,
-  is_extendable=False,
-  syntax='proto2',
-  extension_ranges=[],
-  oneofs=[
-  ],
-  serialized_start=6898,
-  serialized_end=7044,
+  serialized_start=6823,
+  serialized_end=6874,
 )
 
 
@@ -3389,8 +3289,8 @@ _CMSGGCTOGCDIRTYSDOCACHE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7046,
-  serialized_end=7109,
+  serialized_start=6876,
+  serialized_end=6939,
 )
 
 
@@ -3427,8 +3327,8 @@ _CMSGGCTOGCDIRTYMULTIPLESDOCACHE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7111,
-  serialized_end=7182,
+  serialized_start=6941,
+  serialized_end=7012,
 )
 
 
@@ -3465,8 +3365,8 @@ _CMSGGCCOLLECTITEM = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7184,
-  serialized_end=7256,
+  serialized_start=7014,
+  serialized_end=7086,
 )
 
 
@@ -3489,8 +3389,8 @@ _CMSGSDONOMEMCACHED = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7258,
-  serialized_end=7278,
+  serialized_start=7088,
+  serialized_end=7108,
 )
 
 
@@ -3520,8 +3420,8 @@ _CMSGGCTOGCUPDATESQLKEYVALUE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7280,
-  serialized_end=7327,
+  serialized_start=7110,
+  serialized_end=7157,
 )
 
 
@@ -3551,8 +3451,8 @@ _CMSGGCTOGCISTRUSTEDSERVER = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7329,
-  serialized_end=7374,
+  serialized_start=7159,
+  serialized_end=7204,
 )
 
 
@@ -3582,8 +3482,8 @@ _CMSGGCTOGCISTRUSTEDSERVERRESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7376,
-  serialized_end=7431,
+  serialized_start=7206,
+  serialized_end=7261,
 )
 
 
@@ -3613,8 +3513,8 @@ _CMSGGCTOGCBROADCASTCONSOLECOMMAND = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7433,
-  serialized_end=7489,
+  serialized_start=7263,
+  serialized_end=7319,
 )
 
 
@@ -3644,8 +3544,8 @@ _CMSGGCSERVERVERSIONUPDATED = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7491,
-  serialized_end=7543,
+  serialized_start=7321,
+  serialized_end=7373,
 )
 
 
@@ -3675,8 +3575,8 @@ _CMSGGCCLIENTVERSIONUPDATED = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7545,
-  serialized_end=7597,
+  serialized_start=7375,
+  serialized_end=7427,
 )
 
 
@@ -3699,8 +3599,8 @@ _CMSGGCTOGCWEBAPIACCOUNTCHANGED = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7599,
-  serialized_end=7631,
+  serialized_start=7429,
+  serialized_end=7461,
 )
 
 
@@ -3744,8 +3644,8 @@ _CMSGGCTOGCREQUESTPASSPORTITEMGRANT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7633,
-  serialized_end=7727,
+  serialized_start=7463,
+  serialized_end=7557,
 )
 
 
@@ -3895,8 +3795,285 @@ _CMSGGAMESERVERINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7730,
-  serialized_end=8351,
+  serialized_start=7560,
+  serialized_end=8181,
+)
+
+
+_CSOECONEQUIPSLOT = _descriptor.Descriptor(
+  name='CSOEconEquipSlot',
+  full_name='csgo.CSOEconEquipSlot',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='account_id', full_name='csgo.CSOEconEquipSlot.account_id', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=_b('\200\246\035\001'), file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='class_id', full_name='csgo.CSOEconEquipSlot.class_id', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=_b('\200\246\035\001'), file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='slot_id', full_name='csgo.CSOEconEquipSlot.slot_id', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=_b('\200\246\035\001'), file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='item_id', full_name='csgo.CSOEconEquipSlot.item_id', index=3,
+      number=4, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='item_definition', full_name='csgo.CSOEconEquipSlot.item_definition', index=4,
+      number=5, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=8184,
+  serialized_end=8317,
+)
+
+
+_CMSGADJUSTEQUIPSLOT = _descriptor.Descriptor(
+  name='CMsgAdjustEquipSlot',
+  full_name='csgo.CMsgAdjustEquipSlot',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='class_id', full_name='csgo.CMsgAdjustEquipSlot.class_id', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='slot_id', full_name='csgo.CMsgAdjustEquipSlot.slot_id', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='item_id', full_name='csgo.CMsgAdjustEquipSlot.item_id', index=2,
+      number=3, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=8319,
+  serialized_end=8392,
+)
+
+
+_CMSGADJUSTEQUIPSLOTS = _descriptor.Descriptor(
+  name='CMsgAdjustEquipSlots',
+  full_name='csgo.CMsgAdjustEquipSlots',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='slots', full_name='csgo.CMsgAdjustEquipSlots.slots', index=0,
+      number=1, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='change_num', full_name='csgo.CMsgAdjustEquipSlots.change_num', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=8394,
+  serialized_end=8478,
+)
+
+
+_CMSGOPENCRATE = _descriptor.Descriptor(
+  name='CMsgOpenCrate',
+  full_name='csgo.CMsgOpenCrate',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='tool_item_id', full_name='csgo.CMsgOpenCrate.tool_item_id', index=0,
+      number=1, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='subject_item_id', full_name='csgo.CMsgOpenCrate.subject_item_id', index=1,
+      number=2, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='for_rental', full_name='csgo.CMsgOpenCrate.for_rental', index=2,
+      number=3, type=8, cpp_type=7, label=1,
+      has_default_value=False, default_value=False,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=8480,
+  serialized_end=8562,
+)
+
+
+_CSOECONRENTALHISTORY = _descriptor.Descriptor(
+  name='CSOEconRentalHistory',
+  full_name='csgo.CSOEconRentalHistory',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='account_id', full_name='csgo.CSOEconRentalHistory.account_id', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=_b('\200\246\035\001'), file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='crate_item_id', full_name='csgo.CSOEconRentalHistory.crate_item_id', index=1,
+      number=2, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=_b('\200\246\035\001'), file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='crate_def_index', full_name='csgo.CSOEconRentalHistory.crate_def_index', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='issue_date', full_name='csgo.CSOEconRentalHistory.issue_date', index=3,
+      number=4, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='expiration_date', full_name='csgo.CSOEconRentalHistory.expiration_date', index=4,
+      number=5, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=8565,
+  serialized_end=8712,
+)
+
+
+_CMSGACKNOWLEDGERENTALEXPIRATION = _descriptor.Descriptor(
+  name='CMsgAcknowledgeRentalExpiration',
+  full_name='csgo.CMsgAcknowledgeRentalExpiration',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='crate_item_id', full_name='csgo.CMsgAcknowledgeRentalExpiration.crate_item_id', index=0,
+      number=1, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=8714,
+  serialized_end=8770,
 )
 
 _CMSGGCSTOREPURCHASEINIT.fields_by_name['line_items'].message_type = _CGCSTOREPURCHASEINIT_LINEITEM
@@ -3915,6 +4092,7 @@ _CMSGGCBANNEDWORDLISTRESPONSE.fields_by_name['word_list'].message_type = _CMSGGC
 _CMSGGCTOGCBANNEDWORDLISTBROADCAST.fields_by_name['broadcast'].message_type = _CMSGGCBANNEDWORDLISTRESPONSE
 _CMSGGAMESERVERINFO.fields_by_name['server_type'].enum_type = _CMSGGAMESERVERINFO_SERVERTYPE
 _CMSGGAMESERVERINFO_SERVERTYPE.containing_type = _CMSGGAMESERVERINFO
+_CMSGADJUSTEQUIPSLOTS.fields_by_name['slots'].message_type = _CMSGADJUSTEQUIPSLOT
 DESCRIPTOR.message_types_by_name['CGCStorePurchaseInit_LineItem'] = _CGCSTOREPURCHASEINIT_LINEITEM
 DESCRIPTOR.message_types_by_name['CMsgGCStorePurchaseInit'] = _CMSGGCSTOREPURCHASEINIT
 DESCRIPTOR.message_types_by_name['CMsgGCStorePurchaseInitResponse'] = _CMSGGCSTOREPURCHASEINITRESPONSE
@@ -3943,8 +4121,6 @@ DESCRIPTOR.message_types_by_name['CMsgApplyEggEssence'] = _CMSGAPPLYEGGESSENCE
 DESCRIPTOR.message_types_by_name['CSOEconItemAttribute'] = _CSOECONITEMATTRIBUTE
 DESCRIPTOR.message_types_by_name['CSOEconItemEquipped'] = _CSOECONITEMEQUIPPED
 DESCRIPTOR.message_types_by_name['CSOEconItem'] = _CSOECONITEM
-DESCRIPTOR.message_types_by_name['CMsgAdjustItemEquippedState'] = _CMSGADJUSTITEMEQUIPPEDSTATE
-DESCRIPTOR.message_types_by_name['CMsgAdjustItemEquippedStateMulti'] = _CMSGADJUSTITEMEQUIPPEDSTATEMULTI
 DESCRIPTOR.message_types_by_name['CMsgSortItems'] = _CMSGSORTITEMS
 DESCRIPTOR.message_types_by_name['CSOEconClaimCode'] = _CSOECONCLAIMCODE
 DESCRIPTOR.message_types_by_name['CMsgStoreGetUserData'] = _CMSGSTOREGETUSERDATA
@@ -3980,7 +4156,6 @@ DESCRIPTOR.message_types_by_name['CMsgGCBannedWord'] = _CMSGGCBANNEDWORD
 DESCRIPTOR.message_types_by_name['CMsgGCBannedWordListResponse'] = _CMSGGCBANNEDWORDLISTRESPONSE
 DESCRIPTOR.message_types_by_name['CMsgGCToGCBannedWordListBroadcast'] = _CMSGGCTOGCBANNEDWORDLISTBROADCAST
 DESCRIPTOR.message_types_by_name['CMsgGCToGCBannedWordListUpdated'] = _CMSGGCTOGCBANNEDWORDLISTUPDATED
-DESCRIPTOR.message_types_by_name['CSOEconDefaultEquippedDefinitionInstanceClient'] = _CSOECONDEFAULTEQUIPPEDDEFINITIONINSTANCECLIENT
 DESCRIPTOR.message_types_by_name['CMsgGCToGCDirtySDOCache'] = _CMSGGCTOGCDIRTYSDOCACHE
 DESCRIPTOR.message_types_by_name['CMsgGCToGCDirtyMultipleSDOCache'] = _CMSGGCTOGCDIRTYMULTIPLESDOCACHE
 DESCRIPTOR.message_types_by_name['CMsgGCCollectItem'] = _CMSGGCCOLLECTITEM
@@ -3994,580 +4169,608 @@ DESCRIPTOR.message_types_by_name['CMsgGCClientVersionUpdated'] = _CMSGGCCLIENTVE
 DESCRIPTOR.message_types_by_name['CMsgGCToGCWebAPIAccountChanged'] = _CMSGGCTOGCWEBAPIACCOUNTCHANGED
 DESCRIPTOR.message_types_by_name['CMsgGCToGCRequestPassportItemGrant'] = _CMSGGCTOGCREQUESTPASSPORTITEMGRANT
 DESCRIPTOR.message_types_by_name['CMsgGameServerInfo'] = _CMSGGAMESERVERINFO
+DESCRIPTOR.message_types_by_name['CSOEconEquipSlot'] = _CSOECONEQUIPSLOT
+DESCRIPTOR.message_types_by_name['CMsgAdjustEquipSlot'] = _CMSGADJUSTEQUIPSLOT
+DESCRIPTOR.message_types_by_name['CMsgAdjustEquipSlots'] = _CMSGADJUSTEQUIPSLOTS
+DESCRIPTOR.message_types_by_name['CMsgOpenCrate'] = _CMSGOPENCRATE
+DESCRIPTOR.message_types_by_name['CSOEconRentalHistory'] = _CSOECONRENTALHISTORY
+DESCRIPTOR.message_types_by_name['CMsgAcknowledgeRentalExpiration'] = _CMSGACKNOWLEDGERENTALEXPIRATION
 DESCRIPTOR.enum_types_by_name['EGCBaseMsg'] = _EGCBASEMSG
 DESCRIPTOR.enum_types_by_name['EGCBaseProtoObjectTypes'] = _EGCBASEPROTOOBJECTTYPES
 DESCRIPTOR.enum_types_by_name['GC_BannedWordType'] = _GC_BANNEDWORDTYPE
 _sym_db.RegisterFileDescriptor(DESCRIPTOR)
 
-CGCStorePurchaseInit_LineItem = _reflection.GeneratedProtocolMessageType('CGCStorePurchaseInit_LineItem', (_message.Message,), dict(
-  DESCRIPTOR = _CGCSTOREPURCHASEINIT_LINEITEM,
-  __module__ = 'base_gcmessages_pb2'
+CGCStorePurchaseInit_LineItem = _reflection.GeneratedProtocolMessageType('CGCStorePurchaseInit_LineItem', (_message.Message,), {
+  'DESCRIPTOR' : _CGCSTOREPURCHASEINIT_LINEITEM,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CGCStorePurchaseInit_LineItem)
-  ))
+  })
 _sym_db.RegisterMessage(CGCStorePurchaseInit_LineItem)
 
-CMsgGCStorePurchaseInit = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseInit', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCSTOREPURCHASEINIT,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCStorePurchaseInit = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseInit', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCSTOREPURCHASEINIT,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCStorePurchaseInit)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCStorePurchaseInit)
 
-CMsgGCStorePurchaseInitResponse = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseInitResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCSTOREPURCHASEINITRESPONSE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCStorePurchaseInitResponse = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseInitResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCSTOREPURCHASEINITRESPONSE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCStorePurchaseInitResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCStorePurchaseInitResponse)
 
-CSOPartyInvite = _reflection.GeneratedProtocolMessageType('CSOPartyInvite', (_message.Message,), dict(
-  DESCRIPTOR = _CSOPARTYINVITE,
-  __module__ = 'base_gcmessages_pb2'
+CSOPartyInvite = _reflection.GeneratedProtocolMessageType('CSOPartyInvite', (_message.Message,), {
+  'DESCRIPTOR' : _CSOPARTYINVITE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOPartyInvite)
-  ))
+  })
 _sym_db.RegisterMessage(CSOPartyInvite)
 
-CSOLobbyInvite = _reflection.GeneratedProtocolMessageType('CSOLobbyInvite', (_message.Message,), dict(
-  DESCRIPTOR = _CSOLOBBYINVITE,
-  __module__ = 'base_gcmessages_pb2'
+CSOLobbyInvite = _reflection.GeneratedProtocolMessageType('CSOLobbyInvite', (_message.Message,), {
+  'DESCRIPTOR' : _CSOLOBBYINVITE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOLobbyInvite)
-  ))
+  })
 _sym_db.RegisterMessage(CSOLobbyInvite)
 
-CMsgSystemBroadcast = _reflection.GeneratedProtocolMessageType('CMsgSystemBroadcast', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSYSTEMBROADCAST,
-  __module__ = 'base_gcmessages_pb2'
+CMsgSystemBroadcast = _reflection.GeneratedProtocolMessageType('CMsgSystemBroadcast', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSYSTEMBROADCAST,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSystemBroadcast)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSystemBroadcast)
 
-CMsgInviteToParty = _reflection.GeneratedProtocolMessageType('CMsgInviteToParty', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGINVITETOPARTY,
-  __module__ = 'base_gcmessages_pb2'
+CMsgInviteToParty = _reflection.GeneratedProtocolMessageType('CMsgInviteToParty', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGINVITETOPARTY,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgInviteToParty)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgInviteToParty)
 
-CMsgInvitationCreated = _reflection.GeneratedProtocolMessageType('CMsgInvitationCreated', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGINVITATIONCREATED,
-  __module__ = 'base_gcmessages_pb2'
+CMsgInvitationCreated = _reflection.GeneratedProtocolMessageType('CMsgInvitationCreated', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGINVITATIONCREATED,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgInvitationCreated)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgInvitationCreated)
 
-CMsgPartyInviteResponse = _reflection.GeneratedProtocolMessageType('CMsgPartyInviteResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGPARTYINVITERESPONSE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgPartyInviteResponse = _reflection.GeneratedProtocolMessageType('CMsgPartyInviteResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGPARTYINVITERESPONSE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgPartyInviteResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgPartyInviteResponse)
 
-CMsgKickFromParty = _reflection.GeneratedProtocolMessageType('CMsgKickFromParty', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGKICKFROMPARTY,
-  __module__ = 'base_gcmessages_pb2'
+CMsgKickFromParty = _reflection.GeneratedProtocolMessageType('CMsgKickFromParty', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGKICKFROMPARTY,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgKickFromParty)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgKickFromParty)
 
-CMsgLeaveParty = _reflection.GeneratedProtocolMessageType('CMsgLeaveParty', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGLEAVEPARTY,
-  __module__ = 'base_gcmessages_pb2'
+CMsgLeaveParty = _reflection.GeneratedProtocolMessageType('CMsgLeaveParty', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGLEAVEPARTY,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgLeaveParty)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgLeaveParty)
 
-CMsgServerAvailable = _reflection.GeneratedProtocolMessageType('CMsgServerAvailable', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSERVERAVAILABLE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgServerAvailable = _reflection.GeneratedProtocolMessageType('CMsgServerAvailable', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSERVERAVAILABLE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgServerAvailable)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgServerAvailable)
 
-CMsgLANServerAvailable = _reflection.GeneratedProtocolMessageType('CMsgLANServerAvailable', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGLANSERVERAVAILABLE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgLANServerAvailable = _reflection.GeneratedProtocolMessageType('CMsgLANServerAvailable', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGLANSERVERAVAILABLE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgLANServerAvailable)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgLANServerAvailable)
 
-CSOEconGameAccountClient = _reflection.GeneratedProtocolMessageType('CSOEconGameAccountClient', (_message.Message,), dict(
-  DESCRIPTOR = _CSOECONGAMEACCOUNTCLIENT,
-  __module__ = 'base_gcmessages_pb2'
+CSOEconGameAccountClient = _reflection.GeneratedProtocolMessageType('CSOEconGameAccountClient', (_message.Message,), {
+  'DESCRIPTOR' : _CSOECONGAMEACCOUNTCLIENT,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOEconGameAccountClient)
-  ))
+  })
 _sym_db.RegisterMessage(CSOEconGameAccountClient)
 
-CSOItemCriteriaCondition = _reflection.GeneratedProtocolMessageType('CSOItemCriteriaCondition', (_message.Message,), dict(
-  DESCRIPTOR = _CSOITEMCRITERIACONDITION,
-  __module__ = 'base_gcmessages_pb2'
+CSOItemCriteriaCondition = _reflection.GeneratedProtocolMessageType('CSOItemCriteriaCondition', (_message.Message,), {
+  'DESCRIPTOR' : _CSOITEMCRITERIACONDITION,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOItemCriteriaCondition)
-  ))
+  })
 _sym_db.RegisterMessage(CSOItemCriteriaCondition)
 
-CSOItemCriteria = _reflection.GeneratedProtocolMessageType('CSOItemCriteria', (_message.Message,), dict(
-  DESCRIPTOR = _CSOITEMCRITERIA,
-  __module__ = 'base_gcmessages_pb2'
+CSOItemCriteria = _reflection.GeneratedProtocolMessageType('CSOItemCriteria', (_message.Message,), {
+  'DESCRIPTOR' : _CSOITEMCRITERIA,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOItemCriteria)
-  ))
+  })
 _sym_db.RegisterMessage(CSOItemCriteria)
 
-CSOItemRecipe = _reflection.GeneratedProtocolMessageType('CSOItemRecipe', (_message.Message,), dict(
-  DESCRIPTOR = _CSOITEMRECIPE,
-  __module__ = 'base_gcmessages_pb2'
+CSOItemRecipe = _reflection.GeneratedProtocolMessageType('CSOItemRecipe', (_message.Message,), {
+  'DESCRIPTOR' : _CSOITEMRECIPE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOItemRecipe)
-  ))
+  })
 _sym_db.RegisterMessage(CSOItemRecipe)
 
-CMsgDevNewItemRequest = _reflection.GeneratedProtocolMessageType('CMsgDevNewItemRequest', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGDEVNEWITEMREQUEST,
-  __module__ = 'base_gcmessages_pb2'
+CMsgDevNewItemRequest = _reflection.GeneratedProtocolMessageType('CMsgDevNewItemRequest', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGDEVNEWITEMREQUEST,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgDevNewItemRequest)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgDevNewItemRequest)
 
-CMsgIncrementKillCountAttribute = _reflection.GeneratedProtocolMessageType('CMsgIncrementKillCountAttribute', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGINCREMENTKILLCOUNTATTRIBUTE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgIncrementKillCountAttribute = _reflection.GeneratedProtocolMessageType('CMsgIncrementKillCountAttribute', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGINCREMENTKILLCOUNTATTRIBUTE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgIncrementKillCountAttribute)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgIncrementKillCountAttribute)
 
-CMsgApplySticker = _reflection.GeneratedProtocolMessageType('CMsgApplySticker', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGAPPLYSTICKER,
-  __module__ = 'base_gcmessages_pb2'
+CMsgApplySticker = _reflection.GeneratedProtocolMessageType('CMsgApplySticker', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGAPPLYSTICKER,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgApplySticker)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgApplySticker)
 
-CMsgModifyItemAttribute = _reflection.GeneratedProtocolMessageType('CMsgModifyItemAttribute', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGMODIFYITEMATTRIBUTE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgModifyItemAttribute = _reflection.GeneratedProtocolMessageType('CMsgModifyItemAttribute', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGMODIFYITEMATTRIBUTE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgModifyItemAttribute)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgModifyItemAttribute)
 
-CMsgApplyStatTrakSwap = _reflection.GeneratedProtocolMessageType('CMsgApplyStatTrakSwap', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGAPPLYSTATTRAKSWAP,
-  __module__ = 'base_gcmessages_pb2'
+CMsgApplyStatTrakSwap = _reflection.GeneratedProtocolMessageType('CMsgApplyStatTrakSwap', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGAPPLYSTATTRAKSWAP,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgApplyStatTrakSwap)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgApplyStatTrakSwap)
 
-CMsgApplyStrangePart = _reflection.GeneratedProtocolMessageType('CMsgApplyStrangePart', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGAPPLYSTRANGEPART,
-  __module__ = 'base_gcmessages_pb2'
+CMsgApplyStrangePart = _reflection.GeneratedProtocolMessageType('CMsgApplyStrangePart', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGAPPLYSTRANGEPART,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgApplyStrangePart)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgApplyStrangePart)
 
-CMsgApplyPennantUpgrade = _reflection.GeneratedProtocolMessageType('CMsgApplyPennantUpgrade', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGAPPLYPENNANTUPGRADE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgApplyPennantUpgrade = _reflection.GeneratedProtocolMessageType('CMsgApplyPennantUpgrade', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGAPPLYPENNANTUPGRADE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgApplyPennantUpgrade)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgApplyPennantUpgrade)
 
-CMsgApplyEggEssence = _reflection.GeneratedProtocolMessageType('CMsgApplyEggEssence', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGAPPLYEGGESSENCE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgApplyEggEssence = _reflection.GeneratedProtocolMessageType('CMsgApplyEggEssence', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGAPPLYEGGESSENCE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgApplyEggEssence)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgApplyEggEssence)
 
-CSOEconItemAttribute = _reflection.GeneratedProtocolMessageType('CSOEconItemAttribute', (_message.Message,), dict(
-  DESCRIPTOR = _CSOECONITEMATTRIBUTE,
-  __module__ = 'base_gcmessages_pb2'
+CSOEconItemAttribute = _reflection.GeneratedProtocolMessageType('CSOEconItemAttribute', (_message.Message,), {
+  'DESCRIPTOR' : _CSOECONITEMATTRIBUTE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOEconItemAttribute)
-  ))
+  })
 _sym_db.RegisterMessage(CSOEconItemAttribute)
 
-CSOEconItemEquipped = _reflection.GeneratedProtocolMessageType('CSOEconItemEquipped', (_message.Message,), dict(
-  DESCRIPTOR = _CSOECONITEMEQUIPPED,
-  __module__ = 'base_gcmessages_pb2'
+CSOEconItemEquipped = _reflection.GeneratedProtocolMessageType('CSOEconItemEquipped', (_message.Message,), {
+  'DESCRIPTOR' : _CSOECONITEMEQUIPPED,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOEconItemEquipped)
-  ))
+  })
 _sym_db.RegisterMessage(CSOEconItemEquipped)
 
-CSOEconItem = _reflection.GeneratedProtocolMessageType('CSOEconItem', (_message.Message,), dict(
-  DESCRIPTOR = _CSOECONITEM,
-  __module__ = 'base_gcmessages_pb2'
+CSOEconItem = _reflection.GeneratedProtocolMessageType('CSOEconItem', (_message.Message,), {
+  'DESCRIPTOR' : _CSOECONITEM,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOEconItem)
-  ))
+  })
 _sym_db.RegisterMessage(CSOEconItem)
 
-CMsgAdjustItemEquippedState = _reflection.GeneratedProtocolMessageType('CMsgAdjustItemEquippedState', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGADJUSTITEMEQUIPPEDSTATE,
-  __module__ = 'base_gcmessages_pb2'
-  # @@protoc_insertion_point(class_scope:csgo.CMsgAdjustItemEquippedState)
-  ))
-_sym_db.RegisterMessage(CMsgAdjustItemEquippedState)
-
-CMsgAdjustItemEquippedStateMulti = _reflection.GeneratedProtocolMessageType('CMsgAdjustItemEquippedStateMulti', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGADJUSTITEMEQUIPPEDSTATEMULTI,
-  __module__ = 'base_gcmessages_pb2'
-  # @@protoc_insertion_point(class_scope:csgo.CMsgAdjustItemEquippedStateMulti)
-  ))
-_sym_db.RegisterMessage(CMsgAdjustItemEquippedStateMulti)
-
-CMsgSortItems = _reflection.GeneratedProtocolMessageType('CMsgSortItems', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSORTITEMS,
-  __module__ = 'base_gcmessages_pb2'
+CMsgSortItems = _reflection.GeneratedProtocolMessageType('CMsgSortItems', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSORTITEMS,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSortItems)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSortItems)
 
-CSOEconClaimCode = _reflection.GeneratedProtocolMessageType('CSOEconClaimCode', (_message.Message,), dict(
-  DESCRIPTOR = _CSOECONCLAIMCODE,
-  __module__ = 'base_gcmessages_pb2'
+CSOEconClaimCode = _reflection.GeneratedProtocolMessageType('CSOEconClaimCode', (_message.Message,), {
+  'DESCRIPTOR' : _CSOECONCLAIMCODE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOEconClaimCode)
-  ))
+  })
 _sym_db.RegisterMessage(CSOEconClaimCode)
 
-CMsgStoreGetUserData = _reflection.GeneratedProtocolMessageType('CMsgStoreGetUserData', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSTOREGETUSERDATA,
-  __module__ = 'base_gcmessages_pb2'
+CMsgStoreGetUserData = _reflection.GeneratedProtocolMessageType('CMsgStoreGetUserData', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSTOREGETUSERDATA,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgStoreGetUserData)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgStoreGetUserData)
 
-CMsgStoreGetUserDataResponse = _reflection.GeneratedProtocolMessageType('CMsgStoreGetUserDataResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSTOREGETUSERDATARESPONSE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgStoreGetUserDataResponse = _reflection.GeneratedProtocolMessageType('CMsgStoreGetUserDataResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSTOREGETUSERDATARESPONSE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgStoreGetUserDataResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgStoreGetUserDataResponse)
 
-CMsgUpdateItemSchema = _reflection.GeneratedProtocolMessageType('CMsgUpdateItemSchema', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGUPDATEITEMSCHEMA,
-  __module__ = 'base_gcmessages_pb2'
+CMsgUpdateItemSchema = _reflection.GeneratedProtocolMessageType('CMsgUpdateItemSchema', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGUPDATEITEMSCHEMA,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgUpdateItemSchema)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgUpdateItemSchema)
 
-CMsgGCError = _reflection.GeneratedProtocolMessageType('CMsgGCError', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCERROR,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCError = _reflection.GeneratedProtocolMessageType('CMsgGCError', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCERROR,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCError)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCError)
 
-CMsgRequestInventoryRefresh = _reflection.GeneratedProtocolMessageType('CMsgRequestInventoryRefresh', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGREQUESTINVENTORYREFRESH,
-  __module__ = 'base_gcmessages_pb2'
+CMsgRequestInventoryRefresh = _reflection.GeneratedProtocolMessageType('CMsgRequestInventoryRefresh', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGREQUESTINVENTORYREFRESH,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgRequestInventoryRefresh)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgRequestInventoryRefresh)
 
-CMsgConVarValue = _reflection.GeneratedProtocolMessageType('CMsgConVarValue', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGCONVARVALUE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgConVarValue = _reflection.GeneratedProtocolMessageType('CMsgConVarValue', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGCONVARVALUE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgConVarValue)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgConVarValue)
 
-CMsgReplicateConVars = _reflection.GeneratedProtocolMessageType('CMsgReplicateConVars', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGREPLICATECONVARS,
-  __module__ = 'base_gcmessages_pb2'
+CMsgReplicateConVars = _reflection.GeneratedProtocolMessageType('CMsgReplicateConVars', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGREPLICATECONVARS,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgReplicateConVars)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgReplicateConVars)
 
-CMsgUseItem = _reflection.GeneratedProtocolMessageType('CMsgUseItem', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGUSEITEM,
-  __module__ = 'base_gcmessages_pb2'
+CMsgUseItem = _reflection.GeneratedProtocolMessageType('CMsgUseItem', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGUSEITEM,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgUseItem)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgUseItem)
 
-CMsgReplayUploadedToYouTube = _reflection.GeneratedProtocolMessageType('CMsgReplayUploadedToYouTube', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGREPLAYUPLOADEDTOYOUTUBE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgReplayUploadedToYouTube = _reflection.GeneratedProtocolMessageType('CMsgReplayUploadedToYouTube', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGREPLAYUPLOADEDTOYOUTUBE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgReplayUploadedToYouTube)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgReplayUploadedToYouTube)
 
-CMsgConsumableExhausted = _reflection.GeneratedProtocolMessageType('CMsgConsumableExhausted', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGCONSUMABLEEXHAUSTED,
-  __module__ = 'base_gcmessages_pb2'
+CMsgConsumableExhausted = _reflection.GeneratedProtocolMessageType('CMsgConsumableExhausted', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGCONSUMABLEEXHAUSTED,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgConsumableExhausted)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgConsumableExhausted)
 
-CMsgItemAcknowledged__DEPRECATED = _reflection.GeneratedProtocolMessageType('CMsgItemAcknowledged__DEPRECATED', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGITEMACKNOWLEDGED__DEPRECATED,
-  __module__ = 'base_gcmessages_pb2'
+CMsgItemAcknowledged__DEPRECATED = _reflection.GeneratedProtocolMessageType('CMsgItemAcknowledged__DEPRECATED', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGITEMACKNOWLEDGED__DEPRECATED,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgItemAcknowledged__DEPRECATED)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgItemAcknowledged__DEPRECATED)
 
-CMsgSetItemPositions = _reflection.GeneratedProtocolMessageType('CMsgSetItemPositions', (_message.Message,), dict(
+CMsgSetItemPositions = _reflection.GeneratedProtocolMessageType('CMsgSetItemPositions', (_message.Message,), {
 
-  ItemPosition = _reflection.GeneratedProtocolMessageType('ItemPosition', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGSETITEMPOSITIONS_ITEMPOSITION,
-    __module__ = 'base_gcmessages_pb2'
+  'ItemPosition' : _reflection.GeneratedProtocolMessageType('ItemPosition', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGSETITEMPOSITIONS_ITEMPOSITION,
+    '__module__' : 'base_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgSetItemPositions.ItemPosition)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGSETITEMPOSITIONS,
-  __module__ = 'base_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGSETITEMPOSITIONS,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSetItemPositions)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSetItemPositions)
 _sym_db.RegisterMessage(CMsgSetItemPositions.ItemPosition)
 
-CMsgGCReportAbuse = _reflection.GeneratedProtocolMessageType('CMsgGCReportAbuse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCREPORTABUSE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCReportAbuse = _reflection.GeneratedProtocolMessageType('CMsgGCReportAbuse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCREPORTABUSE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCReportAbuse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCReportAbuse)
 
-CMsgGCReportAbuseResponse = _reflection.GeneratedProtocolMessageType('CMsgGCReportAbuseResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCREPORTABUSERESPONSE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCReportAbuseResponse = _reflection.GeneratedProtocolMessageType('CMsgGCReportAbuseResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCREPORTABUSERESPONSE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCReportAbuseResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCReportAbuseResponse)
 
-CMsgGCNameItemNotification = _reflection.GeneratedProtocolMessageType('CMsgGCNameItemNotification', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCNAMEITEMNOTIFICATION,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCNameItemNotification = _reflection.GeneratedProtocolMessageType('CMsgGCNameItemNotification', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCNAMEITEMNOTIFICATION,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCNameItemNotification)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCNameItemNotification)
 
-CMsgGCClientDisplayNotification = _reflection.GeneratedProtocolMessageType('CMsgGCClientDisplayNotification', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCLIENTDISPLAYNOTIFICATION,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCClientDisplayNotification = _reflection.GeneratedProtocolMessageType('CMsgGCClientDisplayNotification', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCLIENTDISPLAYNOTIFICATION,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCClientDisplayNotification)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCClientDisplayNotification)
 
-CMsgGCShowItemsPickedUp = _reflection.GeneratedProtocolMessageType('CMsgGCShowItemsPickedUp', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCSHOWITEMSPICKEDUP,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCShowItemsPickedUp = _reflection.GeneratedProtocolMessageType('CMsgGCShowItemsPickedUp', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCSHOWITEMSPICKEDUP,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCShowItemsPickedUp)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCShowItemsPickedUp)
 
-CMsgGCIncrementKillCountResponse = _reflection.GeneratedProtocolMessageType('CMsgGCIncrementKillCountResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCINCREMENTKILLCOUNTRESPONSE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCIncrementKillCountResponse = _reflection.GeneratedProtocolMessageType('CMsgGCIncrementKillCountResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCINCREMENTKILLCOUNTRESPONSE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCIncrementKillCountResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCIncrementKillCountResponse)
 
-CSOEconItemDropRateBonus = _reflection.GeneratedProtocolMessageType('CSOEconItemDropRateBonus', (_message.Message,), dict(
-  DESCRIPTOR = _CSOECONITEMDROPRATEBONUS,
-  __module__ = 'base_gcmessages_pb2'
+CSOEconItemDropRateBonus = _reflection.GeneratedProtocolMessageType('CSOEconItemDropRateBonus', (_message.Message,), {
+  'DESCRIPTOR' : _CSOECONITEMDROPRATEBONUS,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOEconItemDropRateBonus)
-  ))
+  })
 _sym_db.RegisterMessage(CSOEconItemDropRateBonus)
 
-CSOEconItemLeagueViewPass = _reflection.GeneratedProtocolMessageType('CSOEconItemLeagueViewPass', (_message.Message,), dict(
-  DESCRIPTOR = _CSOECONITEMLEAGUEVIEWPASS,
-  __module__ = 'base_gcmessages_pb2'
+CSOEconItemLeagueViewPass = _reflection.GeneratedProtocolMessageType('CSOEconItemLeagueViewPass', (_message.Message,), {
+  'DESCRIPTOR' : _CSOECONITEMLEAGUEVIEWPASS,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOEconItemLeagueViewPass)
-  ))
+  })
 _sym_db.RegisterMessage(CSOEconItemLeagueViewPass)
 
-CSOEconItemEventTicket = _reflection.GeneratedProtocolMessageType('CSOEconItemEventTicket', (_message.Message,), dict(
-  DESCRIPTOR = _CSOECONITEMEVENTTICKET,
-  __module__ = 'base_gcmessages_pb2'
+CSOEconItemEventTicket = _reflection.GeneratedProtocolMessageType('CSOEconItemEventTicket', (_message.Message,), {
+  'DESCRIPTOR' : _CSOECONITEMEVENTTICKET,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOEconItemEventTicket)
-  ))
+  })
 _sym_db.RegisterMessage(CSOEconItemEventTicket)
 
-CMsgGCItemPreviewItemBoughtNotification = _reflection.GeneratedProtocolMessageType('CMsgGCItemPreviewItemBoughtNotification', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCITEMPREVIEWITEMBOUGHTNOTIFICATION,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCItemPreviewItemBoughtNotification = _reflection.GeneratedProtocolMessageType('CMsgGCItemPreviewItemBoughtNotification', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCITEMPREVIEWITEMBOUGHTNOTIFICATION,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCItemPreviewItemBoughtNotification)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCItemPreviewItemBoughtNotification)
 
-CMsgGCStorePurchaseCancel = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseCancel', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCSTOREPURCHASECANCEL,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCStorePurchaseCancel = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseCancel', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCSTOREPURCHASECANCEL,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCStorePurchaseCancel)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCStorePurchaseCancel)
 
-CMsgGCStorePurchaseCancelResponse = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseCancelResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCSTOREPURCHASECANCELRESPONSE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCStorePurchaseCancelResponse = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseCancelResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCSTOREPURCHASECANCELRESPONSE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCStorePurchaseCancelResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCStorePurchaseCancelResponse)
 
-CMsgGCStorePurchaseFinalize = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseFinalize', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCSTOREPURCHASEFINALIZE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCStorePurchaseFinalize = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseFinalize', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCSTOREPURCHASEFINALIZE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCStorePurchaseFinalize)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCStorePurchaseFinalize)
 
-CMsgGCStorePurchaseFinalizeResponse = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseFinalizeResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCSTOREPURCHASEFINALIZERESPONSE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCStorePurchaseFinalizeResponse = _reflection.GeneratedProtocolMessageType('CMsgGCStorePurchaseFinalizeResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCSTOREPURCHASEFINALIZERESPONSE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCStorePurchaseFinalizeResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCStorePurchaseFinalizeResponse)
 
-CMsgGCBannedWordListRequest = _reflection.GeneratedProtocolMessageType('CMsgGCBannedWordListRequest', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCBANNEDWORDLISTREQUEST,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCBannedWordListRequest = _reflection.GeneratedProtocolMessageType('CMsgGCBannedWordListRequest', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCBANNEDWORDLISTREQUEST,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCBannedWordListRequest)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCBannedWordListRequest)
 
-CMsgGCRequestAnnouncements = _reflection.GeneratedProtocolMessageType('CMsgGCRequestAnnouncements', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCREQUESTANNOUNCEMENTS,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCRequestAnnouncements = _reflection.GeneratedProtocolMessageType('CMsgGCRequestAnnouncements', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCREQUESTANNOUNCEMENTS,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCRequestAnnouncements)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCRequestAnnouncements)
 
-CMsgGCRequestAnnouncementsResponse = _reflection.GeneratedProtocolMessageType('CMsgGCRequestAnnouncementsResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCREQUESTANNOUNCEMENTSRESPONSE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCRequestAnnouncementsResponse = _reflection.GeneratedProtocolMessageType('CMsgGCRequestAnnouncementsResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCREQUESTANNOUNCEMENTSRESPONSE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCRequestAnnouncementsResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCRequestAnnouncementsResponse)
 
-CMsgGCBannedWord = _reflection.GeneratedProtocolMessageType('CMsgGCBannedWord', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCBANNEDWORD,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCBannedWord = _reflection.GeneratedProtocolMessageType('CMsgGCBannedWord', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCBANNEDWORD,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCBannedWord)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCBannedWord)
 
-CMsgGCBannedWordListResponse = _reflection.GeneratedProtocolMessageType('CMsgGCBannedWordListResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCBANNEDWORDLISTRESPONSE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCBannedWordListResponse = _reflection.GeneratedProtocolMessageType('CMsgGCBannedWordListResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCBANNEDWORDLISTRESPONSE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCBannedWordListResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCBannedWordListResponse)
 
-CMsgGCToGCBannedWordListBroadcast = _reflection.GeneratedProtocolMessageType('CMsgGCToGCBannedWordListBroadcast', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCTOGCBANNEDWORDLISTBROADCAST,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCToGCBannedWordListBroadcast = _reflection.GeneratedProtocolMessageType('CMsgGCToGCBannedWordListBroadcast', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCTOGCBANNEDWORDLISTBROADCAST,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCToGCBannedWordListBroadcast)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCToGCBannedWordListBroadcast)
 
-CMsgGCToGCBannedWordListUpdated = _reflection.GeneratedProtocolMessageType('CMsgGCToGCBannedWordListUpdated', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCTOGCBANNEDWORDLISTUPDATED,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCToGCBannedWordListUpdated = _reflection.GeneratedProtocolMessageType('CMsgGCToGCBannedWordListUpdated', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCTOGCBANNEDWORDLISTUPDATED,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCToGCBannedWordListUpdated)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCToGCBannedWordListUpdated)
 
-CSOEconDefaultEquippedDefinitionInstanceClient = _reflection.GeneratedProtocolMessageType('CSOEconDefaultEquippedDefinitionInstanceClient', (_message.Message,), dict(
-  DESCRIPTOR = _CSOECONDEFAULTEQUIPPEDDEFINITIONINSTANCECLIENT,
-  __module__ = 'base_gcmessages_pb2'
-  # @@protoc_insertion_point(class_scope:csgo.CSOEconDefaultEquippedDefinitionInstanceClient)
-  ))
-_sym_db.RegisterMessage(CSOEconDefaultEquippedDefinitionInstanceClient)
-
-CMsgGCToGCDirtySDOCache = _reflection.GeneratedProtocolMessageType('CMsgGCToGCDirtySDOCache', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCTOGCDIRTYSDOCACHE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCToGCDirtySDOCache = _reflection.GeneratedProtocolMessageType('CMsgGCToGCDirtySDOCache', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCTOGCDIRTYSDOCACHE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCToGCDirtySDOCache)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCToGCDirtySDOCache)
 
-CMsgGCToGCDirtyMultipleSDOCache = _reflection.GeneratedProtocolMessageType('CMsgGCToGCDirtyMultipleSDOCache', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCTOGCDIRTYMULTIPLESDOCACHE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCToGCDirtyMultipleSDOCache = _reflection.GeneratedProtocolMessageType('CMsgGCToGCDirtyMultipleSDOCache', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCTOGCDIRTYMULTIPLESDOCACHE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCToGCDirtyMultipleSDOCache)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCToGCDirtyMultipleSDOCache)
 
-CMsgGCCollectItem = _reflection.GeneratedProtocolMessageType('CMsgGCCollectItem', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCOLLECTITEM,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCCollectItem = _reflection.GeneratedProtocolMessageType('CMsgGCCollectItem', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCOLLECTITEM,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCollectItem)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCollectItem)
 
-CMsgSDONoMemcached = _reflection.GeneratedProtocolMessageType('CMsgSDONoMemcached', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSDONOMEMCACHED,
-  __module__ = 'base_gcmessages_pb2'
+CMsgSDONoMemcached = _reflection.GeneratedProtocolMessageType('CMsgSDONoMemcached', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSDONOMEMCACHED,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSDONoMemcached)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSDONoMemcached)
 
-CMsgGCToGCUpdateSQLKeyValue = _reflection.GeneratedProtocolMessageType('CMsgGCToGCUpdateSQLKeyValue', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCTOGCUPDATESQLKEYVALUE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCToGCUpdateSQLKeyValue = _reflection.GeneratedProtocolMessageType('CMsgGCToGCUpdateSQLKeyValue', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCTOGCUPDATESQLKEYVALUE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCToGCUpdateSQLKeyValue)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCToGCUpdateSQLKeyValue)
 
-CMsgGCToGCIsTrustedServer = _reflection.GeneratedProtocolMessageType('CMsgGCToGCIsTrustedServer', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCTOGCISTRUSTEDSERVER,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCToGCIsTrustedServer = _reflection.GeneratedProtocolMessageType('CMsgGCToGCIsTrustedServer', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCTOGCISTRUSTEDSERVER,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCToGCIsTrustedServer)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCToGCIsTrustedServer)
 
-CMsgGCToGCIsTrustedServerResponse = _reflection.GeneratedProtocolMessageType('CMsgGCToGCIsTrustedServerResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCTOGCISTRUSTEDSERVERRESPONSE,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCToGCIsTrustedServerResponse = _reflection.GeneratedProtocolMessageType('CMsgGCToGCIsTrustedServerResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCTOGCISTRUSTEDSERVERRESPONSE,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCToGCIsTrustedServerResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCToGCIsTrustedServerResponse)
 
-CMsgGCToGCBroadcastConsoleCommand = _reflection.GeneratedProtocolMessageType('CMsgGCToGCBroadcastConsoleCommand', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCTOGCBROADCASTCONSOLECOMMAND,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCToGCBroadcastConsoleCommand = _reflection.GeneratedProtocolMessageType('CMsgGCToGCBroadcastConsoleCommand', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCTOGCBROADCASTCONSOLECOMMAND,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCToGCBroadcastConsoleCommand)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCToGCBroadcastConsoleCommand)
 
-CMsgGCServerVersionUpdated = _reflection.GeneratedProtocolMessageType('CMsgGCServerVersionUpdated', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCSERVERVERSIONUPDATED,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCServerVersionUpdated = _reflection.GeneratedProtocolMessageType('CMsgGCServerVersionUpdated', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCSERVERVERSIONUPDATED,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCServerVersionUpdated)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCServerVersionUpdated)
 
-CMsgGCClientVersionUpdated = _reflection.GeneratedProtocolMessageType('CMsgGCClientVersionUpdated', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCLIENTVERSIONUPDATED,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCClientVersionUpdated = _reflection.GeneratedProtocolMessageType('CMsgGCClientVersionUpdated', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCLIENTVERSIONUPDATED,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCClientVersionUpdated)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCClientVersionUpdated)
 
-CMsgGCToGCWebAPIAccountChanged = _reflection.GeneratedProtocolMessageType('CMsgGCToGCWebAPIAccountChanged', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCTOGCWEBAPIACCOUNTCHANGED,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCToGCWebAPIAccountChanged = _reflection.GeneratedProtocolMessageType('CMsgGCToGCWebAPIAccountChanged', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCTOGCWEBAPIACCOUNTCHANGED,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCToGCWebAPIAccountChanged)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCToGCWebAPIAccountChanged)
 
-CMsgGCToGCRequestPassportItemGrant = _reflection.GeneratedProtocolMessageType('CMsgGCToGCRequestPassportItemGrant', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCTOGCREQUESTPASSPORTITEMGRANT,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGCToGCRequestPassportItemGrant = _reflection.GeneratedProtocolMessageType('CMsgGCToGCRequestPassportItemGrant', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCTOGCREQUESTPASSPORTITEMGRANT,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCToGCRequestPassportItemGrant)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCToGCRequestPassportItemGrant)
 
-CMsgGameServerInfo = _reflection.GeneratedProtocolMessageType('CMsgGameServerInfo', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGAMESERVERINFO,
-  __module__ = 'base_gcmessages_pb2'
+CMsgGameServerInfo = _reflection.GeneratedProtocolMessageType('CMsgGameServerInfo', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGAMESERVERINFO,
+  '__module__' : 'base_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGameServerInfo)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGameServerInfo)
 
+CSOEconEquipSlot = _reflection.GeneratedProtocolMessageType('CSOEconEquipSlot', (_message.Message,), {
+  'DESCRIPTOR' : _CSOECONEQUIPSLOT,
+  '__module__' : 'base_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CSOEconEquipSlot)
+  })
+_sym_db.RegisterMessage(CSOEconEquipSlot)
 
-DESCRIPTOR._options = None
+CMsgAdjustEquipSlot = _reflection.GeneratedProtocolMessageType('CMsgAdjustEquipSlot', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGADJUSTEQUIPSLOT,
+  '__module__' : 'base_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgAdjustEquipSlot)
+  })
+_sym_db.RegisterMessage(CMsgAdjustEquipSlot)
+
+CMsgAdjustEquipSlots = _reflection.GeneratedProtocolMessageType('CMsgAdjustEquipSlots', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGADJUSTEQUIPSLOTS,
+  '__module__' : 'base_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgAdjustEquipSlots)
+  })
+_sym_db.RegisterMessage(CMsgAdjustEquipSlots)
+
+CMsgOpenCrate = _reflection.GeneratedProtocolMessageType('CMsgOpenCrate', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGOPENCRATE,
+  '__module__' : 'base_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgOpenCrate)
+  })
+_sym_db.RegisterMessage(CMsgOpenCrate)
+
+CSOEconRentalHistory = _reflection.GeneratedProtocolMessageType('CSOEconRentalHistory', (_message.Message,), {
+  'DESCRIPTOR' : _CSOECONRENTALHISTORY,
+  '__module__' : 'base_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CSOEconRentalHistory)
+  })
+_sym_db.RegisterMessage(CSOEconRentalHistory)
+
+CMsgAcknowledgeRentalExpiration = _reflection.GeneratedProtocolMessageType('CMsgAcknowledgeRentalExpiration', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGACKNOWLEDGERENTALEXPIRATION,
+  '__module__' : 'base_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgAcknowledgeRentalExpiration)
+  })
+_sym_db.RegisterMessage(CMsgAcknowledgeRentalExpiration)
+
+
 _CSOPARTYINVITE.fields_by_name['group_id']._options = None
 _CSOLOBBYINVITE.fields_by_name['group_id']._options = None
 _CMSGGCINCREMENTKILLCOUNTRESPONSE.fields_by_name['killer_account_id']._options = None
 _CSOECONITEMLEAGUEVIEWPASS.fields_by_name['account_id']._options = None
 _CSOECONITEMLEAGUEVIEWPASS.fields_by_name['league_id']._options = None
-_CSOECONDEFAULTEQUIPPEDDEFINITIONINSTANCECLIENT.fields_by_name['account_id']._options = None
-_CSOECONDEFAULTEQUIPPEDDEFINITIONINSTANCECLIENT.fields_by_name['class_id']._options = None
-_CSOECONDEFAULTEQUIPPEDDEFINITIONINSTANCECLIENT.fields_by_name['slot_id']._options = None
+_CSOECONEQUIPSLOT.fields_by_name['account_id']._options = None
+_CSOECONEQUIPSLOT.fields_by_name['class_id']._options = None
+_CSOECONEQUIPSLOT.fields_by_name['slot_id']._options = None
+_CSOECONRENTALHISTORY.fields_by_name['account_id']._options = None
+_CSOECONRENTALHISTORY.fields_by_name['crate_item_id']._options = None
 # @@protoc_insertion_point(module_scope)

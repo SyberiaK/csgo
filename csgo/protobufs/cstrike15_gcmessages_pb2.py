@@ -16,16 +16,17 @@ _sym_db = _symbol_database.Default()
 
 import csgo.protobufs.steammessages_pb2 as steammessages__pb2
 import csgo.protobufs.engine_gcmessages_pb2 as engine__gcmessages__pb2
+import csgo.protobufs.gcsdk_gcmessages_pb2 as gcsdk__gcmessages__pb2
 
 
 DESCRIPTOR = _descriptor.FileDescriptor(
   name='cstrike15_gcmessages.proto',
   package='csgo',
   syntax='proto2',
-  serialized_options=_b('H\001\220\001\000'),
-  serialized_pb=_b('\n\x1a\x63strike15_gcmessages.proto\x12\x04\x63sgo\x1a\x13steammessages.proto\x1a\x17\x65ngine_gcmessages.proto\"=\n\x0eGameServerPing\x12\x0c\n\x04ping\x18\x02 \x01(\x05\x12\n\n\x02ip\x18\x03 \x01(\r\x12\x11\n\tinstances\x18\x05 \x01(\r\"6\n\x0e\x44\x61taCenterPing\x12\x16\n\x0e\x64\x61ta_center_id\x18\x01 \x01(\x07\x12\x0c\n\x04ping\x18\x02 \x01(\x11\"`\n\x17\x44\x65tailedSearchStatistic\x12\x11\n\tgame_type\x18\x01 \x01(\r\x12\x17\n\x0fsearch_time_avg\x18\x02 \x01(\r\x12\x19\n\x11players_searching\x18\x04 \x01(\r\"\xa7\x01\n\x10TournamentPlayer\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x13\n\x0bplayer_nick\x18\x02 \x01(\t\x12\x13\n\x0bplayer_name\x18\x03 \x01(\t\x12\x12\n\nplayer_dob\x18\x04 \x01(\r\x12\x13\n\x0bplayer_flag\x18\x05 \x01(\t\x12\x17\n\x0fplayer_location\x18\x06 \x01(\t\x12\x13\n\x0bplayer_desc\x18\x07 \x01(\t\"\x82\x01\n\x0eTournamentTeam\x12\x0f\n\x07team_id\x18\x01 \x01(\x05\x12\x10\n\x08team_tag\x18\x02 \x01(\t\x12\x11\n\tteam_flag\x18\x03 \x01(\t\x12\x11\n\tteam_name\x18\x04 \x01(\t\x12\'\n\x07players\x18\x05 \x03(\x0b\x32\x16.csgo.TournamentPlayer\"\xdf\x01\n\x0fTournamentEvent\x12\x10\n\x08\x65vent_id\x18\x01 \x01(\x05\x12\x11\n\tevent_tag\x18\x02 \x01(\t\x12\x12\n\nevent_name\x18\x03 \x01(\t\x12\x18\n\x10\x65vent_time_start\x18\x04 \x01(\r\x12\x16\n\x0e\x65vent_time_end\x18\x05 \x01(\r\x12\x14\n\x0c\x65vent_public\x18\x06 \x01(\x05\x12\x16\n\x0e\x65vent_stage_id\x18\x07 \x01(\x05\x12\x18\n\x10\x65vent_stage_name\x18\x08 \x01(\t\x12\x19\n\x11\x61\x63tive_section_id\x18\t \x01(\r\"\xc6\x03\n\x10GlobalStatistics\x12\x16\n\x0eplayers_online\x18\x01 \x01(\r\x12\x16\n\x0eservers_online\x18\x02 \x01(\r\x12\x19\n\x11players_searching\x18\x03 \x01(\r\x12\x19\n\x11servers_available\x18\x04 \x01(\r\x12\x17\n\x0fongoing_matches\x18\x05 \x01(\r\x12\x17\n\x0fsearch_time_avg\x18\x06 \x01(\r\x12\x38\n\x11search_statistics\x18\x07 \x03(\x0b\x32\x1d.csgo.DetailedSearchStatistic\x12\x15\n\rmain_post_url\x18\x08 \x01(\t\x12\x1e\n\x16required_appid_version\x18\t \x01(\r\x12\x1a\n\x12pricesheet_version\x18\n \x01(\r\x12\x1e\n\x16twitch_streams_version\x18\x0b \x01(\r\x12!\n\x19\x61\x63tive_tournament_eventid\x18\x0c \x01(\r\x12\x18\n\x10\x61\x63tive_survey_id\x18\r \x01(\r\x12\x13\n\x0brtime32_cur\x18\x0e \x01(\r\x12\x1b\n\x13rtime32_event_start\x18\x0f \x01(\r\">\n\x1fOperationalStatisticDescription\x12\x0c\n\x04name\x18\x01 \x01(\t\x12\r\n\x05idkey\x18\x02 \x01(\r\"<\n\x1bOperationalStatisticElement\x12\r\n\x05idkey\x18\x01 \x01(\r\x12\x0e\n\x06values\x18\x02 \x03(\x05\"w\n\x1bOperationalStatisticsPacket\x12\x10\n\x08packetid\x18\x01 \x01(\x05\x12\x13\n\x0bmstimestamp\x18\x02 \x01(\x05\x12\x31\n\x06values\x18\x03 \x03(\x0b\x32!.csgo.OperationalStatisticElement\"\x85\x01\n\x11PlayerRankingInfo\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x0f\n\x07rank_id\x18\x02 \x01(\r\x12\x0c\n\x04wins\x18\x03 \x01(\r\x12\x13\n\x0brank_change\x18\x04 \x01(\x02\x12\x14\n\x0crank_type_id\x18\x06 \x01(\r\x12\x12\n\ntv_control\x18\x07 \x01(\r\"X\n\x16PlayerCommendationInfo\x12\x14\n\x0c\x63md_friendly\x18\x01 \x01(\r\x12\x14\n\x0c\x63md_teaching\x18\x02 \x01(\r\x12\x12\n\ncmd_leader\x18\x04 \x01(\r\"V\n\x10PlayerMedalsInfo\x12\x1c\n\x14\x64isplay_items_defidx\x18\x07 \x03(\r\x12$\n\x1c\x66\x65\x61tured_display_item_defidx\x18\x08 \x01(\r\"O\n\x0f\x41\x63\x63ountActivity\x12\x10\n\x08\x61\x63tivity\x18\x01 \x01(\r\x12\x0c\n\x04mode\x18\x02 \x01(\r\x12\x0b\n\x03map\x18\x03 \x01(\r\x12\x0f\n\x07matchid\x18\x04 \x01(\x04\"g\n\x14TournamentMatchSetup\x12\x10\n\x08\x65vent_id\x18\x01 \x01(\x05\x12\x12\n\nteam_id_ct\x18\x02 \x01(\x05\x12\x11\n\tteam_id_t\x18\x03 \x01(\x05\x12\x16\n\x0e\x65vent_stage_id\x18\x04 \x01(\x05\"\xcf\x03\n\x0eServerHltvInfo\x12\x13\n\x0btv_udp_port\x18\x01 \x01(\r\x12\x14\n\x0ctv_watch_key\x18\x02 \x01(\x04\x12\x10\n\x08tv_slots\x18\x03 \x01(\r\x12\x12\n\ntv_clients\x18\x04 \x01(\r\x12\x12\n\ntv_proxies\x18\x05 \x01(\r\x12\x0f\n\x07tv_time\x18\x06 \x01(\r\x12\x11\n\tgame_type\x18\x08 \x01(\r\x12\x15\n\rgame_mapgroup\x18\t \x01(\t\x12\x10\n\x08game_map\x18\n \x01(\t\x12\x19\n\x11tv_master_steamid\x18\x0b \x01(\x04\x12\x16\n\x0etv_local_slots\x18\x0c \x01(\r\x12\x18\n\x10tv_local_clients\x18\r \x01(\r\x12\x18\n\x10tv_local_proxies\x18\x0e \x01(\r\x12\x16\n\x0etv_relay_slots\x18\x0f \x01(\r\x12\x18\n\x10tv_relay_clients\x18\x10 \x01(\r\x12\x18\n\x10tv_relay_proxies\x18\x11 \x01(\r\x12\x18\n\x10tv_relay_address\x18\x12 \x01(\r\x12\x15\n\rtv_relay_port\x18\x13 \x01(\r\x12\x18\n\x10tv_relay_steamid\x18\x14 \x01(\x04\x12\r\n\x05\x66lags\x18\x15 \x01(\r\"X\n\rIpAddressMask\x12\t\n\x01\x61\x18\x01 \x01(\r\x12\t\n\x01\x62\x18\x02 \x01(\r\x12\t\n\x01\x63\x18\x03 \x01(\r\x12\t\n\x01\x64\x18\x04 \x01(\r\x12\x0c\n\x04\x62its\x18\x05 \x01(\r\x12\r\n\x05token\x18\x06 \x01(\r\"Z\n\x1b\x43MsgCsgoSteamUserStatChange\x12\x1a\n\x12\x65\x63sgosteamuserstat\x18\x01 \x01(\x05\x12\r\n\x05\x64\x65lta\x18\x02 \x01(\x05\x12\x10\n\x08\x61\x62solute\x18\x03 \x01(\x08\"8\n\x0eXpProgressData\x12\x11\n\txp_points\x18\x01 \x01(\r\x12\x13\n\x0bxp_category\x18\x02 \x01(\x05\"_\n\x13MatchEndItemUpdates\x12\x0f\n\x07item_id\x18\x01 \x01(\x04\x12\x18\n\x10item_attr_defidx\x18\x02 \x01(\r\x12\x1d\n\x15item_attr_delta_value\x18\x03 \x01(\r\"\xad\x02\n\x14ScoreLeaderboardData\x12\x10\n\x08quest_id\x18\x01 \x01(\x04\x12\r\n\x05score\x18\x02 \x01(\r\x12\x41\n\x0e\x61\x63\x63ountentries\x18\x03 \x03(\x0b\x32).csgo.ScoreLeaderboardData.AccountEntries\x12\x36\n\x0cmatchentries\x18\x05 \x03(\x0b\x32 .csgo.ScoreLeaderboardData.Entry\x1a!\n\x05\x45ntry\x12\x0b\n\x03tag\x18\x01 \x01(\r\x12\x0b\n\x03val\x18\x02 \x01(\r\x1aV\n\x0e\x41\x63\x63ountEntries\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x31\n\x07\x65ntries\x18\x02 \x03(\x0b\x32 .csgo.ScoreLeaderboardData.Entry\"\xc0\x03\n\x0fPlayerQuestData\x12\x1a\n\x12quester_account_id\x18\x01 \x01(\r\x12<\n\x0fquest_item_data\x18\x02 \x03(\x0b\x32#.csgo.PlayerQuestData.QuestItemData\x12.\n\x10xp_progress_data\x18\x03 \x03(\x0b\x32\x14.csgo.XpProgressData\x12\x13\n\x0btime_played\x18\x04 \x01(\r\x12\x14\n\x0cmm_game_mode\x18\x05 \x01(\r\x12/\n\x0citem_updates\x18\x06 \x03(\x0b\x32\x19.csgo.MatchEndItemUpdates\x12!\n\x19operation_points_eligible\x18\x07 \x01(\x08\x12:\n\x0fuserstatchanges\x18\x08 \x03(\x0b\x32!.csgo.CMsgCsgoSteamUserStatChange\x1ah\n\rQuestItemData\x12\x10\n\x08quest_id\x18\x01 \x01(\x04\x12\"\n\x1aquest_normal_points_earned\x18\x02 \x01(\x05\x12!\n\x19quest_bonus_points_earned\x18\x03 \x01(\x05\"\x96\x05\n\x14\x44\x65\x65pPlayerStatsEntry\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x10\n\x08match_id\x18\x02 \x01(\x04\x12\x14\n\x0cmm_game_mode\x18\x03 \x01(\r\x12\r\n\x05mapid\x18\x04 \x01(\r\x12\x15\n\rb_starting_ct\x18\x05 \x01(\x08\x12\x15\n\rmatch_outcome\x18\x06 \x01(\r\x12\x12\n\nrounds_won\x18\x07 \x01(\r\x12\x13\n\x0brounds_lost\x18\x08 \x01(\r\x12\x12\n\nstat_score\x18\t \x01(\r\x12\x13\n\x0bstat_deaths\x18\x0c \x01(\r\x12\x11\n\tstat_mvps\x18\r \x01(\r\x12\x13\n\x0b\x65nemy_kills\x18\x0e \x01(\r\x12\x17\n\x0f\x65nemy_headshots\x18\x0f \x01(\r\x12\x11\n\tenemy_2ks\x18\x10 \x01(\r\x12\x11\n\tenemy_3ks\x18\x11 \x01(\r\x12\x11\n\tenemy_4ks\x18\x12 \x01(\r\x12\x14\n\x0ctotal_damage\x18\x13 \x01(\r\x12\x1f\n\x17\x65ngagements_entry_count\x18\x17 \x01(\r\x12\x1e\n\x16\x65ngagements_entry_wins\x18\x18 \x01(\r\x12\x1d\n\x15\x65ngagements_1v1_count\x18\x19 \x01(\r\x12\x1c\n\x14\x65ngagements_1v1_wins\x18\x1a \x01(\r\x12\x1d\n\x15\x65ngagements_1v2_count\x18\x1b \x01(\r\x12\x1c\n\x14\x65ngagements_1v2_wins\x18\x1c \x01(\r\x12\x15\n\rutility_count\x18\x1d \x01(\r\x12\x17\n\x0futility_success\x18\x1e \x01(\r\x12\x13\n\x0b\x66lash_count\x18  \x01(\r\x12\x15\n\rflash_success\x18! \x01(\r\x12\r\n\x05mates\x18\" \x03(\r\"\xb1\x02\n\x14\x44\x65\x65pPlayerMatchEvent\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x10\n\x08match_id\x18\x02 \x01(\x04\x12\x10\n\x08\x65vent_id\x18\x03 \x01(\r\x12\x12\n\nevent_type\x18\x04 \x01(\r\x12\x14\n\x0c\x62_playing_ct\x18\x05 \x01(\x08\x12\x12\n\nuser_pos_x\x18\x06 \x01(\x05\x12\x12\n\nuser_pos_y\x18\x07 \x01(\x05\x12\x12\n\nuser_pos_z\x18\x0c \x01(\x05\x12\x13\n\x0buser_defidx\x18\x08 \x01(\r\x12\x13\n\x0bother_pos_x\x18\t \x01(\x05\x12\x13\n\x0bother_pos_y\x18\n \x01(\x05\x12\x13\n\x0bother_pos_z\x18\r \x01(\x05\x12\x14\n\x0cother_defidx\x18\x0b \x01(\r\x12\x12\n\nevent_data\x18\x0e \x01(\x05\"\xaf\x01\n\x1c\x43MsgGC_ServerQuestUpdateData\x12\x30\n\x11player_quest_data\x18\x01 \x03(\x0b\x32\x15.csgo.PlayerQuestData\x12\x13\n\x0b\x62inary_data\x18\x02 \x01(\x0c\x12\x14\n\x0cmm_game_mode\x18\x03 \x01(\r\x12\x32\n\x0emissionlbsdata\x18\x04 \x01(\x0b\x32\x1a.csgo.ScoreLeaderboardData\"\xb1\x01\n0CMsgGCCStrike15_v2_MatchmakingGCOperationalStats\x12\x10\n\x08packetid\x18\x01 \x01(\x05\x12\x37\n\x08namekeys\x18\x02 \x03(\x0b\x32%.csgo.OperationalStatisticDescription\x12\x32\n\x07packets\x18\x03 \x03(\x0b\x32!.csgo.OperationalStatisticsPacket\"`\n.CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm\x12\r\n\x05token\x18\x01 \x01(\r\x12\r\n\x05stamp\x18\x02 \x01(\r\x12\x10\n\x08\x65xchange\x18\x03 \x01(\x04\"o\n-CMsgGCCStrike15_v2_GC2ServerReservationUpdate\x12\x1e\n\x16viewers_external_total\x18\x01 \x01(\r\x12\x1e\n\x16viewers_external_steam\x18\x02 \x01(\r\"\xc4\x01\n#CMsgGCCStrike15_v2_MatchmakingStart\x12\x13\n\x0b\x61\x63\x63ount_ids\x18\x01 \x03(\r\x12\x11\n\tgame_type\x18\x02 \x01(\r\x12\x13\n\x0bticket_data\x18\x03 \x01(\t\x12\x16\n\x0e\x63lient_version\x18\x04 \x01(\r\x12\x34\n\x10tournament_match\x18\x05 \x01(\x0b\x32\x1a.csgo.TournamentMatchSetup\x12\x12\n\nprime_only\x18\x06 \x01(\x08\"5\n\"CMsgGCCStrike15_v2_MatchmakingStop\x12\x0f\n\x07\x61\x62\x61ndon\x18\x01 \x01(\x05\"\xe2\x01\n/CMsgGCCStrike15_v2_MatchmakingClient2ServerPing\x12-\n\x0fgameserverpings\x18\x01 \x03(\x0b\x32\x14.csgo.GameServerPing\x12\x14\n\x0coffset_index\x18\x02 \x01(\x05\x12\x13\n\x0b\x66inal_batch\x18\x03 \x01(\x05\x12/\n\x11\x64\x61ta_center_pings\x18\x04 \x03(\x0b\x32\x14.csgo.DataCenterPing\x12\x10\n\x08max_ping\x18\x05 \x01(\r\x12\x12\n\ntest_token\x18\x06 \x01(\x07\"\xf2\x05\n-CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate\x12\x13\n\x0bmatchmaking\x18\x01 \x01(\x05\x12#\n\x1bwaiting_account_id_sessions\x18\x02 \x03(\r\x12\r\n\x05\x65rror\x18\x03 \x01(\t\x12(\n ongoingmatch_account_id_sessions\x18\x06 \x03(\r\x12,\n\x0cglobal_stats\x18\x07 \x01(\x0b\x32\x16.csgo.GlobalStatistics\x12$\n\x1c\x66\x61ilping_account_id_sessions\x18\x08 \x03(\r\x12#\n\x1bpenalty_account_id_sessions\x18\t \x03(\r\x12%\n\x1d\x66\x61ilready_account_id_sessions\x18\n \x03(\r\x12%\n\x1dvacbanned_account_id_sessions\x18\x0b \x03(\r\x12\x32\n\x15server_ipaddress_mask\x18\x0c \x01(\x0b\x32\x13.csgo.IpAddressMask\x12G\n\x05notes\x18\r \x03(\x0b\x32\x38.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate.Note\x12)\n!penalty_account_id_sessions_green\x18\x0e \x03(\r\x12\"\n\x1ainsufficientlevel_sessions\x18\x0f \x03(\r\x12$\n\x1cvsncheck_account_id_sessions\x18\x10 \x03(\r\x12\"\n\x1alauncher_mismatch_sessions\x18\x11 \x03(\r\x12$\n\x1cinsecure_account_id_sessions\x18\x12 \x03(\r\x1aK\n\x04Note\x12\x0c\n\x04type\x18\x01 \x01(\x05\x12\x11\n\tregion_id\x18\x02 \x01(\x05\x12\x10\n\x08region_r\x18\x03 \x01(\x02\x12\x10\n\x08\x64istance\x18\x04 \x01(\x02\"\xdb\x02\n(CDataGCCStrike15_v2_TournamentMatchDraft\x12\x10\n\x08\x65vent_id\x18\x01 \x01(\x05\x12\x16\n\x0e\x65vent_stage_id\x18\x02 \x01(\x05\x12\x11\n\tteam_id_0\x18\x03 \x01(\x05\x12\x11\n\tteam_id_1\x18\x04 \x01(\x05\x12\x12\n\nmaps_count\x18\x05 \x01(\x05\x12\x14\n\x0cmaps_current\x18\x06 \x01(\x05\x12\x15\n\rteam_id_start\x18\x07 \x01(\x05\x12\x15\n\rteam_id_veto1\x18\x08 \x01(\x05\x12\x15\n\rteam_id_pickn\x18\t \x01(\x05\x12\x44\n\x06\x64rafts\x18\n \x03(\x0b\x32\x34.csgo.CDataGCCStrike15_v2_TournamentMatchDraft.Entry\x1a*\n\x05\x45ntry\x12\r\n\x05mapid\x18\x01 \x01(\x05\x12\x12\n\nteam_id_ct\x18\x02 \x01(\x05\"\x85\x02\n\x11\x43PreMatchInfoData\x12\x17\n\x0fpredictions_pct\x18\x01 \x01(\x05\x12=\n\x05\x64raft\x18\x04 \x01(\x0b\x32..csgo.CDataGCCStrike15_v2_TournamentMatchDraft\x12\x30\n\x05stats\x18\x05 \x03(\x0b\x32!.csgo.CPreMatchInfoData.TeamStats\x12\x0c\n\x04wins\x18\x06 \x03(\x05\x1aX\n\tTeamStats\x12\x19\n\x11match_info_idxtxt\x18\x01 \x01(\x05\x12\x16\n\x0ematch_info_txt\x18\x02 \x01(\t\x12\x18\n\x10match_info_teams\x18\x03 \x03(\t\"\xcb\x04\n.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve\x12\x13\n\x0b\x61\x63\x63ount_ids\x18\x01 \x03(\r\x12\x11\n\tgame_type\x18\x02 \x01(\r\x12\x10\n\x08match_id\x18\x03 \x01(\x04\x12\x16\n\x0eserver_version\x18\x04 \x01(\r\x12\r\n\x05\x66lags\x18\x12 \x01(\r\x12)\n\x08rankings\x18\x05 \x03(\x0b\x32\x17.csgo.PlayerRankingInfo\x12\x16\n\x0e\x65ncryption_key\x18\x06 \x01(\x04\x12\x1a\n\x12\x65ncryption_key_pub\x18\x07 \x01(\x04\x12\x11\n\tparty_ids\x18\x08 \x03(\r\x12&\n\twhitelist\x18\t \x03(\x0b\x32\x13.csgo.IpAddressMask\x12\x19\n\x11tv_master_steamid\x18\n \x01(\x04\x12/\n\x10tournament_event\x18\x0b \x01(\x0b\x32\x15.csgo.TournamentEvent\x12.\n\x10tournament_teams\x18\x0c \x03(\x0b\x32\x14.csgo.TournamentTeam\x12&\n\x1etournament_casters_account_ids\x18\r \x03(\r\x12\x18\n\x10tv_relay_steamid\x18\x0e \x01(\x04\x12/\n\x0epre_match_data\x18\x0f \x01(\x0b\x32\x17.csgo.CPreMatchInfoData\x12\x1b\n\x13rtime32_event_start\x18\x10 \x01(\r\x12\x12\n\ntv_control\x18\x11 \x01(\r\"\xc0\x04\n7CMsgGCCStrike15_v2_MatchmakingServerReservationResponse\x12\x15\n\rreservationid\x18\x01 \x01(\x04\x12I\n\x0breservation\x18\x02 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve\x12\x0b\n\x03map\x18\x03 \x01(\t\x12\x1b\n\x13gc_reservation_sent\x18\x04 \x01(\x04\x12\x16\n\x0eserver_version\x18\x05 \x01(\r\x12%\n\x07tv_info\x18\x06 \x01(\x0b\x32\x14.csgo.ServerHltvInfo\x12\x1e\n\x16reward_player_accounts\x18\x07 \x03(\r\x12\x1c\n\x14idle_player_accounts\x18\x08 \x03(\r\x12 \n\x18reward_item_attr_def_idx\x18\t \x01(\r\x12\x1e\n\x16reward_item_attr_value\x18\n \x01(\r\x12#\n\x1breward_item_attr_reward_idx\x18\x0b \x01(\r\x12\x18\n\x10reward_drop_list\x18\x0c \x01(\r\x12\x16\n\x0etournament_tag\x18\r \x01(\t\x12!\n\x19legacy_steamdatagram_port\x18\x0e \x01(\r\x12\x1d\n\x15steamdatagram_routing\x18\x11 \x01(\r\x12\x12\n\ntest_token\x18\x0f \x01(\x07\x12\r\n\x05\x66lags\x18\x10 \x01(\r\"\xf9\x01\n.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x12\x10\n\x08serverid\x18\x01 \x01(\x04\x12\x15\n\rdirect_udp_ip\x18\x02 \x01(\r\x12\x17\n\x0f\x64irect_udp_port\x18\x03 \x01(\r\x12\x15\n\rreservationid\x18\x04 \x01(\x04\x12I\n\x0breservation\x18\x05 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve\x12\x0b\n\x03map\x18\x06 \x01(\t\x12\x16\n\x0eserver_address\x18\x07 \x01(\t\"\xed\x06\n.CMsgGCCStrike15_v2_MatchmakingServerRoundStats\x12\x15\n\rreservationid\x18\x01 \x01(\x04\x12I\n\x0breservation\x18\x02 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve\x12\x0b\n\x03map\x18\x03 \x01(\t\x12\r\n\x05round\x18\x04 \x01(\x05\x12\r\n\x05kills\x18\x05 \x03(\x05\x12\x0f\n\x07\x61ssists\x18\x06 \x03(\x05\x12\x0e\n\x06\x64\x65\x61ths\x18\x07 \x03(\x05\x12\x0e\n\x06scores\x18\x08 \x03(\x05\x12\r\n\x05pings\x18\t \x03(\x05\x12\x14\n\x0cround_result\x18\n \x01(\x05\x12\x14\n\x0cmatch_result\x18\x0b \x01(\x05\x12\x13\n\x0bteam_scores\x18\x0c \x03(\x05\x12\x45\n\x07\x63onfirm\x18\r \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm\x12\x19\n\x11reservation_stage\x18\x0e \x01(\x05\x12\x16\n\x0ematch_duration\x18\x0f \x01(\x05\x12\x13\n\x0b\x65nemy_kills\x18\x10 \x03(\x05\x12\x17\n\x0f\x65nemy_headshots\x18\x11 \x03(\x05\x12\x11\n\tenemy_3ks\x18\x12 \x03(\x05\x12\x11\n\tenemy_4ks\x18\x13 \x03(\x05\x12\x11\n\tenemy_5ks\x18\x14 \x03(\x05\x12\x0c\n\x04mvps\x18\x15 \x03(\x05\x12\x18\n\x10spectators_count\x18\x16 \x01(\r\x12\x1b\n\x13spectators_count_tv\x18\x17 \x01(\r\x12\x1c\n\x14spectators_count_lnk\x18\x18 \x01(\r\x12\x17\n\x0f\x65nemy_kills_agg\x18\x19 \x03(\x05\x12P\n\tdrop_info\x18\x1a \x01(\x0b\x32=.csgo.CMsgGCCStrike15_v2_MatchmakingServerRoundStats.DropInfo\x12\x18\n\x10\x62_switched_teams\x18\x1b \x01(\x08\x12\x11\n\tenemy_2ks\x18\x1c \x03(\x05\x12\x16\n\x0eplayer_spawned\x18\x1d \x03(\x05\x12\x18\n\x10team_spawn_count\x18\x1e \x03(\x05\x1a\x1f\n\x08\x44ropInfo\x12\x13\n\x0b\x61\x63\x63ount_mvp\x18\x01 \x01(\r\".\n,CMsgGCCStrike15_v2_MatchmakingClient2GCHello\"\x8a\x06\n,CMsgGCCStrike15_v2_MatchmakingGC2ClientHello\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12J\n\x0congoingmatch\x18\x02 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x12,\n\x0cglobal_stats\x18\x03 \x01(\x0b\x32\x16.csgo.GlobalStatistics\x12\x17\n\x0fpenalty_seconds\x18\x04 \x01(\r\x12\x16\n\x0epenalty_reason\x18\x05 \x01(\r\x12\x12\n\nvac_banned\x18\x06 \x01(\x05\x12(\n\x07ranking\x18\x07 \x01(\x0b\x32\x17.csgo.PlayerRankingInfo\x12\x32\n\x0c\x63ommendation\x18\x08 \x01(\x0b\x32\x1c.csgo.PlayerCommendationInfo\x12&\n\x06medals\x18\t \x01(\x0b\x32\x16.csgo.PlayerMedalsInfo\x12/\n\x10my_current_event\x18\n \x01(\x0b\x32\x15.csgo.TournamentEvent\x12\x34\n\x16my_current_event_teams\x18\x0b \x03(\x0b\x32\x14.csgo.TournamentTeam\x12-\n\x0fmy_current_team\x18\x0c \x01(\x0b\x32\x14.csgo.TournamentTeam\x12\x36\n\x17my_current_event_stages\x18\r \x03(\x0b\x32\x15.csgo.TournamentEvent\x12\x13\n\x0bsurvey_vote\x18\x0e \x01(\r\x12\'\n\x08\x61\x63tivity\x18\x0f \x01(\x0b\x32\x15.csgo.AccountActivity\x12\x14\n\x0cplayer_level\x18\x11 \x01(\x05\x12\x15\n\rplayer_cur_xp\x18\x12 \x01(\x05\x12\x1d\n\x15player_xp_bonus_flags\x18\x13 \x01(\x05\x12)\n\x08rankings\x18\x14 \x03(\x0b\x32\x17.csgo.PlayerRankingInfo\"\xae\x01\n)CMsgGCCStrike15_v2_AccountPrivacySettings\x12I\n\x08settings\x18\x01 \x03(\x0b\x32\x37.csgo.CMsgGCCStrike15_v2_AccountPrivacySettings.Setting\x1a\x36\n\x07Setting\x12\x14\n\x0csetting_type\x18\x01 \x01(\r\x12\x15\n\rsetting_value\x18\x02 \x01(\r\"\xc4\x01\n.CMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12M\n\x0f\x61\x62\x61ndoned_match\x18\x02 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x12\x17\n\x0fpenalty_seconds\x18\x03 \x01(\r\x12\x16\n\x0epenalty_reason\x18\x04 \x01(\r\"R\n%CMsgGCCStrike15_v2_ClientGCRankUpdate\x12)\n\x08rankings\x18\x01 \x03(\x0b\x32\x17.csgo.PlayerRankingInfo\"L\n3CMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate\x12\x15\n\rmain_post_url\x18\x01 \x01(\t\"\x8a\x01\n3CMsgGCCStrike15_v2_ServerNotificationForUserPenalty\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x0e\n\x06reason\x18\x02 \x01(\r\x12\x0f\n\x07seconds\x18\x03 \x01(\r\x12\x1e\n\x16\x63ommunication_cooldown\x18\x04 \x01(\x08\"\xed\x01\n%CMsgGCCStrike15_v2_ClientReportPlayer\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x12\n\nrpt_aimbot\x18\x02 \x01(\r\x12\x14\n\x0crpt_wallhack\x18\x03 \x01(\r\x12\x15\n\rrpt_speedhack\x18\x04 \x01(\r\x12\x14\n\x0crpt_teamharm\x18\x05 \x01(\r\x12\x15\n\rrpt_textabuse\x18\x06 \x01(\r\x12\x16\n\x0erpt_voiceabuse\x18\x07 \x01(\r\x12\x10\n\x08match_id\x18\x08 \x01(\x04\x12\x18\n\x10report_from_demo\x18\t \x01(\x08\"\x92\x01\n&CMsgGCCStrike15_v2_ClientCommendPlayer\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x10\n\x08match_id\x18\x08 \x01(\x04\x12\x32\n\x0c\x63ommendation\x18\t \x01(\x0b\x32\x1c.csgo.PlayerCommendationInfo\x12\x0e\n\x06tokens\x18\n \x01(\r\"\xb5\x01\n%CMsgGCCStrike15_v2_ClientReportServer\x12\x14\n\x0crpt_poorperf\x18\x01 \x01(\r\x12\x19\n\x11rpt_abusivemodels\x18\x02 \x01(\r\x12\x13\n\x0brpt_badmotd\x18\x03 \x01(\r\x12\x18\n\x10rpt_listingabuse\x18\x04 \x01(\r\x12\x1a\n\x12rpt_inventoryabuse\x18\x05 \x01(\r\x12\x10\n\x08match_id\x18\x08 \x01(\x04\"\xa9\x01\n\'CMsgGCCStrike15_v2_ClientReportResponse\x12\x17\n\x0f\x63onfirmation_id\x18\x01 \x01(\x04\x12\x12\n\naccount_id\x18\x02 \x01(\r\x12\x11\n\tserver_ip\x18\x03 \x01(\r\x12\x15\n\rresponse_type\x18\x04 \x01(\r\x12\x17\n\x0fresponse_result\x18\x05 \x01(\r\x12\x0e\n\x06tokens\x18\x06 \x01(\r\"\xc8\x01\n0CMsgGCCStrike15_v2_ClientRequestWatchInfoFriends\x12\x12\n\nrequest_id\x18\x01 \x01(\r\x12\x13\n\x0b\x61\x63\x63ount_ids\x18\x02 \x03(\r\x12\x10\n\x08serverid\x18\x03 \x01(\x04\x12\x0f\n\x07matchid\x18\x04 \x01(\x04\x12\x17\n\x0f\x63lient_launcher\x18\x05 \x01(\r\x12/\n\x11\x64\x61ta_center_pings\x18\x06 \x03(\x0b\x32\x14.csgo.DataCenterPing\"\xb0\x02\n\x12WatchableMatchInfo\x12\x11\n\tserver_ip\x18\x01 \x01(\r\x12\x0f\n\x07tv_port\x18\x02 \x01(\r\x12\x15\n\rtv_spectators\x18\x03 \x01(\r\x12\x0f\n\x07tv_time\x18\x04 \x01(\r\x12\x19\n\x11tv_watch_password\x18\x05 \x01(\x0c\x12\x1a\n\x12\x63l_decryptdata_key\x18\x06 \x01(\x04\x12\x1e\n\x16\x63l_decryptdata_key_pub\x18\x07 \x01(\x04\x12\x11\n\tgame_type\x18\x08 \x01(\r\x12\x15\n\rgame_mapgroup\x18\t \x01(\t\x12\x10\n\x08game_map\x18\n \x01(\t\x12\x11\n\tserver_id\x18\x0b \x01(\x04\x12\x10\n\x08match_id\x18\x0c \x01(\x04\x12\x16\n\x0ereservation_id\x18\r \x01(\x04\"\xd0\x01\n.CMsgGCCStrike15_v2_ClientRequestJoinFriendData\x12\x0f\n\x07version\x18\x01 \x01(\r\x12\x12\n\naccount_id\x18\x02 \x01(\r\x12\x12\n\njoin_token\x18\x03 \x01(\r\x12\x10\n\x08join_ipp\x18\x04 \x01(\r\x12\x41\n\x03res\x18\x05 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x12\x10\n\x08\x65rrormsg\x18\x06 \x01(\t\"\xe4\x01\n.CMsgGCCStrike15_v2_ClientRequestJoinServerData\x12\x0f\n\x07version\x18\x01 \x01(\r\x12\x12\n\naccount_id\x18\x02 \x01(\r\x12\x10\n\x08serverid\x18\x03 \x01(\x04\x12\x11\n\tserver_ip\x18\x04 \x01(\r\x12\x13\n\x0bserver_port\x18\x05 \x01(\r\x12\x41\n\x03res\x18\x06 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x12\x10\n\x08\x65rrormsg\x18\x07 \x01(\t\"U\n*CMsgGCCstrike15_v2_ClientRequestNewMission\x12\x12\n\nmission_id\x18\x02 \x01(\r\x12\x13\n\x0b\x63\x61mpaign_id\x18\x03 \x01(\r\"\x89\x01\n,CMsgGCCstrike15_v2_ClientRedeemMissionReward\x12\x13\n\x0b\x63\x61mpaign_id\x18\x01 \x01(\r\x12\x11\n\tredeem_id\x18\x02 \x01(\r\x12\x1a\n\x12redeemable_balance\x18\x03 \x01(\r\x12\x15\n\rexpected_cost\x18\x04 \x01(\r\"\xd8\x01\n,CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded\x12.\n\x10xp_progress_data\x18\x01 \x03(\x0b\x32\x14.csgo.XpProgressData\x12\x12\n\naccount_id\x18\x02 \x01(\r\x12\x12\n\ncurrent_xp\x18\x03 \x01(\r\x12\x15\n\rcurrent_level\x18\x04 \x01(\r\x12\x17\n\x0fupgraded_defidx\x18\x05 \x01(\r\x12 \n\x18operation_points_awarded\x18\x06 \x01(\r\"\xe9\x02\n\x1f\x43MsgGCCStrike15_ClientDeepStats\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x43\n\x05range\x18\x02 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_ClientDeepStats.DeepStatsRange\x12\x45\n\x07matches\x18\x03 \x03(\x0b\x32\x34.csgo.CMsgGCCStrike15_ClientDeepStats.DeepStatsMatch\x1a<\n\x0e\x44\x65\x65pStatsRange\x12\r\n\x05\x62\x65gin\x18\x01 \x01(\r\x12\x0b\n\x03\x65nd\x18\x02 \x01(\r\x12\x0e\n\x06\x66rozen\x18\x03 \x01(\x08\x1ah\n\x0e\x44\x65\x65pStatsMatch\x12*\n\x06player\x18\x01 \x01(\x0b\x32\x1a.csgo.DeepPlayerStatsEntry\x12*\n\x06\x65vents\x18\x02 \x03(\x0b\x32\x1a.csgo.DeepPlayerMatchEvent\"\x9f\x01\n!CMsgGCCStrike15_v2_WatchInfoUsers\x12\x12\n\nrequest_id\x18\x01 \x01(\r\x12\x13\n\x0b\x61\x63\x63ount_ids\x18\x02 \x03(\r\x12\x37\n\x15watchable_match_infos\x18\x03 \x03(\x0b\x32\x18.csgo.WatchableMatchInfo\x12\x18\n\x10\x65xtended_timeout\x18\x05 \x01(\r\"\x9c\x01\n.CMsgGCCStrike15_v2_ClientRequestPlayersProfile\x12\x1e\n\x16request_id__deprecated\x18\x01 \x01(\r\x12\x1f\n\x17\x61\x63\x63ount_ids__deprecated\x18\x02 \x03(\r\x12\x12\n\naccount_id\x18\x03 \x01(\r\x12\x15\n\rrequest_level\x18\x04 \x01(\r\"\x85\x01\n!CMsgGCCStrike15_v2_PlayersProfile\x12\x12\n\nrequest_id\x18\x01 \x01(\r\x12L\n\x10\x61\x63\x63ount_profiles\x18\x02 \x03(\x0b\x32\x32.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientHello\"\xcc\x01\n,CMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate\x12\x0e\n\x06\x63\x61seid\x18\x01 \x01(\x04\x12\x11\n\tsuspectid\x18\x03 \x01(\r\x12\x12\n\nfractionid\x18\x04 \x01(\r\x12\x12\n\nrpt_aimbot\x18\x05 \x01(\r\x12\x14\n\x0crpt_wallhack\x18\x06 \x01(\r\x12\x15\n\rrpt_speedhack\x18\x07 \x01(\r\x12\x14\n\x0crpt_teamharm\x18\x08 \x01(\r\x12\x0e\n\x06reason\x18\t \x01(\r\"\x8d\x02\n0CMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment\x12\x0e\n\x06\x63\x61seid\x18\x01 \x01(\x04\x12\x0f\n\x07\x63\x61seurl\x18\x02 \x01(\t\x12\x0f\n\x07verdict\x18\x03 \x01(\r\x12\x11\n\ttimestamp\x18\x04 \x01(\r\x12\x17\n\x0fthrottleseconds\x18\x05 \x01(\r\x12\x11\n\tsuspectid\x18\x06 \x01(\r\x12\x12\n\nfractionid\x18\x07 \x01(\r\x12\x11\n\tnumrounds\x18\x08 \x01(\r\x12\x16\n\x0e\x66ractionrounds\x18\t \x01(\r\x12\x19\n\x11streakconvictions\x18\n \x01(\x05\x12\x0e\n\x06reason\x18\x0b \x01(\r\"P\n,CMsgGCCStrike15_v2_PlayerOverwatchCaseStatus\x12\x0e\n\x06\x63\x61seid\x18\x01 \x01(\x04\x12\x10\n\x08statusid\x18\x02 \x01(\r\"C\n\x1e\x43\x43lientHeaderOverwatchEvidence\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x0e\n\x06\x63\x61seid\x18\x02 \x01(\x04\"P\n#CMsgGCCStrike15_v2_GC2ClientTextMsg\x12\n\n\x02id\x18\x01 \x01(\r\x12\x0c\n\x04type\x18\x02 \x01(\r\x12\x0f\n\x07payload\x18\x03 \x01(\x0c\"?\n#CMsgGCCStrike15_v2_Client2GCTextMsg\x12\n\n\x02id\x18\x01 \x01(\r\x12\x0c\n\x04\x61rgs\x18\x02 \x03(\x0c\"\xc0\x01\n)CMsgGCCStrike15_v2_MatchEndRunRewardDrops\x12Q\n\nserverinfo\x18\x03 \x01(\x0b\x32=.csgo.CMsgGCCStrike15_v2_MatchmakingServerReservationResponse\x12@\n\x14match_end_quest_data\x18\x04 \x01(\x0b\x32\".csgo.CMsgGC_ServerQuestUpdateData\"\x89\x04\n\x19\x43\x45\x63onItemPreviewDataBlock\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x0e\n\x06itemid\x18\x02 \x01(\x04\x12\x10\n\x08\x64\x65\x66index\x18\x03 \x01(\r\x12\x12\n\npaintindex\x18\x04 \x01(\r\x12\x0e\n\x06rarity\x18\x05 \x01(\r\x12\x0f\n\x07quality\x18\x06 \x01(\r\x12\x11\n\tpaintwear\x18\x07 \x01(\r\x12\x11\n\tpaintseed\x18\x08 \x01(\r\x12\x1a\n\x12killeaterscoretype\x18\t \x01(\r\x12\x16\n\x0ekilleatervalue\x18\n \x01(\r\x12\x12\n\ncustomname\x18\x0b \x01(\t\x12\x39\n\x08stickers\x18\x0c \x03(\x0b\x32\'.csgo.CEconItemPreviewDataBlock.Sticker\x12\x11\n\tinventory\x18\r \x01(\r\x12\x0e\n\x06origin\x18\x0e \x01(\r\x12\x0f\n\x07questid\x18\x0f \x01(\r\x12\x12\n\ndropreason\x18\x10 \x01(\r\x12\x12\n\nmusicindex\x18\x11 \x01(\r\x12\x10\n\x08\x65ntindex\x18\x12 \x01(\x05\x1ak\n\x07Sticker\x12\x0c\n\x04slot\x18\x01 \x01(\r\x12\x12\n\nsticker_id\x18\x02 \x01(\r\x12\x0c\n\x04wear\x18\x03 \x01(\x02\x12\r\n\x05scale\x18\x04 \x01(\x02\x12\x10\n\x08rotation\x18\x05 \x01(\x02\x12\x0f\n\x07tint_id\x18\x06 \x01(\r\"g\n2CMsgGCCStrike15_v2_MatchEndRewardDropsNotification\x12\x31\n\x08iteminfo\x18\x06 \x01(\x0b\x32\x1f.csgo.CEconItemPreviewDataBlock\"I\n\x14\x43MsgItemAcknowledged\x12\x31\n\x08iteminfo\x18\x01 \x01(\x0b\x32\x1f.csgo.CEconItemPreviewDataBlock\"}\n7CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest\x12\x0f\n\x07param_s\x18\x01 \x01(\x04\x12\x0f\n\x07param_a\x18\x02 \x01(\x04\x12\x0f\n\x07param_d\x18\x03 \x01(\x04\x12\x0f\n\x07param_m\x18\x04 \x01(\x04\"m\n8CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse\x12\x31\n\x08iteminfo\x18\x01 \x01(\x0b\x32\x1f.csgo.CEconItemPreviewDataBlock\"5\n3CMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames\"G\n2CMsgGCCStrike15_v2_MatchListRequestLiveGameForUser\x12\x11\n\taccountid\x18\x01 \x01(\r\"G\n2CMsgGCCStrike15_v2_MatchListRequestRecentUserGames\x12\x11\n\taccountid\x18\x01 \x01(\r\"E\n2CMsgGCCStrike15_v2_MatchListRequestTournamentGames\x12\x0f\n\x07\x65ventid\x18\x01 \x01(\x05\"d\n/CMsgGCCStrike15_v2_MatchListRequestFullGameInfo\x12\x0f\n\x07matchid\x18\x01 \x01(\x04\x12\x11\n\toutcomeid\x18\x02 \x01(\x04\x12\r\n\x05token\x18\x03 \x01(\r\"\x97\x02\n\x1d\x43\x44\x61taGCCStrike15_v2_MatchInfo\x12\x0f\n\x07matchid\x18\x01 \x01(\x04\x12\x11\n\tmatchtime\x18\x02 \x01(\r\x12\x34\n\x12watchablematchinfo\x18\x03 \x01(\x0b\x32\x18.csgo.WatchableMatchInfo\x12O\n\x11roundstats_legacy\x18\x04 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingServerRoundStats\x12K\n\rroundstatsall\x18\x05 \x03(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingServerRoundStats\"^\n\'CDataGCCStrike15_v2_TournamentGroupTeam\x12\x0f\n\x07team_id\x18\x01 \x01(\x05\x12\r\n\x05score\x18\x02 \x01(\x05\x12\x13\n\x0b\x63orrectpick\x18\x03 \x01(\x08\"\xe3\x02\n#CDataGCCStrike15_v2_TournamentGroup\x12\x0f\n\x07groupid\x18\x01 \x01(\r\x12\x0c\n\x04name\x18\x02 \x01(\t\x12\x0c\n\x04\x64\x65sc\x18\x03 \x01(\t\x12\x19\n\x11picks__deprecated\x18\x04 \x01(\r\x12<\n\x05teams\x18\x05 \x03(\x0b\x32-.csgo.CDataGCCStrike15_v2_TournamentGroupTeam\x12\x11\n\tstage_ids\x18\x06 \x03(\x05\x12\x19\n\x11picklockuntiltime\x18\x07 \x01(\r\x12\x15\n\rpickableteams\x18\x08 \x01(\r\x12\x17\n\x0fpoints_per_pick\x18\t \x01(\r\x12>\n\x05picks\x18\n \x03(\x0b\x32/.csgo.CDataGCCStrike15_v2_TournamentGroup.Picks\x1a\x18\n\x05Picks\x12\x0f\n\x07pickids\x18\x01 \x03(\x05\"\x91\x01\n%CDataGCCStrike15_v2_TournamentSection\x12\x11\n\tsectionid\x18\x01 \x01(\r\x12\x0c\n\x04name\x18\x02 \x01(\t\x12\x0c\n\x04\x64\x65sc\x18\x03 \x01(\t\x12\x39\n\x06groups\x18\x04 \x03(\x0b\x32).csgo.CDataGCCStrike15_v2_TournamentGroup\"\xc4\x01\n\"CDataGCCStrike15_v2_TournamentInfo\x12=\n\x08sections\x18\x01 \x03(\x0b\x32+.csgo.CDataGCCStrike15_v2_TournamentSection\x12/\n\x10tournament_event\x18\x02 \x01(\x0b\x32\x15.csgo.TournamentEvent\x12.\n\x10tournament_teams\x18\x03 \x03(\x0b\x32\x14.csgo.TournamentTeam\"\xfa\x01\n\x1c\x43MsgGCCStrike15_v2_MatchList\x12\x14\n\x0cmsgrequestid\x18\x01 \x01(\r\x12\x11\n\taccountid\x18\x02 \x01(\r\x12\x12\n\nservertime\x18\x03 \x01(\r\x12\x34\n\x07matches\x18\x04 \x03(\x0b\x32#.csgo.CDataGCCStrike15_v2_MatchInfo\x12%\n\x07streams\x18\x05 \x03(\x0b\x32\x14.csgo.TournamentTeam\x12@\n\x0etournamentinfo\x18\x06 \x01(\x0b\x32(.csgo.CDataGCCStrike15_v2_TournamentInfo\"\xf4\x01\n\x1e\x43MsgGCCStrike15_v2_Predictions\x12\x10\n\x08\x65vent_id\x18\x01 \x01(\r\x12W\n\x16group_match_team_picks\x18\x02 \x03(\x0b\x32\x37.csgo.CMsgGCCStrike15_v2_Predictions.GroupMatchTeamPick\x1ag\n\x12GroupMatchTeamPick\x12\x11\n\tsectionid\x18\x01 \x01(\x05\x12\x0f\n\x07groupid\x18\x02 \x01(\x05\x12\r\n\x05index\x18\x03 \x01(\x05\x12\x0e\n\x06teamid\x18\x04 \x01(\x05\x12\x0e\n\x06itemid\x18\x05 \x01(\x04\"\x85\x02\n\x1a\x43MsgGCCStrike15_v2_Fantasy\x12\x10\n\x08\x65vent_id\x18\x01 \x01(\r\x12;\n\x05teams\x18\x02 \x03(\x0b\x32,.csgo.CMsgGCCStrike15_v2_Fantasy.FantasyTeam\x1a\x39\n\x0b\x46\x61ntasySlot\x12\x0c\n\x04type\x18\x01 \x01(\x05\x12\x0c\n\x04pick\x18\x02 \x01(\x05\x12\x0e\n\x06itemid\x18\x03 \x01(\x04\x1a]\n\x0b\x46\x61ntasyTeam\x12\x11\n\tsectionid\x18\x01 \x01(\x05\x12;\n\x05slots\x18\x02 \x03(\x0b\x32,.csgo.CMsgGCCStrike15_v2_Fantasy.FantasySlot\"\"\n\x11\x43\x41ttribute_String\x12\r\n\x05value\x18\x01 \x01(\t\"\xc4\x01\n\x14\x43MsgCStrike15Welcome\x12\x17\n\x0fstore_item_hash\x18\x05 \x01(\r\x12\x1f\n\x17timeplayedconsecutively\x18\x06 \x01(\r\x12\x19\n\x11time_first_played\x18\n \x01(\r\x12\x18\n\x10last_time_played\x18\x0c \x01(\r\x12\x17\n\x0flast_ip_address\x18\r \x01(\r\x12\x12\n\ngscookieid\x18\x12 \x01(\x04\x12\x10\n\x08uniqueid\x18\x13 \x01(\x04\"\x9b\x01\n1CMsgGCCStrike15_v2_ClientVarValueNotificationInfo\x12\x12\n\nvalue_name\x18\x01 \x01(\t\x12\x11\n\tvalue_int\x18\x02 \x01(\x05\x12\x13\n\x0bserver_addr\x18\x03 \x01(\r\x12\x13\n\x0bserver_port\x18\x04 \x01(\r\x12\x15\n\rchoked_blocks\x18\x05 \x03(\t\"h\n1CMsgGCCStrike15_v2_ServerVarValueNotificationInfo\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x12\n\nviewangles\x18\x02 \x03(\r\x12\x0c\n\x04type\x18\x03 \x01(\r\",\n*CMsgGCCStrike15_v2_GiftsLeaderboardRequest\"\xa2\x02\n+CMsgGCCStrike15_v2_GiftsLeaderboardResponse\x12\x12\n\nservertime\x18\x01 \x01(\r\x12\x1b\n\x13time_period_seconds\x18\x02 \x01(\r\x12\x19\n\x11total_gifts_given\x18\x03 \x01(\r\x12\x14\n\x0ctotal_givers\x18\x04 \x01(\r\x12W\n\x07\x65ntries\x18\x05 \x03(\x0b\x32\x46.csgo.CMsgGCCStrike15_v2_GiftsLeaderboardResponse.GiftLeaderboardEntry\x1a\x38\n\x14GiftLeaderboardEntry\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\r\n\x05gifts\x18\x02 \x01(\r\"L\n)CMsgGCCStrike15_v2_ClientSubmitSurveyVote\x12\x11\n\tsurvey_id\x18\x01 \x01(\r\x12\x0c\n\x04vote\x18\x02 \x01(\r\"?\n*CMsgGCCStrike15_v2_Server2GCClientValidate\x12\x11\n\taccountid\x18\x01 \x01(\r\"r\n*CMsgGCCStrike15_v2_GC2ClientTournamentInfo\x12\x0f\n\x07\x65ventid\x18\x01 \x01(\r\x12\x0f\n\x07stageid\x18\x02 \x01(\r\x12\x11\n\tgame_type\x18\x03 \x01(\r\x12\x0f\n\x07teamids\x18\x04 \x03(\r\"O\n\rCSOEconCoupon\x12\x15\n\x07\x65ntryid\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x0e\n\x06\x64\x65\x66idx\x18\x02 \x01(\r\x12\x17\n\x0f\x65xpiration_date\x18\x03 \x01(\x07\"Y\n\x10\x43SOQuestProgress\x12\x15\n\x07questid\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x18\n\x10points_remaining\x18\x02 \x01(\r\x12\x14\n\x0c\x62onus_points\x18\x03 \x01(\r\"\xcd\x01\n\x1b\x43SOAccountSeasonalOperation\x12\x1a\n\x0cseason_value\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x15\n\rtier_unlocked\x18\x02 \x01(\r\x12\x15\n\rpremium_tiers\x18\x03 \x01(\r\x12\x12\n\nmission_id\x18\x04 \x01(\r\x12\x1a\n\x12missions_completed\x18\x05 \x01(\r\x12\x1a\n\x12redeemable_balance\x18\x06 \x01(\r\x12\x18\n\x10season_pass_time\x18\x07 \x01(\r\"x\n\x14\x43SOPersonaDataPublic\x12\x14\n\x0cplayer_level\x18\x01 \x01(\x05\x12\x32\n\x0c\x63ommendation\x18\x02 \x01(\x0b\x32\x1c.csgo.PlayerCommendationInfo\x12\x16\n\x0e\x65levated_state\x18\x03 \x01(\x08\"-\n\x1b\x43MsgGC_GlobalGame_Subscribe\x12\x0e\n\x06ticket\x18\x01 \x01(\x04\"1\n\x1d\x43MsgGC_GlobalGame_Unsubscribe\x12\x10\n\x08timeleft\x18\x01 \x01(\x05\"P\n\x16\x43MsgGC_GlobalGame_Play\x12\x0e\n\x06ticket\x18\x01 \x01(\x04\x12\x12\n\ngametimems\x18\x02 \x01(\r\x12\x12\n\nmsperpoint\x18\x03 \x01(\r\"=\n%CMsgGCCStrike15_v2_AcknowledgePenalty\x12\x14\n\x0c\x61\x63knowledged\x18\x01 \x01(\x05\"{\n/CMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin\x12\x10\n\x08\x64\x65\x66index\x18\x01 \x01(\r\x12\x11\n\tupgradeid\x18\x02 \x01(\x04\x12\r\n\x05hours\x18\x03 \x01(\r\x12\x14\n\x0cprestigetime\x18\x04 \x01(\r\"F\n(CMsgGCCStrike15_v2_Client2GCStreamUnlock\x12\x0e\n\x06ticket\x18\x01 \x01(\x04\x12\n\n\x02os\x18\x02 \x01(\x05\"<\n+CMsgGCCStrike15_v2_ClientToGCRequestElevate\x12\r\n\x05stage\x18\x01 \x01(\r\"C\n!CMsgGCCStrike15_v2_ClientToGCChat\x12\x10\n\x08match_id\x18\x01 \x01(\x04\x12\x0c\n\x04text\x18\x02 \x01(\t\"E\n!CMsgGCCStrike15_v2_GCToClientChat\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x0c\n\x04text\x18\x02 \x01(\t\"E\n$CMsgGCCStrike15_v2_ClientAuthKeyCode\x12\x0f\n\x07\x65ventid\x18\x01 \x01(\r\x12\x0c\n\x04\x63ode\x18\x02 \x01(\t\"K\n\x1e\x43MsgGCCStrike15_GotvSyncPacket\x12)\n\x04\x64\x61ta\x18\x01 \x01(\x0b\x32\x1b.csgo.CEngineGotvSyncPacket\"\x94\x02\n\x1bPlayerDecalDigitalSignature\x12\x11\n\tsignature\x18\x01 \x01(\x0c\x12\x11\n\taccountid\x18\x02 \x01(\r\x12\r\n\x05rtime\x18\x03 \x01(\r\x12\x0e\n\x06\x65ndpos\x18\x04 \x03(\x02\x12\x10\n\x08startpos\x18\x05 \x03(\x02\x12\r\n\x05right\x18\x06 \x03(\x02\x12\x11\n\ttx_defidx\x18\x07 \x01(\r\x12\x10\n\x08\x65ntindex\x18\x08 \x01(\x05\x12\x0e\n\x06hitbox\x18\t \x01(\r\x12\x14\n\x0c\x63reationtime\x18\n \x01(\x02\x12\x11\n\tequipslot\x18\x0b \x01(\r\x12\x10\n\x08trace_id\x18\x0c \x01(\r\x12\x0e\n\x06normal\x18\r \x03(\x02\x12\x0f\n\x07tint_id\x18\x0e \x01(\r\"k\n(CMsgGCCStrike15_v2_ClientPlayerDecalSign\x12/\n\x04\x64\x61ta\x18\x01 \x01(\x0b\x32!.csgo.PlayerDecalDigitalSignature\x12\x0e\n\x06itemid\x18\x02 \x01(\x04\"_\n(CMsgGCCStrike15_v2_ClientLogonFatalError\x12\x11\n\terrorcode\x18\x01 \x01(\r\x12\x0f\n\x07message\x18\x02 \x01(\t\x12\x0f\n\x07\x63ountry\x18\x03 \x01(\t\"S\n\"CMsgGCCStrike15_v2_ClientPollState\x12\x0e\n\x06pollid\x18\x01 \x01(\r\x12\r\n\x05names\x18\x02 \x03(\t\x12\x0e\n\x06values\x18\x03 \x03(\x05\"\xa4\x01\n!CMsgGCCStrike15_v2_Party_Register\x12\n\n\x02id\x18\x01 \x01(\r\x12\x0b\n\x03ver\x18\x02 \x01(\r\x12\x0b\n\x03\x61pr\x18\x03 \x01(\r\x12\x0b\n\x03\x61rk\x18\x04 \x01(\r\x12\x0b\n\x03nby\x18\x05 \x01(\r\x12\x0b\n\x03grp\x18\x06 \x01(\r\x12\r\n\x05slots\x18\x07 \x01(\r\x12\x10\n\x08launcher\x18\x08 \x01(\r\x12\x11\n\tgame_type\x18\t \x01(\r\"{\n\x1f\x43MsgGCCStrike15_v2_Party_Search\x12\x0b\n\x03ver\x18\x01 \x01(\r\x12\x0b\n\x03\x61pr\x18\x02 \x01(\r\x12\x0b\n\x03\x61rk\x18\x03 \x01(\r\x12\x0c\n\x04grps\x18\x04 \x03(\r\x12\x10\n\x08launcher\x18\x05 \x01(\r\x12\x11\n\tgame_type\x18\x06 \x01(\r\"\xc9\x01\n&CMsgGCCStrike15_v2_Party_SearchResults\x12\x43\n\x07\x65ntries\x18\x01 \x03(\x0b\x32\x32.csgo.CMsgGCCStrike15_v2_Party_SearchResults.Entry\x1aZ\n\x05\x45ntry\x12\n\n\x02id\x18\x01 \x01(\r\x12\x0b\n\x03grp\x18\x02 \x01(\r\x12\x11\n\tgame_type\x18\x03 \x01(\r\x12\x0b\n\x03\x61pr\x18\x04 \x01(\r\x12\x0b\n\x03\x61rk\x18\x05 \x01(\r\x12\x0b\n\x03loc\x18\x06 \x01(\r\"E\n\x1f\x43MsgGCCStrike15_v2_Party_Invite\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x0f\n\x07lobbyid\x18\x02 \x01(\r\"\xc7\x01\n)CMsgGCCStrike15_v2_Account_RequestCoPlays\x12G\n\x07players\x18\x01 \x03(\x0b\x32\x36.csgo.CMsgGCCStrike15_v2_Account_RequestCoPlays.Player\x12\x12\n\nservertime\x18\x02 \x01(\r\x1a=\n\x06Player\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x10\n\x08rtcoplay\x18\x02 \x01(\r\x12\x0e\n\x06online\x18\x03 \x01(\x08\"\xa4\x01\n*CMsgGCCStrike15_v2_ClientToGCRequestTicket\x12\x1b\n\x13\x61uthorized_steam_id\x18\x01 \x01(\x06\x12\x1c\n\x14\x61uthorized_public_ip\x18\x02 \x01(\x07\x12\x1b\n\x13gameserver_steam_id\x18\x03 \x01(\x06\x12\x1e\n\x16gameserver_sdr_routing\x18\x05 \x01(\t\">\n!CMsgGCToClientSteamDatagramTicket\x12\x19\n\x11serialized_ticket\x18\x10 \x01(\x0c\"(\n&CMsgGCCStrike15_v2_ClientRequestOffers\"\\\n(CMsgGCCStrike15_v2_ClientRequestSouvenir\x12\x0e\n\x06itemid\x18\x01 \x01(\x04\x12\x0f\n\x07matchid\x18\x02 \x01(\x04\x12\x0f\n\x07\x65ventid\x18\x03 \x01(\x05\"F\n\'CMsgGCCStrike15_v2_ClientAccountBalance\x12\x0e\n\x06\x61mount\x18\x01 \x01(\x04\x12\x0b\n\x03url\x18\x02 \x01(\t\"M\n\'CMsgGCCStrike15_v2_ClientPartyJoinRelay\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x0f\n\x07lobbyid\x18\x02 \x01(\x04\"\x99\x01\n%CMsgGCCStrike15_v2_ClientPartyWarning\x12\x42\n\x07\x65ntries\x18\x01 \x03(\x0b\x32\x31.csgo.CMsgGCCStrike15_v2_ClientPartyWarning.Entry\x1a,\n\x05\x45ntry\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x10\n\x08warntype\x18\x02 \x01(\r\"K\n#CMsgGCCStrike15_v2_SetEventFavorite\x12\x0f\n\x07\x65ventid\x18\x01 \x01(\x04\x12\x13\n\x0bis_favorite\x18\x02 \x01(\x08\"B\n,CMsgGCCStrike15_v2_GetEventFavorites_Request\x12\x12\n\nall_events\x18\x01 \x01(\x08\"r\n-CMsgGCCStrike15_v2_GetEventFavorites_Response\x12\x12\n\nall_events\x18\x01 \x01(\x08\x12\x16\n\x0ejson_favorites\x18\x02 \x01(\t\x12\x15\n\rjson_featured\x18\x03 \x01(\t\"\xda\x01\n#CMsgGCCStrike15_v2_ClientPerfReport\x12@\n\x07\x65ntries\x18\x01 \x03(\x0b\x32/.csgo.CMsgGCCStrike15_v2_ClientPerfReport.Entry\x1aq\n\x05\x45ntry\x12\x13\n\x0bperfcounter\x18\x01 \x01(\r\x12\x0e\n\x06length\x18\x02 \x01(\r\x12\x11\n\treference\x18\x03 \x01(\x0c\x12\x0e\n\x06\x61\x63tual\x18\x04 \x01(\x0c\x12\x10\n\x08sourceid\x18\x05 \x01(\r\x12\x0e\n\x06status\x18\x06 \x01(\r\"Q\n\x0c\x43VDiagnostic\x12\n\n\x02id\x18\x01 \x01(\r\x12\x10\n\x08\x65xtended\x18\x02 \x01(\r\x12\r\n\x05value\x18\x03 \x01(\x04\x12\x14\n\x0cstring_value\x18\x04 \x01(\t\"\xf5\x03\n)CMsgGCCStrike15_v2_ClientReportValidation\x12\x13\n\x0b\x66ile_report\x18\x01 \x01(\t\x12\x14\n\x0c\x63ommand_line\x18\x02 \x01(\t\x12\x13\n\x0btotal_files\x18\x03 \x01(\r\x12\x16\n\x0einternal_error\x18\x04 \x01(\r\x12\x12\n\ntrust_time\x18\x05 \x01(\r\x12\x15\n\rcount_pending\x18\x06 \x01(\r\x12\x17\n\x0f\x63ount_completed\x18\x07 \x01(\r\x12\x12\n\nprocess_id\x18\x08 \x01(\r\x12\x11\n\tosversion\x18\t \x01(\x05\x12\x1b\n\x13\x63lientreportversion\x18\n \x01(\r\x12\x11\n\tstatus_id\x18\x0b \x01(\r\x12\x13\n\x0b\x64iagnostic1\x18\x0c \x01(\r\x12\x13\n\x0b\x64iagnostic2\x18\r \x01(\x04\x12\x13\n\x0b\x64iagnostic3\x18\x0e \x01(\x04\x12\x18\n\x10last_launch_data\x18\x0f \x01(\t\x12\x14\n\x0creport_count\x18\x10 \x01(\r\x12\x13\n\x0b\x63lient_time\x18\x11 \x01(\x04\x12\x13\n\x0b\x64iagnostic4\x18\x12 \x01(\x04\x12\x13\n\x0b\x64iagnostic5\x18\x13 \x01(\x04\x12\'\n\x0b\x64iagnostics\x18\x14 \x03(\x0b\x32\x12.csgo.CVDiagnostic\"\xe3\x01\n,CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode\x12\x13\n\x0b\x66ile_report\x18\x01 \x01(\t\x12\x1b\n\x13offer_insecure_mode\x18\x02 \x01(\x08\x12\x19\n\x11offer_secure_mode\x18\x03 \x01(\x08\x12\x18\n\x10show_unsigned_ui\x18\x04 \x01(\x08\x12\x11\n\tkick_user\x18\x05 \x01(\x08\x12\x17\n\x0fshow_trusted_ui\x18\x06 \x01(\x08\x12 \n\x18show_warning_not_trusted\x18\x07 \x01(\x08\"T\n-CMsgGCCStrike15_v2_GC2ClientRequestValidation\x12\x13\n\x0b\x66ull_report\x18\x01 \x01(\x08\x12\x0e\n\x06module\x18\x02 \x01(\t*\xb7%\n\nECsgoGCMsg\x12\x1e\n\x19k_EMsgGCCStrike15_v2_Base\x10\x8cG\x12*\n%k_EMsgGCCStrike15_v2_MatchmakingStart\x10\x8dG\x12)\n$k_EMsgGCCStrike15_v2_MatchmakingStop\x10\x8eG\x12\x36\n1k_EMsgGCCStrike15_v2_MatchmakingClient2ServerPing\x10\x8fG\x12\x34\n/k_EMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate\x10\x90G\x12>\n9k_EMsgGCCStrike15_v2_MatchmakingServerReservationResponse\x10\x92G\x12\x35\n0k_EMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x10\x93G\x12\x33\n.k_EMsgGCCStrike15_v2_MatchmakingClient2GCHello\x10\x95G\x12\x33\n.k_EMsgGCCStrike15_v2_MatchmakingGC2ClientHello\x10\x96G\x12\x35\n0k_EMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon\x10\x98G\x12\x37\n2k_EMsgGCCStrike15_v2_MatchmakingGCOperationalStats\x10\x9bG\x12:\n5k_EMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate\x10\x9dG\x12:\n5k_EMsgGCCStrike15_v2_ServerNotificationForUserPenalty\x10\x9eG\x12,\n\'k_EMsgGCCStrike15_v2_ClientReportPlayer\x10\x9fG\x12,\n\'k_EMsgGCCStrike15_v2_ClientReportServer\x10\xa0G\x12-\n(k_EMsgGCCStrike15_v2_ClientCommendPlayer\x10\xa1G\x12.\n)k_EMsgGCCStrike15_v2_ClientReportResponse\x10\xa2G\x12\x32\n-k_EMsgGCCStrike15_v2_ClientCommendPlayerQuery\x10\xa3G\x12:\n5k_EMsgGCCStrike15_v2_ClientCommendPlayerQueryResponse\x10\xa4G\x12(\n#k_EMsgGCCStrike15_v2_WatchInfoUsers\x10\xa6G\x12\x35\n0k_EMsgGCCStrike15_v2_ClientRequestPlayersProfile\x10\xa7G\x12(\n#k_EMsgGCCStrike15_v2_PlayersProfile\x10\xa8G\x12\x33\n.k_EMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate\x10\xabG\x12\x37\n2k_EMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment\x10\xacG\x12\x33\n.k_EMsgGCCStrike15_v2_PlayerOverwatchCaseStatus\x10\xadG\x12*\n%k_EMsgGCCStrike15_v2_GC2ClientTextMsg\x10\xaeG\x12*\n%k_EMsgGCCStrike15_v2_Client2GCTextMsg\x10\xafG\x12\x30\n+k_EMsgGCCStrike15_v2_MatchEndRunRewardDrops\x10\xb0G\x12\x39\n4k_EMsgGCCStrike15_v2_MatchEndRewardDropsNotification\x10\xb1G\x12\x38\n3k_EMsgGCCStrike15_v2_ClientRequestWatchInfoFriends2\x10\xb2G\x12#\n\x1ek_EMsgGCCStrike15_v2_MatchList\x10\xb3G\x12:\n5k_EMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames\x10\xb4G\x12\x39\n4k_EMsgGCCStrike15_v2_MatchListRequestRecentUserGames\x10\xb5G\x12\x34\n/k_EMsgGCCStrike15_v2_GC2ServerReservationUpdate\x10\xb6G\x12\x38\n3k_EMsgGCCStrike15_v2_ClientVarValueNotificationInfo\x10\xb8G\x12\x39\n4k_EMsgGCCStrike15_v2_MatchListRequestTournamentGames\x10\xbaG\x12\x36\n1k_EMsgGCCStrike15_v2_MatchListRequestFullGameInfo\x10\xbbG\x12\x31\n,k_EMsgGCCStrike15_v2_GiftsLeaderboardRequest\x10\xbcG\x12\x32\n-k_EMsgGCCStrike15_v2_GiftsLeaderboardResponse\x10\xbdG\x12\x38\n3k_EMsgGCCStrike15_v2_ServerVarValueNotificationInfo\x10\xbeG\x12\x30\n+k_EMsgGCCStrike15_v2_ClientSubmitSurveyVote\x10\xc0G\x12\x31\n,k_EMsgGCCStrike15_v2_Server2GCClientValidate\x10\xc1G\x12\x39\n4k_EMsgGCCStrike15_v2_MatchListRequestLiveGameForUser\x10\xc2G\x12>\n9k_EMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest\x10\xc4G\x12?\n:k_EMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse\x10\xc5G\x12\x30\n+k_EMsgGCCStrike15_v2_AccountPrivacySettings\x10\xc6G\x12+\n&k_EMsgGCCStrike15_v2_SetMyActivityInfo\x10\xc7G\x12?\n:k_EMsgGCCStrike15_v2_MatchListRequestTournamentPredictions\x10\xc8G\x12>\n9k_EMsgGCCStrike15_v2_MatchListUploadTournamentPredictions\x10\xc9G\x12&\n!k_EMsgGCCStrike15_v2_DraftSummary\x10\xcaG\x12\x35\n0k_EMsgGCCStrike15_v2_ClientRequestJoinFriendData\x10\xcbG\x12\x35\n0k_EMsgGCCStrike15_v2_ClientRequestJoinServerData\x10\xccG\x12\x31\n,k_EMsgGCCStrike15_v2_ClientRequestNewMission\x10\xcdG\x12\x31\n,k_EMsgGCCStrike15_v2_GC2ClientTournamentInfo\x10\xcfG\x12\"\n\x1dk_EMsgGC_GlobalGame_Subscribe\x10\xd0G\x12$\n\x1fk_EMsgGC_GlobalGame_Unsubscribe\x10\xd1G\x12\x1d\n\x18k_EMsgGC_GlobalGame_Play\x10\xd2G\x12,\n\'k_EMsgGCCStrike15_v2_AcknowledgePenalty\x10\xd3G\x12\x36\n1k_EMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin\x10\xd4G\x12.\n)k_EMsgGCCStrike15_v2_GC2ClientGlobalStats\x10\xd5G\x12/\n*k_EMsgGCCStrike15_v2_Client2GCStreamUnlock\x10\xd6G\x12\x32\n-k_EMsgGCCStrike15_v2_FantasyRequestClientData\x10\xd7G\x12\x31\n,k_EMsgGCCStrike15_v2_FantasyUpdateClientData\x10\xd8G\x12\x37\n2k_EMsgGCCStrike15_v2_GCToClientSteamdatagramTicket\x10\xd9G\x12\x31\n,k_EMsgGCCStrike15_v2_ClientToGCRequestTicket\x10\xdaG\x12\x32\n-k_EMsgGCCStrike15_v2_ClientToGCRequestElevate\x10\xdbG\x12$\n\x1fk_EMsgGCCStrike15_v2_GlobalChat\x10\xdcG\x12.\n)k_EMsgGCCStrike15_v2_GlobalChat_Subscribe\x10\xddG\x12\x30\n+k_EMsgGCCStrike15_v2_GlobalChat_Unsubscribe\x10\xdeG\x12+\n&k_EMsgGCCStrike15_v2_ClientAuthKeyCode\x10\xdfG\x12(\n#k_EMsgGCCStrike15_v2_GotvSyncPacket\x10\xe0G\x12/\n*k_EMsgGCCStrike15_v2_ClientPlayerDecalSign\x10\xe1G\x12/\n*k_EMsgGCCStrike15_v2_ClientLogonFatalError\x10\xe3G\x12)\n$k_EMsgGCCStrike15_v2_ClientPollState\x10\xe4G\x12(\n#k_EMsgGCCStrike15_v2_Party_Register\x10\xe5G\x12*\n%k_EMsgGCCStrike15_v2_Party_Unregister\x10\xe6G\x12&\n!k_EMsgGCCStrike15_v2_Party_Search\x10\xe7G\x12&\n!k_EMsgGCCStrike15_v2_Party_Invite\x10\xe8G\x12\x30\n+k_EMsgGCCStrike15_v2_Account_RequestCoPlays\x10\xe9G\x12,\n\'k_EMsgGCCStrike15_v2_ClientGCRankUpdate\x10\xeaG\x12-\n(k_EMsgGCCStrike15_v2_ClientRequestOffers\x10\xebG\x12.\n)k_EMsgGCCStrike15_v2_ClientAccountBalance\x10\xecG\x12.\n)k_EMsgGCCStrike15_v2_ClientPartyJoinRelay\x10\xedG\x12,\n\'k_EMsgGCCStrike15_v2_ClientPartyWarning\x10\xeeG\x12*\n%k_EMsgGCCStrike15_v2_SetEventFavorite\x10\xf0G\x12\x33\n.k_EMsgGCCStrike15_v2_GetEventFavorites_Request\x10\xf1G\x12*\n%k_EMsgGCCStrike15_v2_ClientPerfReport\x10\xf2G\x12\x34\n/k_EMsgGCCStrike15_v2_GetEventFavorites_Response\x10\xf3G\x12/\n*k_EMsgGCCStrike15_v2_ClientRequestSouvenir\x10\xf4G\x12\x30\n+k_EMsgGCCStrike15_v2_ClientReportValidation\x10\xf5G\x12\x33\n.k_EMsgGCCStrike15_v2_GC2ClientRefuseSecureMode\x10\xf6G\x12\x34\n/k_EMsgGCCStrike15_v2_GC2ClientRequestValidation\x10\xf7G\x12\x33\n.k_EMsgGCCStrike15_v2_ClientRedeemMissionReward\x10\xf9G\x12&\n!k_EMsgGCCStrike15_ClientDeepStats\x10\xfaG\x12\x32\n-k_EMsgGCCStrike15_StartAgreementSessionInGame\x10\xfbG*\x98\x01\n\x12\x45\x43sgoSteamUserStat\x12&\n\"k_ECsgoSteamUserStat_XpEarnedGames\x10\x01\x12-\n)k_ECsgoSteamUserStat_MatchWinsCompetitive\x10\x02\x12+\n\'k_ECsgoSteamUserStat_SurvivedDangerZone\x10\x03*\xa1\x01\n\x17\x45\x43lientReportingVersion\x12(\n$k_EClientReportingVersion_OldVersion\x10\x00\x12)\n%k_EClientReportingVersion_BetaVersion\x10\x01\x12\x31\n-k_EClientReportingVersion_SupportsTrustedMode\x10\x02\x42\x05H\x01\x90\x01\x00')
+  serialized_options=None,
+  serialized_pb=_b('\n\x1a\x63strike15_gcmessages.proto\x12\x04\x63sgo\x1a\x13steammessages.proto\x1a\x17\x65ngine_gcmessages.proto\x1a\x16gcsdk_gcmessages.proto\"=\n\x0eGameServerPing\x12\x0c\n\x04ping\x18\x02 \x01(\x05\x12\n\n\x02ip\x18\x03 \x01(\r\x12\x11\n\tinstances\x18\x05 \x01(\r\"6\n\x0e\x44\x61taCenterPing\x12\x16\n\x0e\x64\x61ta_center_id\x18\x01 \x01(\x07\x12\x0c\n\x04ping\x18\x02 \x01(\x11\"`\n\x17\x44\x65tailedSearchStatistic\x12\x11\n\tgame_type\x18\x01 \x01(\r\x12\x17\n\x0fsearch_time_avg\x18\x02 \x01(\r\x12\x19\n\x11players_searching\x18\x04 \x01(\r\"\xa7\x01\n\x10TournamentPlayer\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x13\n\x0bplayer_nick\x18\x02 \x01(\t\x12\x13\n\x0bplayer_name\x18\x03 \x01(\t\x12\x12\n\nplayer_dob\x18\x04 \x01(\r\x12\x13\n\x0bplayer_flag\x18\x05 \x01(\t\x12\x17\n\x0fplayer_location\x18\x06 \x01(\t\x12\x13\n\x0bplayer_desc\x18\x07 \x01(\t\"\x82\x01\n\x0eTournamentTeam\x12\x0f\n\x07team_id\x18\x01 \x01(\x05\x12\x10\n\x08team_tag\x18\x02 \x01(\t\x12\x11\n\tteam_flag\x18\x03 \x01(\t\x12\x11\n\tteam_name\x18\x04 \x01(\t\x12\'\n\x07players\x18\x05 \x03(\x0b\x32\x16.csgo.TournamentPlayer\"\xdf\x01\n\x0fTournamentEvent\x12\x10\n\x08\x65vent_id\x18\x01 \x01(\x05\x12\x11\n\tevent_tag\x18\x02 \x01(\t\x12\x12\n\nevent_name\x18\x03 \x01(\t\x12\x18\n\x10\x65vent_time_start\x18\x04 \x01(\r\x12\x16\n\x0e\x65vent_time_end\x18\x05 \x01(\r\x12\x14\n\x0c\x65vent_public\x18\x06 \x01(\x05\x12\x16\n\x0e\x65vent_stage_id\x18\x07 \x01(\x05\x12\x18\n\x10\x65vent_stage_name\x18\x08 \x01(\t\x12\x19\n\x11\x61\x63tive_section_id\x18\t \x01(\r\"\xe7\x03\n\x10GlobalStatistics\x12\x16\n\x0eplayers_online\x18\x01 \x01(\r\x12\x16\n\x0eservers_online\x18\x02 \x01(\r\x12\x19\n\x11players_searching\x18\x03 \x01(\r\x12\x19\n\x11servers_available\x18\x04 \x01(\r\x12\x17\n\x0fongoing_matches\x18\x05 \x01(\r\x12\x17\n\x0fsearch_time_avg\x18\x06 \x01(\r\x12\x38\n\x11search_statistics\x18\x07 \x03(\x0b\x32\x1d.csgo.DetailedSearchStatistic\x12\x15\n\rmain_post_url\x18\x08 \x01(\t\x12\x1e\n\x16required_appid_version\x18\t \x01(\r\x12\x1a\n\x12pricesheet_version\x18\n \x01(\r\x12\x1e\n\x16twitch_streams_version\x18\x0b \x01(\r\x12!\n\x19\x61\x63tive_tournament_eventid\x18\x0c \x01(\r\x12\x18\n\x10\x61\x63tive_survey_id\x18\r \x01(\r\x12\x13\n\x0brtime32_cur\x18\x0e \x01(\r\x12\x1b\n\x13rtime32_event_start\x18\x0f \x01(\r\x12\x1f\n\x17required_appid_version2\x18\x10 \x01(\r\">\n\x1fOperationalStatisticDescription\x12\x0c\n\x04name\x18\x01 \x01(\t\x12\r\n\x05idkey\x18\x02 \x01(\r\"<\n\x1bOperationalStatisticElement\x12\r\n\x05idkey\x18\x01 \x01(\r\x12\x0e\n\x06values\x18\x02 \x03(\x05\"w\n\x1bOperationalStatisticsPacket\x12\x10\n\x08packetid\x18\x01 \x01(\x05\x12\x13\n\x0bmstimestamp\x18\x02 \x01(\x05\x12\x31\n\x06values\x18\x03 \x03(\x0b\x32!.csgo.OperationalStatisticElement\"S\n\x13OperationalVarValue\x12\x0c\n\x04name\x18\x01 \x01(\t\x12\x0e\n\x06ivalue\x18\x02 \x01(\x05\x12\x0e\n\x06\x66value\x18\x03 \x01(\x02\x12\x0e\n\x06svalue\x18\x04 \x01(\x0c\"\xbd\x03\n\x11PlayerRankingInfo\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x0f\n\x07rank_id\x18\x02 \x01(\r\x12\x0c\n\x04wins\x18\x03 \x01(\r\x12\x13\n\x0brank_change\x18\x04 \x01(\x02\x12\x14\n\x0crank_type_id\x18\x06 \x01(\r\x12\x12\n\ntv_control\x18\x07 \x01(\r\x12\x19\n\x11rank_window_stats\x18\x08 \x01(\x04\x12\x18\n\x10leaderboard_name\x18\t \x01(\t\x12\x13\n\x0brank_if_win\x18\n \x01(\r\x12\x14\n\x0crank_if_lose\x18\x0b \x01(\r\x12\x13\n\x0brank_if_tie\x18\x0c \x01(\r\x12\x38\n\x0cper_map_rank\x18\r \x03(\x0b\x32\".csgo.PlayerRankingInfo.PerMapRank\x12\x1f\n\x17leaderboard_name_status\x18\x0e \x01(\r\x12\x14\n\x0chighest_rank\x18\x0f \x01(\r\x12\x13\n\x0brank_expiry\x18\x10 \x01(\r\x1a;\n\nPerMapRank\x12\x0e\n\x06map_id\x18\x01 \x01(\r\x12\x0f\n\x07rank_id\x18\x02 \x01(\r\x12\x0c\n\x04wins\x18\x03 \x01(\r\"X\n\x16PlayerCommendationInfo\x12\x14\n\x0c\x63md_friendly\x18\x01 \x01(\r\x12\x14\n\x0c\x63md_teaching\x18\x02 \x01(\r\x12\x12\n\ncmd_leader\x18\x04 \x01(\r\"V\n\x10PlayerMedalsInfo\x12\x1c\n\x14\x64isplay_items_defidx\x18\x07 \x03(\r\x12$\n\x1c\x66\x65\x61tured_display_item_defidx\x18\x08 \x01(\r\"O\n\x0f\x41\x63\x63ountActivity\x12\x10\n\x08\x61\x63tivity\x18\x01 \x01(\r\x12\x0c\n\x04mode\x18\x02 \x01(\r\x12\x0b\n\x03map\x18\x03 \x01(\r\x12\x0f\n\x07matchid\x18\x04 \x01(\x04\"g\n\x14TournamentMatchSetup\x12\x10\n\x08\x65vent_id\x18\x01 \x01(\x05\x12\x12\n\nteam_id_ct\x18\x02 \x01(\x05\x12\x11\n\tteam_id_t\x18\x03 \x01(\x05\x12\x16\n\x0e\x65vent_stage_id\x18\x04 \x01(\x05\"\xcf\x03\n\x0eServerHltvInfo\x12\x13\n\x0btv_udp_port\x18\x01 \x01(\r\x12\x14\n\x0ctv_watch_key\x18\x02 \x01(\x04\x12\x10\n\x08tv_slots\x18\x03 \x01(\r\x12\x12\n\ntv_clients\x18\x04 \x01(\r\x12\x12\n\ntv_proxies\x18\x05 \x01(\r\x12\x0f\n\x07tv_time\x18\x06 \x01(\r\x12\x11\n\tgame_type\x18\x08 \x01(\r\x12\x15\n\rgame_mapgroup\x18\t \x01(\t\x12\x10\n\x08game_map\x18\n \x01(\t\x12\x19\n\x11tv_master_steamid\x18\x0b \x01(\x04\x12\x16\n\x0etv_local_slots\x18\x0c \x01(\r\x12\x18\n\x10tv_local_clients\x18\r \x01(\r\x12\x18\n\x10tv_local_proxies\x18\x0e \x01(\r\x12\x16\n\x0etv_relay_slots\x18\x0f \x01(\r\x12\x18\n\x10tv_relay_clients\x18\x10 \x01(\r\x12\x18\n\x10tv_relay_proxies\x18\x11 \x01(\r\x12\x18\n\x10tv_relay_address\x18\x12 \x01(\r\x12\x15\n\rtv_relay_port\x18\x13 \x01(\r\x12\x18\n\x10tv_relay_steamid\x18\x14 \x01(\x04\x12\r\n\x05\x66lags\x18\x15 \x01(\r\"X\n\rIpAddressMask\x12\t\n\x01\x61\x18\x01 \x01(\r\x12\t\n\x01\x62\x18\x02 \x01(\r\x12\t\n\x01\x63\x18\x03 \x01(\r\x12\t\n\x01\x64\x18\x04 \x01(\r\x12\x0c\n\x04\x62its\x18\x05 \x01(\r\x12\r\n\x05token\x18\x06 \x01(\r\"Z\n\x1b\x43MsgCsgoSteamUserStatChange\x12\x1a\n\x12\x65\x63sgosteamuserstat\x18\x01 \x01(\x05\x12\r\n\x05\x64\x65lta\x18\x02 \x01(\x05\x12\x10\n\x08\x61\x62solute\x18\x03 \x01(\x08\"8\n\x0eXpProgressData\x12\x11\n\txp_points\x18\x01 \x01(\r\x12\x13\n\x0bxp_category\x18\x02 \x01(\x05\"_\n\x13MatchEndItemUpdates\x12\x0f\n\x07item_id\x18\x01 \x01(\x04\x12\x18\n\x10item_attr_defidx\x18\x02 \x01(\r\x12\x1d\n\x15item_attr_delta_value\x18\x03 \x01(\r\"\xc7\x02\n\x14ScoreLeaderboardData\x12\x10\n\x08quest_id\x18\x01 \x01(\x04\x12\r\n\x05score\x18\x02 \x01(\r\x12\x41\n\x0e\x61\x63\x63ountentries\x18\x03 \x03(\x0b\x32).csgo.ScoreLeaderboardData.AccountEntries\x12\x36\n\x0cmatchentries\x18\x05 \x03(\x0b\x32 .csgo.ScoreLeaderboardData.Entry\x12\x18\n\x10leaderboard_name\x18\x06 \x01(\t\x1a!\n\x05\x45ntry\x12\x0b\n\x03tag\x18\x01 \x01(\r\x12\x0b\n\x03val\x18\x02 \x01(\r\x1aV\n\x0e\x41\x63\x63ountEntries\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x31\n\x07\x65ntries\x18\x02 \x03(\x0b\x32 .csgo.ScoreLeaderboardData.Entry\"\xd3\x04\n\x0fPlayerQuestData\x12\x1a\n\x12quester_account_id\x18\x01 \x01(\r\x12<\n\x0fquest_item_data\x18\x02 \x03(\x0b\x32#.csgo.PlayerQuestData.QuestItemData\x12.\n\x10xp_progress_data\x18\x03 \x03(\x0b\x32\x14.csgo.XpProgressData\x12\x13\n\x0btime_played\x18\x04 \x01(\r\x12\x14\n\x0cmm_game_mode\x18\x05 \x01(\r\x12/\n\x0citem_updates\x18\x06 \x03(\x0b\x32\x19.csgo.MatchEndItemUpdates\x12!\n\x19operation_points_eligible\x18\x07 \x01(\x08\x12:\n\x0fuserstatchanges\x18\x08 \x03(\x0b\x32!.csgo.CMsgCsgoSteamUserStatChange\x1a\xfa\x01\n\rQuestItemData\x12\x10\n\x08quest_id\x18\x01 \x01(\x04\x12\"\n\x1aquest_normal_points_earned\x18\x02 \x01(\x05\x12!\n\x19quest_bonus_points_earned\x18\x03 \x01(\x05\x12$\n\x1cquest_normal_points_required\x18\x04 \x01(\x05\x12\x17\n\x0fquest_reward_xp\x18\x05 \x01(\x05\x12\x14\n\x0cquest_period\x18\x06 \x01(\x05\x12;\n\nquest_type\x18\x07 \x01(\x0e\x32\x0f.csgo.QuestType:\x16k_EQuestType_Operation\"\x96\x05\n\x14\x44\x65\x65pPlayerStatsEntry\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x10\n\x08match_id\x18\x02 \x01(\x04\x12\x14\n\x0cmm_game_mode\x18\x03 \x01(\r\x12\r\n\x05mapid\x18\x04 \x01(\r\x12\x15\n\rb_starting_ct\x18\x05 \x01(\x08\x12\x15\n\rmatch_outcome\x18\x06 \x01(\r\x12\x12\n\nrounds_won\x18\x07 \x01(\r\x12\x13\n\x0brounds_lost\x18\x08 \x01(\r\x12\x12\n\nstat_score\x18\t \x01(\r\x12\x13\n\x0bstat_deaths\x18\x0c \x01(\r\x12\x11\n\tstat_mvps\x18\r \x01(\r\x12\x13\n\x0b\x65nemy_kills\x18\x0e \x01(\r\x12\x17\n\x0f\x65nemy_headshots\x18\x0f \x01(\r\x12\x11\n\tenemy_2ks\x18\x10 \x01(\r\x12\x11\n\tenemy_3ks\x18\x11 \x01(\r\x12\x11\n\tenemy_4ks\x18\x12 \x01(\r\x12\x14\n\x0ctotal_damage\x18\x13 \x01(\r\x12\x1f\n\x17\x65ngagements_entry_count\x18\x17 \x01(\r\x12\x1e\n\x16\x65ngagements_entry_wins\x18\x18 \x01(\r\x12\x1d\n\x15\x65ngagements_1v1_count\x18\x19 \x01(\r\x12\x1c\n\x14\x65ngagements_1v1_wins\x18\x1a \x01(\r\x12\x1d\n\x15\x65ngagements_1v2_count\x18\x1b \x01(\r\x12\x1c\n\x14\x65ngagements_1v2_wins\x18\x1c \x01(\r\x12\x15\n\rutility_count\x18\x1d \x01(\r\x12\x17\n\x0futility_success\x18\x1e \x01(\r\x12\x13\n\x0b\x66lash_count\x18  \x01(\r\x12\x15\n\rflash_success\x18! \x01(\r\x12\r\n\x05mates\x18\" \x03(\r\"\xb1\x02\n\x14\x44\x65\x65pPlayerMatchEvent\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x10\n\x08match_id\x18\x02 \x01(\x04\x12\x10\n\x08\x65vent_id\x18\x03 \x01(\r\x12\x12\n\nevent_type\x18\x04 \x01(\r\x12\x14\n\x0c\x62_playing_ct\x18\x05 \x01(\x08\x12\x12\n\nuser_pos_x\x18\x06 \x01(\x05\x12\x12\n\nuser_pos_y\x18\x07 \x01(\x05\x12\x12\n\nuser_pos_z\x18\x0c \x01(\x05\x12\x13\n\x0buser_defidx\x18\x08 \x01(\r\x12\x13\n\x0bother_pos_x\x18\t \x01(\x05\x12\x13\n\x0bother_pos_y\x18\n \x01(\x05\x12\x13\n\x0bother_pos_z\x18\r \x01(\x05\x12\x14\n\x0cother_defidx\x18\x0b \x01(\r\x12\x12\n\nevent_data\x18\x0e \x01(\x05\"\xbe\x01\n\x1c\x43MsgGC_ServerQuestUpdateData\x12\x30\n\x11player_quest_data\x18\x01 \x03(\x0b\x32\x15.csgo.PlayerQuestData\x12\x13\n\x0b\x62inary_data\x18\x02 \x01(\x0c\x12\x14\n\x0cmm_game_mode\x18\x03 \x01(\r\x12\x32\n\x0emissionlbsdata\x18\x04 \x01(\x0b\x32\x1a.csgo.ScoreLeaderboardData\x12\r\n\x05\x66lags\x18\x05 \x01(\r\"o\n.CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm\x12\r\n\x05token\x18\x01 \x01(\r\x12\r\n\x05stamp\x18\x02 \x01(\r\x12\x10\n\x08\x65xchange\x18\x03 \x01(\x04\x12\r\n\x05retry\x18\x04 \x01(\r\"o\n-CMsgGCCStrike15_v2_GC2ServerReservationUpdate\x12\x1e\n\x16viewers_external_total\x18\x01 \x01(\r\x12\x1e\n\x16viewers_external_steam\x18\x02 \x01(\r\"\xea\x01\n#CMsgGCCStrike15_v2_MatchmakingStart\x12\x13\n\x0b\x61\x63\x63ount_ids\x18\x01 \x03(\r\x12\x11\n\tgame_type\x18\x02 \x01(\r\x12\x13\n\x0bticket_data\x18\x03 \x01(\t\x12\x16\n\x0e\x63lient_version\x18\x04 \x01(\r\x12\x34\n\x10tournament_match\x18\x05 \x01(\x0b\x32\x1a.csgo.TournamentMatchSetup\x12\x12\n\nprime_only\x18\x06 \x01(\x08\x12\x12\n\ntv_control\x18\x07 \x01(\r\x12\x10\n\x08lobby_id\x18\x08 \x01(\x04\"5\n\"CMsgGCCStrike15_v2_MatchmakingStop\x12\x0f\n\x07\x61\x62\x61ndon\x18\x01 \x01(\x05\"y\n2CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note\x12\x0c\n\x04type\x18\x01 \x01(\x05\x12\x11\n\tregion_id\x18\x02 \x01(\x05\x12\x10\n\x08region_r\x18\x03 \x01(\x02\x12\x10\n\x08\x64istance\x18\x04 \x01(\x02\"\xd6\x02\n/CMsgGCCStrike15_v2_MatchmakingClient2ServerPing\x12-\n\x0fgameserverpings\x18\x01 \x03(\x0b\x32\x14.csgo.GameServerPing\x12\x14\n\x0coffset_index\x18\x02 \x01(\x05\x12\x13\n\x0b\x66inal_batch\x18\x03 \x01(\x05\x12/\n\x11\x64\x61ta_center_pings\x18\x04 \x03(\x0b\x32\x14.csgo.DataCenterPing\x12\x10\n\x08max_ping\x18\x05 \x01(\r\x12\x12\n\ntest_token\x18\x06 \x01(\x07\x12\x12\n\nsearch_key\x18\x07 \x01(\x0c\x12G\n\x05notes\x18\x08 \x03(\x0b\x32\x38.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note\x12\x15\n\rdebug_message\x18\t \x01(\t\"\xa5\x05\n-CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate\x12\x13\n\x0bmatchmaking\x18\x01 \x01(\x05\x12#\n\x1bwaiting_account_id_sessions\x18\x02 \x03(\r\x12\r\n\x05\x65rror\x18\x03 \x01(\t\x12(\n ongoingmatch_account_id_sessions\x18\x06 \x03(\r\x12,\n\x0cglobal_stats\x18\x07 \x01(\x0b\x32\x16.csgo.GlobalStatistics\x12$\n\x1c\x66\x61ilping_account_id_sessions\x18\x08 \x03(\r\x12#\n\x1bpenalty_account_id_sessions\x18\t \x03(\r\x12%\n\x1d\x66\x61ilready_account_id_sessions\x18\n \x03(\r\x12%\n\x1dvacbanned_account_id_sessions\x18\x0b \x03(\r\x12\x32\n\x15server_ipaddress_mask\x18\x0c \x01(\x0b\x32\x13.csgo.IpAddressMask\x12G\n\x05notes\x18\r \x03(\x0b\x32\x38.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note\x12)\n!penalty_account_id_sessions_green\x18\x0e \x03(\r\x12\"\n\x1ainsufficientlevel_sessions\x18\x0f \x03(\r\x12$\n\x1cvsncheck_account_id_sessions\x18\x10 \x03(\r\x12\"\n\x1alauncher_mismatch_sessions\x18\x11 \x03(\r\x12$\n\x1cinsecure_account_id_sessions\x18\x12 \x03(\r\"\xc4\x04\n(CDataGCCStrike15_v2_TournamentMatchDraft\x12\x10\n\x08\x65vent_id\x18\x01 \x01(\x05\x12\x16\n\x0e\x65vent_stage_id\x18\x02 \x01(\x05\x12\x11\n\tteam_id_0\x18\x03 \x01(\x05\x12\x11\n\tteam_id_1\x18\x04 \x01(\x05\x12\x12\n\nmaps_count\x18\x05 \x01(\x05\x12\x14\n\x0cmaps_current\x18\x06 \x01(\x05\x12\x15\n\rteam_id_start\x18\x07 \x01(\x05\x12\x15\n\rteam_id_veto1\x18\x08 \x01(\x05\x12\x15\n\rteam_id_pickn\x18\t \x01(\x05\x12\x44\n\x06\x64rafts\x18\n \x03(\x0b\x32\x34.csgo.CDataGCCStrike15_v2_TournamentMatchDraft.Entry\x12\x14\n\x0cvote_mapid_0\x18\x0b \x03(\x05\x12\x14\n\x0cvote_mapid_1\x18\x0c \x03(\x05\x12\x14\n\x0cvote_mapid_2\x18\r \x03(\x05\x12\x14\n\x0cvote_mapid_3\x18\x0e \x03(\x05\x12\x14\n\x0cvote_mapid_4\x18\x0f \x03(\x05\x12\x14\n\x0cvote_mapid_5\x18\x10 \x03(\x05\x12\x1a\n\x12vote_starting_side\x18\x11 \x03(\x05\x12\x12\n\nvote_phase\x18\x12 \x01(\x05\x12\x18\n\x10vote_phase_start\x18\x13 \x01(\x02\x12\x19\n\x11vote_phase_length\x18\x14 \x01(\x02\x1a*\n\x05\x45ntry\x12\r\n\x05mapid\x18\x01 \x01(\x05\x12\x12\n\nteam_id_ct\x18\x02 \x01(\x05\"\x85\x02\n\x11\x43PreMatchInfoData\x12\x17\n\x0fpredictions_pct\x18\x01 \x01(\x05\x12=\n\x05\x64raft\x18\x04 \x01(\x0b\x32..csgo.CDataGCCStrike15_v2_TournamentMatchDraft\x12\x30\n\x05stats\x18\x05 \x03(\x0b\x32!.csgo.CPreMatchInfoData.TeamStats\x12\x0c\n\x04wins\x18\x06 \x03(\x05\x1aX\n\tTeamStats\x12\x19\n\x11match_info_idxtxt\x18\x01 \x01(\x05\x12\x16\n\x0ematch_info_txt\x18\x02 \x01(\t\x12\x18\n\x10match_info_teams\x18\x03 \x03(\t\"\xcc\x05\n.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve\x12\x13\n\x0b\x61\x63\x63ount_ids\x18\x01 \x03(\r\x12\x11\n\tgame_type\x18\x02 \x01(\r\x12\x10\n\x08match_id\x18\x03 \x01(\x04\x12\x16\n\x0eserver_version\x18\x04 \x01(\r\x12\r\n\x05\x66lags\x18\x12 \x01(\r\x12)\n\x08rankings\x18\x05 \x03(\x0b\x32\x17.csgo.PlayerRankingInfo\x12\x16\n\x0e\x65ncryption_key\x18\x06 \x01(\x04\x12\x1a\n\x12\x65ncryption_key_pub\x18\x07 \x01(\x04\x12\x11\n\tparty_ids\x18\x08 \x03(\r\x12&\n\twhitelist\x18\t \x03(\x0b\x32\x13.csgo.IpAddressMask\x12\x19\n\x11tv_master_steamid\x18\n \x01(\x04\x12/\n\x10tournament_event\x18\x0b \x01(\x0b\x32\x15.csgo.TournamentEvent\x12.\n\x10tournament_teams\x18\x0c \x03(\x0b\x32\x14.csgo.TournamentTeam\x12&\n\x1etournament_casters_account_ids\x18\r \x03(\r\x12\x18\n\x10tv_relay_steamid\x18\x0e \x01(\x04\x12/\n\x0epre_match_data\x18\x0f \x01(\x0b\x32\x17.csgo.CPreMatchInfoData\x12\x1b\n\x13rtime32_event_start\x18\x10 \x01(\r\x12\x12\n\ntv_control\x18\x11 \x01(\r\x12\x30\n\rop_var_values\x18\x13 \x03(\x0b\x32\x19.csgo.OperationalVarValue\x12\x17\n\x0fsocache_control\x18\x14 \x01(\r\x12\x17\n\x0fteammate_colors\x18\x15 \x03(\x05\x12\x1b\n\x13match_id_additional\x18\x16 \x01(\r\"\xea\x04\n7CMsgGCCStrike15_v2_MatchmakingServerReservationResponse\x12\x15\n\rreservationid\x18\x01 \x01(\x04\x12I\n\x0breservation\x18\x02 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve\x12\x0b\n\x03map\x18\x03 \x01(\t\x12\x1b\n\x13gc_reservation_sent\x18\x04 \x01(\x04\x12\x16\n\x0eserver_version\x18\x05 \x01(\r\x12%\n\x07tv_info\x18\x06 \x01(\x0b\x32\x14.csgo.ServerHltvInfo\x12\x1e\n\x16reward_player_accounts\x18\x07 \x03(\r\x12\x1c\n\x14idle_player_accounts\x18\x08 \x03(\r\x12 \n\x18reward_item_attr_def_idx\x18\t \x01(\r\x12\x1e\n\x16reward_item_attr_value\x18\n \x01(\r\x12#\n\x1breward_item_attr_reward_idx\x18\x0b \x01(\r\x12\x18\n\x10reward_drop_list\x18\x0c \x01(\r\x12\x16\n\x0etournament_tag\x18\r \x01(\t\x12!\n\x19legacy_steamdatagram_port\x18\x0e \x01(\r\x12\x1d\n\x15steamdatagram_routing\x18\x11 \x01(\r\x12\x12\n\ntest_token\x18\x0f \x01(\x07\x12\r\n\x05\x66lags\x18\x10 \x01(\r\x12\x13\n\x0bsystem_load\x18\x12 \x01(\r\x12\x13\n\x0b\x63pus_online\x18\x13 \x01(\r\"\xb8\x02\n.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x12\x10\n\x08serverid\x18\x01 \x01(\x04\x12\x15\n\rdirect_udp_ip\x18\x02 \x01(\r\x12\x17\n\x0f\x64irect_udp_port\x18\x03 \x01(\r\x12\x15\n\rreservationid\x18\x04 \x01(\x04\x12I\n\x0breservation\x18\x05 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve\x12\x0b\n\x03map\x18\x06 \x01(\t\x12\x16\n\x0eserver_address\x18\x07 \x01(\t\x12%\n\x07gs_ping\x18\x08 \x01(\x0b\x32\x14.csgo.DataCenterPing\x12\x16\n\x0egs_location_id\x18\t \x01(\r\"\x91\x07\n.CMsgGCCStrike15_v2_MatchmakingServerRoundStats\x12\x15\n\rreservationid\x18\x01 \x01(\x04\x12I\n\x0breservation\x18\x02 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve\x12\x0b\n\x03map\x18\x03 \x01(\t\x12\r\n\x05round\x18\x04 \x01(\x05\x12\r\n\x05kills\x18\x05 \x03(\x05\x12\x0f\n\x07\x61ssists\x18\x06 \x03(\x05\x12\x0e\n\x06\x64\x65\x61ths\x18\x07 \x03(\x05\x12\x0e\n\x06scores\x18\x08 \x03(\x05\x12\r\n\x05pings\x18\t \x03(\x05\x12\x14\n\x0cround_result\x18\n \x01(\x05\x12\x14\n\x0cmatch_result\x18\x0b \x01(\x05\x12\x13\n\x0bteam_scores\x18\x0c \x03(\x05\x12\x45\n\x07\x63onfirm\x18\r \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm\x12\x19\n\x11reservation_stage\x18\x0e \x01(\x05\x12\x16\n\x0ematch_duration\x18\x0f \x01(\x05\x12\x13\n\x0b\x65nemy_kills\x18\x10 \x03(\x05\x12\x17\n\x0f\x65nemy_headshots\x18\x11 \x03(\x05\x12\x11\n\tenemy_3ks\x18\x12 \x03(\x05\x12\x11\n\tenemy_4ks\x18\x13 \x03(\x05\x12\x11\n\tenemy_5ks\x18\x14 \x03(\x05\x12\x0c\n\x04mvps\x18\x15 \x03(\x05\x12\x18\n\x10spectators_count\x18\x16 \x01(\r\x12\x1b\n\x13spectators_count_tv\x18\x17 \x01(\r\x12\x1c\n\x14spectators_count_lnk\x18\x18 \x01(\r\x12\x17\n\x0f\x65nemy_kills_agg\x18\x19 \x03(\x05\x12P\n\tdrop_info\x18\x1a \x01(\x0b\x32=.csgo.CMsgGCCStrike15_v2_MatchmakingServerRoundStats.DropInfo\x12\x18\n\x10\x62_switched_teams\x18\x1b \x01(\x08\x12\x11\n\tenemy_2ks\x18\x1c \x03(\x05\x12\x16\n\x0eplayer_spawned\x18\x1d \x03(\x05\x12\x18\n\x10team_spawn_count\x18\x1e \x03(\x05\x12\x12\n\nmax_rounds\x18\x1f \x01(\r\x12\x0e\n\x06map_id\x18  \x01(\x05\x1a\x1f\n\x08\x44ropInfo\x12\x13\n\x0b\x61\x63\x63ount_mvp\x18\x01 \x01(\r\".\n,CMsgGCCStrike15_v2_MatchmakingClient2GCHello\"\x9c\x06\n,CMsgGCCStrike15_v2_MatchmakingGC2ClientHello\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12J\n\x0congoingmatch\x18\x02 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x12,\n\x0cglobal_stats\x18\x03 \x01(\x0b\x32\x16.csgo.GlobalStatistics\x12\x17\n\x0fpenalty_seconds\x18\x04 \x01(\r\x12\x16\n\x0epenalty_reason\x18\x05 \x01(\r\x12\x12\n\nvac_banned\x18\x06 \x01(\x05\x12(\n\x07ranking\x18\x07 \x01(\x0b\x32\x17.csgo.PlayerRankingInfo\x12\x32\n\x0c\x63ommendation\x18\x08 \x01(\x0b\x32\x1c.csgo.PlayerCommendationInfo\x12&\n\x06medals\x18\t \x01(\x0b\x32\x16.csgo.PlayerMedalsInfo\x12/\n\x10my_current_event\x18\n \x01(\x0b\x32\x15.csgo.TournamentEvent\x12\x34\n\x16my_current_event_teams\x18\x0b \x03(\x0b\x32\x14.csgo.TournamentTeam\x12-\n\x0fmy_current_team\x18\x0c \x01(\x0b\x32\x14.csgo.TournamentTeam\x12\x36\n\x17my_current_event_stages\x18\r \x03(\x0b\x32\x15.csgo.TournamentEvent\x12\x13\n\x0bsurvey_vote\x18\x0e \x01(\r\x12\'\n\x08\x61\x63tivity\x18\x0f \x01(\x0b\x32\x15.csgo.AccountActivity\x12\x14\n\x0cplayer_level\x18\x11 \x01(\x05\x12\x15\n\rplayer_cur_xp\x18\x12 \x01(\x05\x12\x1d\n\x15player_xp_bonus_flags\x18\x13 \x01(\x05\x12)\n\x08rankings\x18\x14 \x03(\x0b\x32\x17.csgo.PlayerRankingInfo\x12\x10\n\x08owcaseid\x18\x15 \x01(\x04\"\xae\x01\n)CMsgGCCStrike15_v2_AccountPrivacySettings\x12I\n\x08settings\x18\x01 \x03(\x0b\x32\x37.csgo.CMsgGCCStrike15_v2_AccountPrivacySettings.Setting\x1a\x36\n\x07Setting\x12\x14\n\x0csetting_type\x18\x01 \x01(\r\x12\x15\n\rsetting_value\x18\x02 \x01(\r\"\xc4\x01\n.CMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12M\n\x0f\x61\x62\x61ndoned_match\x18\x02 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x12\x17\n\x0fpenalty_seconds\x18\x03 \x01(\r\x12\x16\n\x0epenalty_reason\x18\x04 \x01(\r\"R\n%CMsgGCCStrike15_v2_ClientGCRankUpdate\x12)\n\x08rankings\x18\x01 \x03(\x0b\x32\x17.csgo.PlayerRankingInfo\"L\n3CMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate\x12\x15\n\rmain_post_url\x18\x01 \x01(\t\"\x8a\x01\n3CMsgGCCStrike15_v2_ServerNotificationForUserPenalty\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x0e\n\x06reason\x18\x02 \x01(\r\x12\x0f\n\x07seconds\x18\x03 \x01(\r\x12\x1e\n\x16\x63ommunication_cooldown\x18\x04 \x01(\x08\"\xed\x01\n%CMsgGCCStrike15_v2_ClientReportPlayer\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x12\n\nrpt_aimbot\x18\x02 \x01(\r\x12\x14\n\x0crpt_wallhack\x18\x03 \x01(\r\x12\x15\n\rrpt_speedhack\x18\x04 \x01(\r\x12\x14\n\x0crpt_teamharm\x18\x05 \x01(\r\x12\x15\n\rrpt_textabuse\x18\x06 \x01(\r\x12\x16\n\x0erpt_voiceabuse\x18\x07 \x01(\r\x12\x10\n\x08match_id\x18\x08 \x01(\x04\x12\x18\n\x10report_from_demo\x18\t \x01(\x08\"\x92\x01\n&CMsgGCCStrike15_v2_ClientCommendPlayer\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x10\n\x08match_id\x18\x08 \x01(\x04\x12\x32\n\x0c\x63ommendation\x18\t \x01(\x0b\x32\x1c.csgo.PlayerCommendationInfo\x12\x0e\n\x06tokens\x18\n \x01(\r\"\xb5\x01\n%CMsgGCCStrike15_v2_ClientReportServer\x12\x14\n\x0crpt_poorperf\x18\x01 \x01(\r\x12\x19\n\x11rpt_abusivemodels\x18\x02 \x01(\r\x12\x13\n\x0brpt_badmotd\x18\x03 \x01(\r\x12\x18\n\x10rpt_listingabuse\x18\x04 \x01(\r\x12\x1a\n\x12rpt_inventoryabuse\x18\x05 \x01(\r\x12\x10\n\x08match_id\x18\x08 \x01(\x04\"\xa9\x01\n\'CMsgGCCStrike15_v2_ClientReportResponse\x12\x17\n\x0f\x63onfirmation_id\x18\x01 \x01(\x04\x12\x12\n\naccount_id\x18\x02 \x01(\r\x12\x11\n\tserver_ip\x18\x03 \x01(\r\x12\x15\n\rresponse_type\x18\x04 \x01(\r\x12\x17\n\x0fresponse_result\x18\x05 \x01(\r\x12\x0e\n\x06tokens\x18\x06 \x01(\r\"\xc8\x01\n0CMsgGCCStrike15_v2_ClientRequestWatchInfoFriends\x12\x12\n\nrequest_id\x18\x01 \x01(\r\x12\x13\n\x0b\x61\x63\x63ount_ids\x18\x02 \x03(\r\x12\x10\n\x08serverid\x18\x03 \x01(\x04\x12\x0f\n\x07matchid\x18\x04 \x01(\x04\x12\x17\n\x0f\x63lient_launcher\x18\x05 \x01(\r\x12/\n\x11\x64\x61ta_center_pings\x18\x06 \x03(\x0b\x32\x14.csgo.DataCenterPing\"\xb0\x02\n\x12WatchableMatchInfo\x12\x11\n\tserver_ip\x18\x01 \x01(\r\x12\x0f\n\x07tv_port\x18\x02 \x01(\r\x12\x15\n\rtv_spectators\x18\x03 \x01(\r\x12\x0f\n\x07tv_time\x18\x04 \x01(\r\x12\x19\n\x11tv_watch_password\x18\x05 \x01(\x0c\x12\x1a\n\x12\x63l_decryptdata_key\x18\x06 \x01(\x04\x12\x1e\n\x16\x63l_decryptdata_key_pub\x18\x07 \x01(\x04\x12\x11\n\tgame_type\x18\x08 \x01(\r\x12\x15\n\rgame_mapgroup\x18\t \x01(\t\x12\x10\n\x08game_map\x18\n \x01(\t\x12\x11\n\tserver_id\x18\x0b \x01(\x04\x12\x10\n\x08match_id\x18\x0c \x01(\x04\x12\x16\n\x0ereservation_id\x18\r \x01(\x04\"\xd0\x01\n.CMsgGCCStrike15_v2_ClientRequestJoinFriendData\x12\x0f\n\x07version\x18\x01 \x01(\r\x12\x12\n\naccount_id\x18\x02 \x01(\r\x12\x12\n\njoin_token\x18\x03 \x01(\r\x12\x10\n\x08join_ipp\x18\x04 \x01(\r\x12\x41\n\x03res\x18\x05 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x12\x10\n\x08\x65rrormsg\x18\x06 \x01(\t\"\xe4\x01\n.CMsgGCCStrike15_v2_ClientRequestJoinServerData\x12\x0f\n\x07version\x18\x01 \x01(\r\x12\x12\n\naccount_id\x18\x02 \x01(\r\x12\x10\n\x08serverid\x18\x03 \x01(\x04\x12\x11\n\tserver_ip\x18\x04 \x01(\r\x12\x13\n\x0bserver_port\x18\x05 \x01(\r\x12\x41\n\x03res\x18\x06 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x12\x10\n\x08\x65rrormsg\x18\x07 \x01(\t\"U\n*CMsgGCCstrike15_v2_ClientRequestNewMission\x12\x12\n\nmission_id\x18\x02 \x01(\r\x12\x13\n\x0b\x63\x61mpaign_id\x18\x03 \x01(\r\"\x89\x01\n,CMsgGCCstrike15_v2_ClientRedeemMissionReward\x12\x13\n\x0b\x63\x61mpaign_id\x18\x01 \x01(\r\x12\x11\n\tredeem_id\x18\x02 \x01(\r\x12\x1a\n\x12redeemable_balance\x18\x03 \x01(\r\x12\x15\n\rexpected_cost\x18\x04 \x01(\r\"o\n)CMsgGCCstrike15_v2_ClientRedeemFreeReward\x12\x17\n\x0fgeneration_time\x18\x01 \x01(\r\x12\x1a\n\x12redeemable_balance\x18\x02 \x01(\r\x12\r\n\x05items\x18\x03 \x03(\x04\"\xbe\x02\n,CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded\x12.\n\x10xp_progress_data\x18\x01 \x03(\x0b\x32\x14.csgo.XpProgressData\x12\x12\n\naccount_id\x18\x02 \x01(\r\x12\x12\n\ncurrent_xp\x18\x03 \x01(\r\x12\x15\n\rcurrent_level\x18\x04 \x01(\r\x12\x17\n\x0fupgraded_defidx\x18\x05 \x01(\r\x12 \n\x18operation_points_awarded\x18\x06 \x01(\r\x12\x14\n\x0c\x66ree_rewards\x18\x07 \x01(\r\x12\x1a\n\x12xp_trail_remaining\x18\x08 \x01(\r\x12\x1a\n\x12xp_trail_xp_needed\x18\t \x01(\x05\x12\x16\n\x0exp_trail_level\x18\n \x01(\r\"6\n&CMsgGCCStrike15_v2_ClientNetworkConfig\x12\x0c\n\x04\x64\x61ta\x18\x01 \x01(\x0c\"\xe9\x02\n\x1f\x43MsgGCCStrike15_ClientDeepStats\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x43\n\x05range\x18\x02 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_ClientDeepStats.DeepStatsRange\x12\x45\n\x07matches\x18\x03 \x03(\x0b\x32\x34.csgo.CMsgGCCStrike15_ClientDeepStats.DeepStatsMatch\x1a<\n\x0e\x44\x65\x65pStatsRange\x12\r\n\x05\x62\x65gin\x18\x01 \x01(\r\x12\x0b\n\x03\x65nd\x18\x02 \x01(\r\x12\x0e\n\x06\x66rozen\x18\x03 \x01(\x08\x1ah\n\x0e\x44\x65\x65pStatsMatch\x12*\n\x06player\x18\x01 \x01(\x0b\x32\x1a.csgo.DeepPlayerStatsEntry\x12*\n\x06\x65vents\x18\x02 \x03(\x0b\x32\x1a.csgo.DeepPlayerMatchEvent\"\x9f\x01\n!CMsgGCCStrike15_v2_WatchInfoUsers\x12\x12\n\nrequest_id\x18\x01 \x01(\r\x12\x13\n\x0b\x61\x63\x63ount_ids\x18\x02 \x03(\r\x12\x37\n\x15watchable_match_infos\x18\x03 \x03(\x0b\x32\x18.csgo.WatchableMatchInfo\x12\x18\n\x10\x65xtended_timeout\x18\x05 \x01(\r\"\x9c\x01\n.CMsgGCCStrike15_v2_ClientRequestPlayersProfile\x12\x1e\n\x16request_id__deprecated\x18\x01 \x01(\r\x12\x1f\n\x17\x61\x63\x63ount_ids__deprecated\x18\x02 \x03(\r\x12\x12\n\naccount_id\x18\x03 \x01(\r\x12\x15\n\rrequest_level\x18\x04 \x01(\r\"\x85\x01\n!CMsgGCCStrike15_v2_PlayersProfile\x12\x12\n\nrequest_id\x18\x01 \x01(\r\x12L\n\x10\x61\x63\x63ount_profiles\x18\x02 \x03(\x0b\x32\x32.csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientHello\"\xa0\x04\n\'CMsgGCCStrike15_v2_PremierSeasonSummary\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x11\n\tseason_id\x18\x02 \x01(\r\x12P\n\rdata_per_week\x18\x03 \x03(\x0b\x32\x39.csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerWeek\x12N\n\x0c\x64\x61ta_per_map\x18\x04 \x03(\x0b\x32\x38.csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap\x1aG\n\x0b\x44\x61taPerWeek\x12\x0f\n\x07week_id\x18\x01 \x01(\x04\x12\x0f\n\x07rank_id\x18\x02 \x01(\r\x12\x16\n\x0ematches_played\x18\x03 \x01(\r\x1a\xe2\x01\n\nDataPerMap\x12\x0e\n\x06map_id\x18\x01 \x01(\r\x12\x0c\n\x04wins\x18\x02 \x01(\r\x12\x0c\n\x04ties\x18\x03 \x01(\r\x12\x0e\n\x06losses\x18\x04 \x01(\r\x12\x0e\n\x06rounds\x18\x05 \x01(\r\x12\r\n\x05kills\x18\x06 \x01(\r\x12\x11\n\theadshots\x18\x07 \x01(\r\x12\x0f\n\x07\x61ssists\x18\x08 \x01(\r\x12\x0e\n\x06\x64\x65\x61ths\x18\t \x01(\r\x12\x0c\n\x04mvps\x18\n \x01(\r\x12\x11\n\trounds_3k\x18\x0b \x01(\r\x12\x11\n\trounds_4k\x18\x0c \x01(\r\x12\x11\n\trounds_5k\x18\r \x01(\r\"\xcc\x01\n,CMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate\x12\x0e\n\x06\x63\x61seid\x18\x01 \x01(\x04\x12\x11\n\tsuspectid\x18\x03 \x01(\r\x12\x12\n\nfractionid\x18\x04 \x01(\r\x12\x12\n\nrpt_aimbot\x18\x05 \x01(\r\x12\x14\n\x0crpt_wallhack\x18\x06 \x01(\r\x12\x15\n\rrpt_speedhack\x18\x07 \x01(\r\x12\x14\n\x0crpt_teamharm\x18\x08 \x01(\r\x12\x0e\n\x06reason\x18\t \x01(\r\"\x8d\x02\n0CMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment\x12\x0e\n\x06\x63\x61seid\x18\x01 \x01(\x04\x12\x0f\n\x07\x63\x61seurl\x18\x02 \x01(\t\x12\x0f\n\x07verdict\x18\x03 \x01(\r\x12\x11\n\ttimestamp\x18\x04 \x01(\r\x12\x17\n\x0fthrottleseconds\x18\x05 \x01(\r\x12\x11\n\tsuspectid\x18\x06 \x01(\r\x12\x12\n\nfractionid\x18\x07 \x01(\r\x12\x11\n\tnumrounds\x18\x08 \x01(\r\x12\x16\n\x0e\x66ractionrounds\x18\t \x01(\r\x12\x19\n\x11streakconvictions\x18\n \x01(\x05\x12\x0e\n\x06reason\x18\x0b \x01(\r\"P\n,CMsgGCCStrike15_v2_PlayerOverwatchCaseStatus\x12\x0e\n\x06\x63\x61seid\x18\x01 \x01(\x04\x12\x10\n\x08statusid\x18\x02 \x01(\r\"C\n\x1e\x43\x43lientHeaderOverwatchEvidence\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x0e\n\x06\x63\x61seid\x18\x02 \x01(\x04\"P\n#CMsgGCCStrike15_v2_GC2ClientTextMsg\x12\n\n\x02id\x18\x01 \x01(\r\x12\x0c\n\x04type\x18\x02 \x01(\r\x12\x0f\n\x07payload\x18\x03 \x01(\x0c\"?\n#CMsgGCCStrike15_v2_Client2GCTextMsg\x12\n\n\x02id\x18\x01 \x01(\r\x12\x0c\n\x04\x61rgs\x18\x02 \x03(\x0c\"\xc0\x01\n)CMsgGCCStrike15_v2_MatchEndRunRewardDrops\x12Q\n\nserverinfo\x18\x03 \x01(\x0b\x32=.csgo.CMsgGCCStrike15_v2_MatchmakingServerReservationResponse\x12@\n\x14match_end_quest_data\x18\x04 \x01(\x0b\x32\".csgo.CMsgGC_ServerQuestUpdateData\"\x9f\x05\n\x19\x43\x45\x63onItemPreviewDataBlock\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x0e\n\x06itemid\x18\x02 \x01(\x04\x12\x10\n\x08\x64\x65\x66index\x18\x03 \x01(\r\x12\x12\n\npaintindex\x18\x04 \x01(\r\x12\x0e\n\x06rarity\x18\x05 \x01(\r\x12\x0f\n\x07quality\x18\x06 \x01(\r\x12\x11\n\tpaintwear\x18\x07 \x01(\r\x12\x11\n\tpaintseed\x18\x08 \x01(\r\x12\x1a\n\x12killeaterscoretype\x18\t \x01(\r\x12\x16\n\x0ekilleatervalue\x18\n \x01(\r\x12\x12\n\ncustomname\x18\x0b \x01(\t\x12\x39\n\x08stickers\x18\x0c \x03(\x0b\x32\'.csgo.CEconItemPreviewDataBlock.Sticker\x12\x11\n\tinventory\x18\r \x01(\r\x12\x0e\n\x06origin\x18\x0e \x01(\r\x12\x0f\n\x07questid\x18\x0f \x01(\r\x12\x12\n\ndropreason\x18\x10 \x01(\r\x12\x12\n\nmusicindex\x18\x11 \x01(\r\x12\x10\n\x08\x65ntindex\x18\x12 \x01(\x05\x12\x10\n\x08petindex\x18\x13 \x01(\r\x12:\n\tkeychains\x18\x14 \x03(\x0b\x32\'.csgo.CEconItemPreviewDataBlock.Sticker\x1a\xb2\x01\n\x07Sticker\x12\x0c\n\x04slot\x18\x01 \x01(\r\x12\x12\n\nsticker_id\x18\x02 \x01(\r\x12\x0c\n\x04wear\x18\x03 \x01(\x02\x12\r\n\x05scale\x18\x04 \x01(\x02\x12\x10\n\x08rotation\x18\x05 \x01(\x02\x12\x0f\n\x07tint_id\x18\x06 \x01(\r\x12\x10\n\x08offset_x\x18\x07 \x01(\x02\x12\x10\n\x08offset_y\x18\x08 \x01(\x02\x12\x10\n\x08offset_z\x18\t \x01(\x02\x12\x0f\n\x07pattern\x18\n \x01(\r\"g\n2CMsgGCCStrike15_v2_MatchEndRewardDropsNotification\x12\x31\n\x08iteminfo\x18\x06 \x01(\x0b\x32\x1f.csgo.CEconItemPreviewDataBlock\"I\n\x14\x43MsgItemAcknowledged\x12\x31\n\x08iteminfo\x18\x01 \x01(\x0b\x32\x1f.csgo.CEconItemPreviewDataBlock\"}\n7CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest\x12\x0f\n\x07param_s\x18\x01 \x01(\x04\x12\x0f\n\x07param_a\x18\x02 \x01(\x04\x12\x0f\n\x07param_d\x18\x03 \x01(\x04\x12\x0f\n\x07param_m\x18\x04 \x01(\x04\"m\n8CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse\x12\x31\n\x08iteminfo\x18\x01 \x01(\x0b\x32\x1f.csgo.CEconItemPreviewDataBlock\"5\n3CMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames\"G\n2CMsgGCCStrike15_v2_MatchListRequestLiveGameForUser\x12\x11\n\taccountid\x18\x01 \x01(\r\"G\n2CMsgGCCStrike15_v2_MatchListRequestRecentUserGames\x12\x11\n\taccountid\x18\x01 \x01(\r\"E\n2CMsgGCCStrike15_v2_MatchListRequestTournamentGames\x12\x0f\n\x07\x65ventid\x18\x01 \x01(\x05\"d\n/CMsgGCCStrike15_v2_MatchListRequestFullGameInfo\x12\x0f\n\x07matchid\x18\x01 \x01(\x04\x12\x11\n\toutcomeid\x18\x02 \x01(\x04\x12\r\n\x05token\x18\x03 \x01(\r\"\x97\x02\n\x1d\x43\x44\x61taGCCStrike15_v2_MatchInfo\x12\x0f\n\x07matchid\x18\x01 \x01(\x04\x12\x11\n\tmatchtime\x18\x02 \x01(\r\x12\x34\n\x12watchablematchinfo\x18\x03 \x01(\x0b\x32\x18.csgo.WatchableMatchInfo\x12O\n\x11roundstats_legacy\x18\x04 \x01(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingServerRoundStats\x12K\n\rroundstatsall\x18\x05 \x03(\x0b\x32\x34.csgo.CMsgGCCStrike15_v2_MatchmakingServerRoundStats\"^\n\'CDataGCCStrike15_v2_TournamentGroupTeam\x12\x0f\n\x07team_id\x18\x01 \x01(\x05\x12\r\n\x05score\x18\x02 \x01(\x05\x12\x13\n\x0b\x63orrectpick\x18\x03 \x01(\x08\"\xe3\x02\n#CDataGCCStrike15_v2_TournamentGroup\x12\x0f\n\x07groupid\x18\x01 \x01(\r\x12\x0c\n\x04name\x18\x02 \x01(\t\x12\x0c\n\x04\x64\x65sc\x18\x03 \x01(\t\x12\x19\n\x11picks__deprecated\x18\x04 \x01(\r\x12<\n\x05teams\x18\x05 \x03(\x0b\x32-.csgo.CDataGCCStrike15_v2_TournamentGroupTeam\x12\x11\n\tstage_ids\x18\x06 \x03(\x05\x12\x19\n\x11picklockuntiltime\x18\x07 \x01(\r\x12\x15\n\rpickableteams\x18\x08 \x01(\r\x12\x17\n\x0fpoints_per_pick\x18\t \x01(\r\x12>\n\x05picks\x18\n \x03(\x0b\x32/.csgo.CDataGCCStrike15_v2_TournamentGroup.Picks\x1a\x18\n\x05Picks\x12\x0f\n\x07pickids\x18\x01 \x03(\x05\"\x91\x01\n%CDataGCCStrike15_v2_TournamentSection\x12\x11\n\tsectionid\x18\x01 \x01(\r\x12\x0c\n\x04name\x18\x02 \x01(\t\x12\x0c\n\x04\x64\x65sc\x18\x03 \x01(\t\x12\x39\n\x06groups\x18\x04 \x03(\x0b\x32).csgo.CDataGCCStrike15_v2_TournamentGroup\"\xc4\x01\n\"CDataGCCStrike15_v2_TournamentInfo\x12=\n\x08sections\x18\x01 \x03(\x0b\x32+.csgo.CDataGCCStrike15_v2_TournamentSection\x12/\n\x10tournament_event\x18\x02 \x01(\x0b\x32\x15.csgo.TournamentEvent\x12.\n\x10tournament_teams\x18\x03 \x03(\x0b\x32\x14.csgo.TournamentTeam\"\xfa\x01\n\x1c\x43MsgGCCStrike15_v2_MatchList\x12\x14\n\x0cmsgrequestid\x18\x01 \x01(\r\x12\x11\n\taccountid\x18\x02 \x01(\r\x12\x12\n\nservertime\x18\x03 \x01(\r\x12\x34\n\x07matches\x18\x04 \x03(\x0b\x32#.csgo.CDataGCCStrike15_v2_MatchInfo\x12%\n\x07streams\x18\x05 \x03(\x0b\x32\x14.csgo.TournamentTeam\x12@\n\x0etournamentinfo\x18\x06 \x01(\x0b\x32(.csgo.CDataGCCStrike15_v2_TournamentInfo\"\x8e\x01\n2CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt\x12\x0f\n\x07\x65ventid\x18\x01 \x01(\x05\x12\x34\n\x07matches\x18\x02 \x03(\x0b\x32#.csgo.CDataGCCStrike15_v2_MatchInfo\x12\x11\n\taccountid\x18\x03 \x01(\r\"\xf4\x01\n\x1e\x43MsgGCCStrike15_v2_Predictions\x12\x10\n\x08\x65vent_id\x18\x01 \x01(\r\x12W\n\x16group_match_team_picks\x18\x02 \x03(\x0b\x32\x37.csgo.CMsgGCCStrike15_v2_Predictions.GroupMatchTeamPick\x1ag\n\x12GroupMatchTeamPick\x12\x11\n\tsectionid\x18\x01 \x01(\x05\x12\x0f\n\x07groupid\x18\x02 \x01(\x05\x12\r\n\x05index\x18\x03 \x01(\x05\x12\x0e\n\x06teamid\x18\x04 \x01(\x05\x12\x0e\n\x06itemid\x18\x05 \x01(\x04\"\x85\x02\n\x1a\x43MsgGCCStrike15_v2_Fantasy\x12\x10\n\x08\x65vent_id\x18\x01 \x01(\r\x12;\n\x05teams\x18\x02 \x03(\x0b\x32,.csgo.CMsgGCCStrike15_v2_Fantasy.FantasyTeam\x1a\x39\n\x0b\x46\x61ntasySlot\x12\x0c\n\x04type\x18\x01 \x01(\x05\x12\x0c\n\x04pick\x18\x02 \x01(\x05\x12\x0e\n\x06itemid\x18\x03 \x01(\x04\x1a]\n\x0b\x46\x61ntasyTeam\x12\x11\n\tsectionid\x18\x01 \x01(\x05\x12;\n\x05slots\x18\x02 \x03(\x0b\x32,.csgo.CMsgGCCStrike15_v2_Fantasy.FantasySlot\"\"\n\x11\x43\x41ttribute_String\x12\r\n\x05value\x18\x01 \x01(\t\"\xdd\x03\n\x1e\x43MsgLegacySource1ClientWelcome\x12\x0f\n\x07version\x18\x01 \x01(\r\x12\x11\n\tgame_data\x18\x02 \x01(\x0c\x12@\n\x1boutofdate_subscribed_caches\x18\x03 \x03(\x0b\x32\x1b.csgo.CMsgSOCacheSubscribed\x12\x46\n\x1auptodate_subscribed_caches\x18\x04 \x03(\x0b\x32\".csgo.CMsgSOCacheSubscriptionCheck\x12?\n\x08location\x18\x05 \x01(\x0b\x32-.csgo.CMsgLegacySource1ClientWelcome.Location\x12\x12\n\ngame_data2\x18\x06 \x01(\x0c\x12$\n\x1crtime32_gc_welcome_timestamp\x18\x07 \x01(\r\x12\x10\n\x08\x63urrency\x18\x08 \x01(\r\x12\x0f\n\x07\x62\x61lance\x18\t \x01(\r\x12\x13\n\x0b\x62\x61lance_url\x18\n \x01(\t\x12\x18\n\x10txn_country_code\x18\x0b \x01(\t\x1a@\n\x08Location\x12\x10\n\x08latitude\x18\x01 \x01(\x02\x12\x11\n\tlongitude\x18\x02 \x01(\x02\x12\x0f\n\x07\x63ountry\x18\x03 \x01(\t\"\xc4\x01\n\x14\x43MsgCStrike15Welcome\x12\x17\n\x0fstore_item_hash\x18\x05 \x01(\r\x12\x1f\n\x17timeplayedconsecutively\x18\x06 \x01(\r\x12\x19\n\x11time_first_played\x18\n \x01(\r\x12\x18\n\x10last_time_played\x18\x0c \x01(\r\x12\x17\n\x0flast_ip_address\x18\r \x01(\r\x12\x12\n\ngscookieid\x18\x12 \x01(\x04\x12\x10\n\x08uniqueid\x18\x13 \x01(\x04\"\x9b\x01\n1CMsgGCCStrike15_v2_ClientVarValueNotificationInfo\x12\x12\n\nvalue_name\x18\x01 \x01(\t\x12\x11\n\tvalue_int\x18\x02 \x01(\x05\x12\x13\n\x0bserver_addr\x18\x03 \x01(\r\x12\x13\n\x0bserver_port\x18\x04 \x01(\r\x12\x15\n\rchoked_blocks\x18\x05 \x03(\t\"z\n1CMsgGCCStrike15_v2_ServerVarValueNotificationInfo\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x12\n\nviewangles\x18\x02 \x03(\r\x12\x0c\n\x04type\x18\x03 \x01(\r\x12\x10\n\x08userdata\x18\x04 \x03(\r\",\n*CMsgGCCStrike15_v2_GiftsLeaderboardRequest\"\xa2\x02\n+CMsgGCCStrike15_v2_GiftsLeaderboardResponse\x12\x12\n\nservertime\x18\x01 \x01(\r\x12\x1b\n\x13time_period_seconds\x18\x02 \x01(\r\x12\x19\n\x11total_gifts_given\x18\x03 \x01(\r\x12\x14\n\x0ctotal_givers\x18\x04 \x01(\r\x12W\n\x07\x65ntries\x18\x05 \x03(\x0b\x32\x46.csgo.CMsgGCCStrike15_v2_GiftsLeaderboardResponse.GiftLeaderboardEntry\x1a\x38\n\x14GiftLeaderboardEntry\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\r\n\x05gifts\x18\x02 \x01(\r\"L\n)CMsgGCCStrike15_v2_ClientSubmitSurveyVote\x12\x11\n\tsurvey_id\x18\x01 \x01(\r\x12\x0c\n\x04vote\x18\x02 \x01(\r\"?\n*CMsgGCCStrike15_v2_Server2GCClientValidate\x12\x11\n\taccountid\x18\x01 \x01(\r\"r\n*CMsgGCCStrike15_v2_GC2ClientTournamentInfo\x12\x0f\n\x07\x65ventid\x18\x01 \x01(\r\x12\x0f\n\x07stageid\x18\x02 \x01(\r\x12\x11\n\tgame_type\x18\x03 \x01(\r\x12\x0f\n\x07teamids\x18\x04 \x03(\r\"O\n\rCSOEconCoupon\x12\x15\n\x07\x65ntryid\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x0e\n\x06\x64\x65\x66idx\x18\x02 \x01(\r\x12\x17\n\x0f\x65xpiration_date\x18\x03 \x01(\x07\"a\n\x1b\x43SOAccountItemPersonalStore\x12\x17\n\x0fgeneration_time\x18\x01 \x01(\r\x12\x1a\n\x12redeemable_balance\x18\x02 \x01(\r\x12\r\n\x05items\x18\x03 \x03(\x04\"Z\n\x10\x43SOAccountXpShop\x12\x17\n\x0fgeneration_time\x18\x01 \x01(\r\x12\x1a\n\x12redeemable_balance\x18\x02 \x01(\r\x12\x11\n\txp_tracks\x18\x03 \x03(\r\"6\n#CSOAccountKeychainRemoveToolCharges\x12\x0f\n\x07\x63harges\x18\x01 \x01(\r\"Y\n\x10\x43SOQuestProgress\x12\x15\n\x07questid\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x18\n\x10points_remaining\x18\x02 \x01(\r\x12\x14\n\x0c\x62onus_points\x18\x03 \x01(\r\"\xcd\x01\n\x1b\x43SOAccountSeasonalOperation\x12\x1a\n\x0cseason_value\x18\x01 \x01(\rB\x04\x80\xa6\x1d\x01\x12\x15\n\rtier_unlocked\x18\x02 \x01(\r\x12\x15\n\rpremium_tiers\x18\x03 \x01(\r\x12\x12\n\nmission_id\x18\x04 \x01(\r\x12\x1a\n\x12missions_completed\x18\x05 \x01(\r\x12\x1a\n\x12redeemable_balance\x18\x06 \x01(\r\x12\x18\n\x10season_pass_time\x18\x07 \x01(\r\"R\n\x1f\x43SOAccountRecurringSubscription\x12\x17\n\x0ftime_next_cycle\x18\x01 \x01(\r\x12\x16\n\x0etime_initiated\x18\x02 \x01(\r\"c\n\x18\x43SOGameAccountSteamChina\x12\x18\n\x10time_last_update\x18\x01 \x01(\r\x12\x16\n\x0etime_comms_ban\x18\x02 \x01(\r\x12\x15\n\rtime_play_ban\x18\x03 \x01(\r\"\xb4\x01\n\x14\x43SOPersonaDataPublic\x12\x14\n\x0cplayer_level\x18\x01 \x01(\x05\x12\x32\n\x0c\x63ommendation\x18\x02 \x01(\x0b\x32\x1c.csgo.PlayerCommendationInfo\x12\x16\n\x0e\x65levated_state\x18\x03 \x01(\x08\x12\"\n\x1axp_trail_timestamp_refresh\x18\x04 \x01(\r\x12\x16\n\x0exp_trail_level\x18\x05 \x01(\r\"f\n\x1a\x43SOAccountRecurringMission\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x12\n\nmission_id\x18\x02 \x01(\r\x12\x0e\n\x06period\x18\x03 \x01(\r\x12\x10\n\x08progress\x18\x04 \x01(\r\"\xaa\x01\n(CMsgGCCStrike15_v2_GC2ClientNotifyXPShop\x12(\n\x08prematch\x18\x01 \x01(\x0b\x32\x16.csgo.CSOAccountXpShop\x12)\n\tpostmatch\x18\x02 \x01(\x0b\x32\x16.csgo.CSOAccountXpShop\x12\x12\n\ncurrent_xp\x18\x03 \x01(\r\x12\x15\n\rcurrent_level\x18\x04 \x01(\r\"-\n+CMsgGCCStrike15_v2_Client2GcAckXPShopTracks\"\xa9\x01\n2CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats\x12\x16\n\x0egs_location_id\x18\x01 \x01(\r\x12\x16\n\x0e\x64\x61ta_center_id\x18\x02 \x01(\r\x12\x15\n\rnum_locked_in\x18\x03 \x01(\r\x12\x18\n\x10num_found_nearby\x18\x04 \x01(\r\x12\x12\n\nnote_level\x18\x05 \x01(\r\"-\n\x1b\x43MsgGC_GlobalGame_Subscribe\x12\x0e\n\x06ticket\x18\x01 \x01(\x04\"1\n\x1d\x43MsgGC_GlobalGame_Unsubscribe\x12\x10\n\x08timeleft\x18\x01 \x01(\x05\"P\n\x16\x43MsgGC_GlobalGame_Play\x12\x0e\n\x06ticket\x18\x01 \x01(\x04\x12\x12\n\ngametimems\x18\x02 \x01(\r\x12\x12\n\nmsperpoint\x18\x03 \x01(\r\"=\n%CMsgGCCStrike15_v2_AcknowledgePenalty\x12\x14\n\x0c\x61\x63knowledged\x18\x01 \x01(\x05\"{\n/CMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin\x12\x10\n\x08\x64\x65\x66index\x18\x01 \x01(\r\x12\x11\n\tupgradeid\x18\x02 \x01(\x04\x12\r\n\x05hours\x18\x03 \x01(\r\x12\x14\n\x0cprestigetime\x18\x04 \x01(\r\"F\n(CMsgGCCStrike15_v2_Client2GCStreamUnlock\x12\x0e\n\x06ticket\x18\x01 \x01(\x04\x12\n\n\x02os\x18\x02 \x01(\x05\"<\n+CMsgGCCStrike15_v2_ClientToGCRequestElevate\x12\r\n\x05stage\x18\x01 \x01(\r\"C\n!CMsgGCCStrike15_v2_ClientToGCChat\x12\x10\n\x08match_id\x18\x01 \x01(\x04\x12\x0c\n\x04text\x18\x02 \x01(\t\"E\n!CMsgGCCStrike15_v2_GCToClientChat\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x0c\n\x04text\x18\x02 \x01(\t\"E\n$CMsgGCCStrike15_v2_ClientAuthKeyCode\x12\x0f\n\x07\x65ventid\x18\x01 \x01(\r\x12\x0c\n\x04\x63ode\x18\x02 \x01(\t\"K\n\x1e\x43MsgGCCStrike15_GotvSyncPacket\x12)\n\x04\x64\x61ta\x18\x01 \x01(\x0b\x32\x1b.csgo.CEngineGotvSyncPacket\"\x93\x02\n\x1bPlayerDecalDigitalSignature\x12\x11\n\tsignature\x18\x01 \x01(\x0c\x12\x11\n\taccountid\x18\x02 \x01(\r\x12\r\n\x05rtime\x18\x03 \x01(\r\x12\x0e\n\x06\x65ndpos\x18\x04 \x03(\x02\x12\x10\n\x08startpos\x18\x05 \x03(\x02\x12\x0c\n\x04left\x18\x06 \x03(\x02\x12\x11\n\ttx_defidx\x18\x07 \x01(\r\x12\x10\n\x08\x65ntindex\x18\x08 \x01(\x05\x12\x0e\n\x06hitbox\x18\t \x01(\r\x12\x14\n\x0c\x63reationtime\x18\n \x01(\x02\x12\x11\n\tequipslot\x18\x0b \x01(\r\x12\x10\n\x08trace_id\x18\x0c \x01(\r\x12\x0e\n\x06normal\x18\r \x03(\x02\x12\x0f\n\x07tint_id\x18\x0e \x01(\r\"k\n(CMsgGCCStrike15_v2_ClientPlayerDecalSign\x12/\n\x04\x64\x61ta\x18\x01 \x01(\x0b\x32!.csgo.PlayerDecalDigitalSignature\x12\x0e\n\x06itemid\x18\x02 \x01(\x04\"4\n!CMsgGCCStrike15_v2_BetaEnrollment\x12\x0f\n\x07\x65result\x18\x01 \x01(\r\"_\n(CMsgGCCStrike15_v2_ClientLogonFatalError\x12\x11\n\terrorcode\x18\x01 \x01(\r\x12\x0f\n\x07message\x18\x02 \x01(\t\x12\x0f\n\x07\x63ountry\x18\x03 \x01(\t\"S\n\"CMsgGCCStrike15_v2_ClientPollState\x12\x0e\n\x06pollid\x18\x01 \x01(\r\x12\r\n\x05names\x18\x02 \x03(\t\x12\x0e\n\x06values\x18\x03 \x03(\x05\"\xa4\x01\n!CMsgGCCStrike15_v2_Party_Register\x12\n\n\x02id\x18\x01 \x01(\r\x12\x0b\n\x03ver\x18\x02 \x01(\r\x12\x0b\n\x03\x61pr\x18\x03 \x01(\r\x12\x0b\n\x03\x61rk\x18\x04 \x01(\r\x12\x0b\n\x03nby\x18\x05 \x01(\r\x12\x0b\n\x03grp\x18\x06 \x01(\r\x12\r\n\x05slots\x18\x07 \x01(\r\x12\x10\n\x08launcher\x18\x08 \x01(\r\x12\x11\n\tgame_type\x18\t \x01(\r\"{\n\x1f\x43MsgGCCStrike15_v2_Party_Search\x12\x0b\n\x03ver\x18\x01 \x01(\r\x12\x0b\n\x03\x61pr\x18\x02 \x01(\r\x12\x0b\n\x03\x61rk\x18\x03 \x01(\r\x12\x0c\n\x04grps\x18\x04 \x03(\r\x12\x10\n\x08launcher\x18\x05 \x01(\r\x12\x11\n\tgame_type\x18\x06 \x01(\r\"\xdc\x01\n&CMsgGCCStrike15_v2_Party_SearchResults\x12\x43\n\x07\x65ntries\x18\x01 \x03(\x0b\x32\x32.csgo.CMsgGCCStrike15_v2_Party_SearchResults.Entry\x1am\n\x05\x45ntry\x12\n\n\x02id\x18\x01 \x01(\r\x12\x0b\n\x03grp\x18\x02 \x01(\r\x12\x11\n\tgame_type\x18\x03 \x01(\r\x12\x0b\n\x03\x61pr\x18\x04 \x01(\r\x12\x0b\n\x03\x61rk\x18\x05 \x01(\r\x12\x0b\n\x03loc\x18\x06 \x01(\r\x12\x11\n\taccountid\x18\x07 \x01(\r\"E\n\x1f\x43MsgGCCStrike15_v2_Party_Invite\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x0f\n\x07lobbyid\x18\x02 \x01(\r\"\xc7\x01\n)CMsgGCCStrike15_v2_Account_RequestCoPlays\x12G\n\x07players\x18\x01 \x03(\x0b\x32\x36.csgo.CMsgGCCStrike15_v2_Account_RequestCoPlays.Player\x12\x12\n\nservertime\x18\x02 \x01(\r\x1a=\n\x06Player\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x10\n\x08rtcoplay\x18\x02 \x01(\r\x12\x0e\n\x06online\x18\x03 \x01(\x08\"\xa4\x01\n*CMsgGCCStrike15_v2_ClientToGCRequestTicket\x12\x1b\n\x13\x61uthorized_steam_id\x18\x01 \x01(\x06\x12\x1c\n\x14\x61uthorized_public_ip\x18\x02 \x01(\x07\x12\x1b\n\x13gameserver_steam_id\x18\x03 \x01(\x06\x12\x1e\n\x16gameserver_sdr_routing\x18\x05 \x01(\t\">\n!CMsgGCToClientSteamDatagramTicket\x12\x19\n\x11serialized_ticket\x18\x10 \x01(\x0c\"(\n&CMsgGCCStrike15_v2_ClientRequestOffers\"\\\n(CMsgGCCStrike15_v2_ClientRequestSouvenir\x12\x0e\n\x06itemid\x18\x01 \x01(\x04\x12\x0f\n\x07matchid\x18\x02 \x01(\x04\x12\x0f\n\x07\x65ventid\x18\x03 \x01(\x05\"F\n\'CMsgGCCStrike15_v2_ClientAccountBalance\x12\x0e\n\x06\x61mount\x18\x01 \x01(\x04\x12\x0b\n\x03url\x18\x02 \x01(\t\"M\n\'CMsgGCCStrike15_v2_ClientPartyJoinRelay\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x0f\n\x07lobbyid\x18\x02 \x01(\x04\"\x99\x01\n%CMsgGCCStrike15_v2_ClientPartyWarning\x12\x42\n\x07\x65ntries\x18\x01 \x03(\x0b\x32\x31.csgo.CMsgGCCStrike15_v2_ClientPartyWarning.Entry\x1a,\n\x05\x45ntry\x12\x11\n\taccountid\x18\x01 \x01(\r\x12\x10\n\x08warntype\x18\x02 \x01(\r\"K\n#CMsgGCCStrike15_v2_SetEventFavorite\x12\x0f\n\x07\x65ventid\x18\x01 \x01(\x04\x12\x13\n\x0bis_favorite\x18\x02 \x01(\x08\"B\n,CMsgGCCStrike15_v2_GetEventFavorites_Request\x12\x12\n\nall_events\x18\x01 \x01(\x08\"r\n-CMsgGCCStrike15_v2_GetEventFavorites_Response\x12\x12\n\nall_events\x18\x01 \x01(\x08\x12\x16\n\x0ejson_favorites\x18\x02 \x01(\t\x12\x15\n\rjson_featured\x18\x03 \x01(\t\"\xda\x01\n#CMsgGCCStrike15_v2_ClientPerfReport\x12@\n\x07\x65ntries\x18\x01 \x03(\x0b\x32/.csgo.CMsgGCCStrike15_v2_ClientPerfReport.Entry\x1aq\n\x05\x45ntry\x12\x13\n\x0bperfcounter\x18\x01 \x01(\r\x12\x0e\n\x06length\x18\x02 \x01(\r\x12\x11\n\treference\x18\x03 \x01(\x0c\x12\x0e\n\x06\x61\x63tual\x18\x04 \x01(\x0c\x12\x10\n\x08sourceid\x18\x05 \x01(\r\x12\x0e\n\x06status\x18\x06 \x01(\r\"Q\n\x0c\x43VDiagnostic\x12\n\n\x02id\x18\x01 \x01(\r\x12\x10\n\x08\x65xtended\x18\x02 \x01(\r\x12\r\n\x05value\x18\x03 \x01(\x04\x12\x14\n\x0cstring_value\x18\x04 \x01(\t\"\xf5\x03\n)CMsgGCCStrike15_v2_ClientReportValidation\x12\x13\n\x0b\x66ile_report\x18\x01 \x01(\t\x12\x14\n\x0c\x63ommand_line\x18\x02 \x01(\t\x12\x13\n\x0btotal_files\x18\x03 \x01(\r\x12\x16\n\x0einternal_error\x18\x04 \x01(\r\x12\x12\n\ntrust_time\x18\x05 \x01(\r\x12\x15\n\rcount_pending\x18\x06 \x01(\r\x12\x17\n\x0f\x63ount_completed\x18\x07 \x01(\r\x12\x12\n\nprocess_id\x18\x08 \x01(\r\x12\x11\n\tosversion\x18\t \x01(\x05\x12\x1b\n\x13\x63lientreportversion\x18\n \x01(\r\x12\x11\n\tstatus_id\x18\x0b \x01(\r\x12\x13\n\x0b\x64iagnostic1\x18\x0c \x01(\r\x12\x13\n\x0b\x64iagnostic2\x18\r \x01(\x04\x12\x13\n\x0b\x64iagnostic3\x18\x0e \x01(\x04\x12\x18\n\x10last_launch_data\x18\x0f \x01(\t\x12\x14\n\x0creport_count\x18\x10 \x01(\r\x12\x13\n\x0b\x63lient_time\x18\x11 \x01(\x04\x12\x13\n\x0b\x64iagnostic4\x18\x12 \x01(\x04\x12\x13\n\x0b\x64iagnostic5\x18\x13 \x01(\x04\x12\'\n\x0b\x64iagnostics\x18\x14 \x03(\x0b\x32\x12.csgo.CVDiagnostic\"\xa8\x02\n,CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode\x12\x13\n\x0b\x66ile_report\x18\x01 \x01(\t\x12\x1b\n\x13offer_insecure_mode\x18\x02 \x01(\x08\x12\x19\n\x11offer_secure_mode\x18\x03 \x01(\x08\x12\x18\n\x10show_unsigned_ui\x18\x04 \x01(\x08\x12\x11\n\tkick_user\x18\x05 \x01(\x08\x12\x17\n\x0fshow_trusted_ui\x18\x06 \x01(\x08\x12 \n\x18show_warning_not_trusted\x18\x07 \x01(\x08\x12\"\n\x1ashow_warning_not_trusted_2\x18\x08 \x01(\x08\x12\x1f\n\x17\x66iles_prevented_trusted\x18\t \x01(\t\"T\n-CMsgGCCStrike15_v2_GC2ClientRequestValidation\x12\x13\n\x0b\x66ull_report\x18\x01 \x01(\x08\x12\x0e\n\x06module\x18\x02 \x01(\t\"\xcb\x01\n&CMsgGCCStrike15_v2_GC2ClientInitSystem\x12\x0c\n\x04load\x18\x01 \x01(\x08\x12\x0c\n\x04name\x18\x02 \x01(\t\x12\x12\n\noutputname\x18\x03 \x01(\t\x12\x10\n\x08key_data\x18\x04 \x01(\x0c\x12\x10\n\x08sha_hash\x18\x05 \x01(\x0c\x12\x0e\n\x06\x63ookie\x18\x06 \x01(\x05\x12\x10\n\x08manifest\x18\x07 \x01(\t\x12\x16\n\x0esystem_package\x18\x08 \x01(\x0c\x12\x13\n\x0bload_system\x18\t \x01(\x08\"\xaa\x02\n/CMsgGCCStrike15_v2_GC2ClientInitSystem_Response\x12\x0f\n\x07success\x18\x01 \x01(\x08\x12\x12\n\ndiagnostic\x18\x02 \x01(\t\x12\x10\n\x08sha_hash\x18\x03 \x01(\x0c\x12\x10\n\x08response\x18\x04 \x01(\x05\x12\x13\n\x0b\x65rror_code1\x18\x05 \x01(\x05\x12\x13\n\x0b\x65rror_code2\x18\x06 \x01(\x05\x12\x0e\n\x06handle\x18\x07 \x01(\x03\x12J\n\x0c\x65init_result\x18\x08 \x01(\x0e\x32\x17.csgo.EInitSystemResult:\x1bk_EInitSystemResult_Invalid\x12\x13\n\x0b\x61ux_system1\x18\t \x01(\x05\x12\x13\n\x0b\x61ux_system2\x18\n \x01(\x05\"P\n/CMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName\x12\x1d\n\x15leaderboard_safe_name\x18\x01 \x01(\t\"%\n#CMsgRequestRecurringMissionSchedule\"\xa6\x01\n\x1a\x43MsgRecurringMissionSchema\x12\x46\n\x08missions\x18\x01 \x03(\x0b\x32\x34.csgo.CMsgRecurringMissionSchema.MissionTemplateList\x1a@\n\x13MissionTemplateList\x12\x0e\n\x06period\x18\x01 \x01(\r\x12\x19\n\x11mission_templates\x18\x02 \x03(\x0c*\xc9*\n\nECsgoGCMsg\x12\x1e\n\x19k_EMsgGCCStrike15_v2_Base\x10\x8cG\x12*\n%k_EMsgGCCStrike15_v2_MatchmakingStart\x10\x8dG\x12)\n$k_EMsgGCCStrike15_v2_MatchmakingStop\x10\x8eG\x12\x36\n1k_EMsgGCCStrike15_v2_MatchmakingClient2ServerPing\x10\x8fG\x12\x34\n/k_EMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate\x10\x90G\x12>\n9k_EMsgGCCStrike15_v2_MatchmakingServerReservationResponse\x10\x92G\x12\x35\n0k_EMsgGCCStrike15_v2_MatchmakingGC2ClientReserve\x10\x93G\x12\x33\n.k_EMsgGCCStrike15_v2_MatchmakingClient2GCHello\x10\x95G\x12\x33\n.k_EMsgGCCStrike15_v2_MatchmakingGC2ClientHello\x10\x96G\x12\x35\n0k_EMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon\x10\x98G\x12:\n5k_EMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate\x10\x9dG\x12:\n5k_EMsgGCCStrike15_v2_ServerNotificationForUserPenalty\x10\x9eG\x12,\n\'k_EMsgGCCStrike15_v2_ClientReportPlayer\x10\x9fG\x12,\n\'k_EMsgGCCStrike15_v2_ClientReportServer\x10\xa0G\x12-\n(k_EMsgGCCStrike15_v2_ClientCommendPlayer\x10\xa1G\x12.\n)k_EMsgGCCStrike15_v2_ClientReportResponse\x10\xa2G\x12\x32\n-k_EMsgGCCStrike15_v2_ClientCommendPlayerQuery\x10\xa3G\x12:\n5k_EMsgGCCStrike15_v2_ClientCommendPlayerQueryResponse\x10\xa4G\x12(\n#k_EMsgGCCStrike15_v2_WatchInfoUsers\x10\xa6G\x12\x35\n0k_EMsgGCCStrike15_v2_ClientRequestPlayersProfile\x10\xa7G\x12(\n#k_EMsgGCCStrike15_v2_PlayersProfile\x10\xa8G\x12\x33\n.k_EMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate\x10\xabG\x12\x37\n2k_EMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment\x10\xacG\x12\x33\n.k_EMsgGCCStrike15_v2_PlayerOverwatchCaseStatus\x10\xadG\x12*\n%k_EMsgGCCStrike15_v2_GC2ClientTextMsg\x10\xaeG\x12*\n%k_EMsgGCCStrike15_v2_Client2GCTextMsg\x10\xafG\x12\x30\n+k_EMsgGCCStrike15_v2_MatchEndRunRewardDrops\x10\xb0G\x12\x39\n4k_EMsgGCCStrike15_v2_MatchEndRewardDropsNotification\x10\xb1G\x12\x38\n3k_EMsgGCCStrike15_v2_ClientRequestWatchInfoFriends2\x10\xb2G\x12#\n\x1ek_EMsgGCCStrike15_v2_MatchList\x10\xb3G\x12:\n5k_EMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames\x10\xb4G\x12\x39\n4k_EMsgGCCStrike15_v2_MatchListRequestRecentUserGames\x10\xb5G\x12\x34\n/k_EMsgGCCStrike15_v2_GC2ServerReservationUpdate\x10\xb6G\x12\x38\n3k_EMsgGCCStrike15_v2_ClientVarValueNotificationInfo\x10\xb8G\x12\x39\n4k_EMsgGCCStrike15_v2_MatchListRequestTournamentGames\x10\xbaG\x12\x36\n1k_EMsgGCCStrike15_v2_MatchListRequestFullGameInfo\x10\xbbG\x12\x31\n,k_EMsgGCCStrike15_v2_GiftsLeaderboardRequest\x10\xbcG\x12\x32\n-k_EMsgGCCStrike15_v2_GiftsLeaderboardResponse\x10\xbdG\x12\x38\n3k_EMsgGCCStrike15_v2_ServerVarValueNotificationInfo\x10\xbeG\x12\x30\n+k_EMsgGCCStrike15_v2_ClientSubmitSurveyVote\x10\xc0G\x12\x31\n,k_EMsgGCCStrike15_v2_Server2GCClientValidate\x10\xc1G\x12\x39\n4k_EMsgGCCStrike15_v2_MatchListRequestLiveGameForUser\x10\xc2G\x12>\n9k_EMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest\x10\xc4G\x12?\n:k_EMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse\x10\xc5G\x12\x30\n+k_EMsgGCCStrike15_v2_AccountPrivacySettings\x10\xc6G\x12+\n&k_EMsgGCCStrike15_v2_SetMyActivityInfo\x10\xc7G\x12?\n:k_EMsgGCCStrike15_v2_MatchListRequestTournamentPredictions\x10\xc8G\x12>\n9k_EMsgGCCStrike15_v2_MatchListUploadTournamentPredictions\x10\xc9G\x12&\n!k_EMsgGCCStrike15_v2_DraftSummary\x10\xcaG\x12\x35\n0k_EMsgGCCStrike15_v2_ClientRequestJoinFriendData\x10\xcbG\x12\x35\n0k_EMsgGCCStrike15_v2_ClientRequestJoinServerData\x10\xccG\x12\x31\n,k_EMsgGCCStrike15_v2_ClientRequestNewMission\x10\xcdG\x12\x31\n,k_EMsgGCCStrike15_v2_GC2ClientTournamentInfo\x10\xcfG\x12\"\n\x1dk_EMsgGC_GlobalGame_Subscribe\x10\xd0G\x12$\n\x1fk_EMsgGC_GlobalGame_Unsubscribe\x10\xd1G\x12\x1d\n\x18k_EMsgGC_GlobalGame_Play\x10\xd2G\x12,\n\'k_EMsgGCCStrike15_v2_AcknowledgePenalty\x10\xd3G\x12\x36\n1k_EMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin\x10\xd4G\x12.\n)k_EMsgGCCStrike15_v2_GC2ClientGlobalStats\x10\xd5G\x12/\n*k_EMsgGCCStrike15_v2_Client2GCStreamUnlock\x10\xd6G\x12\x32\n-k_EMsgGCCStrike15_v2_FantasyRequestClientData\x10\xd7G\x12\x31\n,k_EMsgGCCStrike15_v2_FantasyUpdateClientData\x10\xd8G\x12\x37\n2k_EMsgGCCStrike15_v2_GCToClientSteamdatagramTicket\x10\xd9G\x12\x31\n,k_EMsgGCCStrike15_v2_ClientToGCRequestTicket\x10\xdaG\x12\x32\n-k_EMsgGCCStrike15_v2_ClientToGCRequestElevate\x10\xdbG\x12$\n\x1fk_EMsgGCCStrike15_v2_GlobalChat\x10\xdcG\x12.\n)k_EMsgGCCStrike15_v2_GlobalChat_Subscribe\x10\xddG\x12\x30\n+k_EMsgGCCStrike15_v2_GlobalChat_Unsubscribe\x10\xdeG\x12+\n&k_EMsgGCCStrike15_v2_ClientAuthKeyCode\x10\xdfG\x12(\n#k_EMsgGCCStrike15_v2_GotvSyncPacket\x10\xe0G\x12/\n*k_EMsgGCCStrike15_v2_ClientPlayerDecalSign\x10\xe1G\x12/\n*k_EMsgGCCStrike15_v2_ClientLogonFatalError\x10\xe3G\x12)\n$k_EMsgGCCStrike15_v2_ClientPollState\x10\xe4G\x12(\n#k_EMsgGCCStrike15_v2_Party_Register\x10\xe5G\x12*\n%k_EMsgGCCStrike15_v2_Party_Unregister\x10\xe6G\x12&\n!k_EMsgGCCStrike15_v2_Party_Search\x10\xe7G\x12&\n!k_EMsgGCCStrike15_v2_Party_Invite\x10\xe8G\x12\x30\n+k_EMsgGCCStrike15_v2_Account_RequestCoPlays\x10\xe9G\x12,\n\'k_EMsgGCCStrike15_v2_ClientGCRankUpdate\x10\xeaG\x12-\n(k_EMsgGCCStrike15_v2_ClientRequestOffers\x10\xebG\x12.\n)k_EMsgGCCStrike15_v2_ClientAccountBalance\x10\xecG\x12.\n)k_EMsgGCCStrike15_v2_ClientPartyJoinRelay\x10\xedG\x12,\n\'k_EMsgGCCStrike15_v2_ClientPartyWarning\x10\xeeG\x12*\n%k_EMsgGCCStrike15_v2_SetEventFavorite\x10\xf0G\x12\x33\n.k_EMsgGCCStrike15_v2_GetEventFavorites_Request\x10\xf1G\x12*\n%k_EMsgGCCStrike15_v2_ClientPerfReport\x10\xf2G\x12\x34\n/k_EMsgGCCStrike15_v2_GetEventFavorites_Response\x10\xf3G\x12/\n*k_EMsgGCCStrike15_v2_ClientRequestSouvenir\x10\xf4G\x12\x30\n+k_EMsgGCCStrike15_v2_ClientReportValidation\x10\xf5G\x12\x33\n.k_EMsgGCCStrike15_v2_GC2ClientRefuseSecureMode\x10\xf6G\x12\x34\n/k_EMsgGCCStrike15_v2_GC2ClientRequestValidation\x10\xf7G\x12\x33\n.k_EMsgGCCStrike15_v2_ClientRedeemMissionReward\x10\xf9G\x12&\n!k_EMsgGCCStrike15_ClientDeepStats\x10\xfaG\x12\x32\n-k_EMsgGCCStrike15_StartAgreementSessionInGame\x10\xfbG\x12-\n(k_EMsgGCCStrike15_v2_GC2ClientInitSystem\x10\xfcG\x12\x36\n1k_EMsgGCCStrike15_v2_GC2ClientInitSystem_Response\x10\xfdG\x12\'\n\"k_EMsgGCCStrike15_v2_PrivateQueues\x10\xfeG\x12\x39\n4k_EMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt\x10\xffG\x12(\n#k_EMsgGCCStrike15_v2_BetaEnrollment\x10\x81H\x12\x36\n1k_EMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName\x10\x82H\x12\x30\n+k_EMsgGCCStrike15_v2_ClientRedeemFreeReward\x10\x83H\x12-\n(k_EMsgGCCStrike15_v2_ClientNetworkConfig\x10\x84H\x12/\n*k_EMsgGCCStrike15_v2_GC2ClientNotifyXPShop\x10\x85H\x12\x32\n-k_EMsgGCCStrike15_v2_Client2GcAckXPShopTracks\x10\x86H\x12\x39\n4k_EMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats\x10\x87H\x12.\n)k_EMsgGCCStrike15_v2_PremierSeasonSummary\x10\x88H\x12\x39\n4k_EMsgGCCStrike15_v2_RequestRecurringMissionSchedule\x10\x89H\x12\x30\n+k_EMsgGCCStrike15_v2_RecurringMissionSchema\x10\x8aH*\x98\x01\n\x12\x45\x43sgoSteamUserStat\x12&\n\"k_ECsgoSteamUserStat_XpEarnedGames\x10\x01\x12-\n)k_ECsgoSteamUserStat_MatchWinsCompetitive\x10\x02\x12+\n\'k_ECsgoSteamUserStat_SurvivedDangerZone\x10\x03*J\n\tQuestType\x12\x1a\n\x16k_EQuestType_Operation\x10\x01\x12!\n\x1dk_EQuestType_RecurringMission\x10\x02*\xa1\x01\n\x17\x45\x43lientReportingVersion\x12(\n$k_EClientReportingVersion_OldVersion\x10\x00\x12)\n%k_EClientReportingVersion_BetaVersion\x10\x01\x12\x31\n-k_EClientReportingVersion_SupportsTrustedMode\x10\x02*\xbe\x02\n\x11\x45InitSystemResult\x12\x1f\n\x1bk_EInitSystemResult_Invalid\x10\x00\x12\x1f\n\x1bk_EInitSystemResult_Success\x10\x01\x12\x1c\n\x18k_EInitSystemResult_None\x10\x02\x12 \n\x1ck_EInitSystemResult_NotFound\x10\x03\x12 \n\x1ck_EInitSystemResult_Existing\x10\x04\x12\"\n\x1ek_EInitSystemResult_FailedOpen\x10\x05\x12 \n\x1ck_EInitSystemResult_Mismatch\x10\x06\x12\"\n\x1ek_EInitSystemResult_FailedInit\x10\x07\x12\x1b\n\x17k_EInitSystemResult_Max\x10\x08')
   ,
-  dependencies=[steammessages__pb2.DESCRIPTOR,engine__gcmessages__pb2.DESCRIPTOR,])
+  dependencies=[steammessages__pb2.DESCRIPTOR,engine__gcmessages__pb2.DESCRIPTOR,gcsdk__gcmessages__pb2.DESCRIPTOR,])
 
 _ECSGOGCMSG = _descriptor.EnumDescriptor(
   name='ECsgoGCMsg',
@@ -74,350 +75,402 @@ _ECSGOGCMSG = _descriptor.EnumDescriptor(
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchmakingGCOperationalStats', index=10, number=9115,
+      name='k_EMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate', index=10, number=9117,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate', index=11, number=9117,
+      name='k_EMsgGCCStrike15_v2_ServerNotificationForUserPenalty', index=11, number=9118,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ServerNotificationForUserPenalty', index=12, number=9118,
+      name='k_EMsgGCCStrike15_v2_ClientReportPlayer', index=12, number=9119,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientReportPlayer', index=13, number=9119,
+      name='k_EMsgGCCStrike15_v2_ClientReportServer', index=13, number=9120,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientReportServer', index=14, number=9120,
+      name='k_EMsgGCCStrike15_v2_ClientCommendPlayer', index=14, number=9121,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientCommendPlayer', index=15, number=9121,
+      name='k_EMsgGCCStrike15_v2_ClientReportResponse', index=15, number=9122,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientReportResponse', index=16, number=9122,
+      name='k_EMsgGCCStrike15_v2_ClientCommendPlayerQuery', index=16, number=9123,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientCommendPlayerQuery', index=17, number=9123,
+      name='k_EMsgGCCStrike15_v2_ClientCommendPlayerQueryResponse', index=17, number=9124,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientCommendPlayerQueryResponse', index=18, number=9124,
+      name='k_EMsgGCCStrike15_v2_WatchInfoUsers', index=18, number=9126,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_WatchInfoUsers', index=19, number=9126,
+      name='k_EMsgGCCStrike15_v2_ClientRequestPlayersProfile', index=19, number=9127,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientRequestPlayersProfile', index=20, number=9127,
+      name='k_EMsgGCCStrike15_v2_PlayersProfile', index=20, number=9128,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_PlayersProfile', index=21, number=9128,
+      name='k_EMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate', index=21, number=9131,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate', index=22, number=9131,
+      name='k_EMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment', index=22, number=9132,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment', index=23, number=9132,
+      name='k_EMsgGCCStrike15_v2_PlayerOverwatchCaseStatus', index=23, number=9133,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_PlayerOverwatchCaseStatus', index=24, number=9133,
+      name='k_EMsgGCCStrike15_v2_GC2ClientTextMsg', index=24, number=9134,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GC2ClientTextMsg', index=25, number=9134,
+      name='k_EMsgGCCStrike15_v2_Client2GCTextMsg', index=25, number=9135,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_Client2GCTextMsg', index=26, number=9135,
+      name='k_EMsgGCCStrike15_v2_MatchEndRunRewardDrops', index=26, number=9136,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchEndRunRewardDrops', index=27, number=9136,
+      name='k_EMsgGCCStrike15_v2_MatchEndRewardDropsNotification', index=27, number=9137,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchEndRewardDropsNotification', index=28, number=9137,
+      name='k_EMsgGCCStrike15_v2_ClientRequestWatchInfoFriends2', index=28, number=9138,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientRequestWatchInfoFriends2', index=29, number=9138,
+      name='k_EMsgGCCStrike15_v2_MatchList', index=29, number=9139,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchList', index=30, number=9139,
+      name='k_EMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames', index=30, number=9140,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames', index=31, number=9140,
+      name='k_EMsgGCCStrike15_v2_MatchListRequestRecentUserGames', index=31, number=9141,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchListRequestRecentUserGames', index=32, number=9141,
+      name='k_EMsgGCCStrike15_v2_GC2ServerReservationUpdate', index=32, number=9142,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GC2ServerReservationUpdate', index=33, number=9142,
+      name='k_EMsgGCCStrike15_v2_ClientVarValueNotificationInfo', index=33, number=9144,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientVarValueNotificationInfo', index=34, number=9144,
+      name='k_EMsgGCCStrike15_v2_MatchListRequestTournamentGames', index=34, number=9146,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchListRequestTournamentGames', index=35, number=9146,
+      name='k_EMsgGCCStrike15_v2_MatchListRequestFullGameInfo', index=35, number=9147,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchListRequestFullGameInfo', index=36, number=9147,
+      name='k_EMsgGCCStrike15_v2_GiftsLeaderboardRequest', index=36, number=9148,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GiftsLeaderboardRequest', index=37, number=9148,
+      name='k_EMsgGCCStrike15_v2_GiftsLeaderboardResponse', index=37, number=9149,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GiftsLeaderboardResponse', index=38, number=9149,
+      name='k_EMsgGCCStrike15_v2_ServerVarValueNotificationInfo', index=38, number=9150,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ServerVarValueNotificationInfo', index=39, number=9150,
+      name='k_EMsgGCCStrike15_v2_ClientSubmitSurveyVote', index=39, number=9152,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientSubmitSurveyVote', index=40, number=9152,
+      name='k_EMsgGCCStrike15_v2_Server2GCClientValidate', index=40, number=9153,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_Server2GCClientValidate', index=41, number=9153,
+      name='k_EMsgGCCStrike15_v2_MatchListRequestLiveGameForUser', index=41, number=9154,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchListRequestLiveGameForUser', index=42, number=9154,
+      name='k_EMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest', index=42, number=9156,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest', index=43, number=9156,
+      name='k_EMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse', index=43, number=9157,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse', index=44, number=9157,
+      name='k_EMsgGCCStrike15_v2_AccountPrivacySettings', index=44, number=9158,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_AccountPrivacySettings', index=45, number=9158,
+      name='k_EMsgGCCStrike15_v2_SetMyActivityInfo', index=45, number=9159,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_SetMyActivityInfo', index=46, number=9159,
+      name='k_EMsgGCCStrike15_v2_MatchListRequestTournamentPredictions', index=46, number=9160,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchListRequestTournamentPredictions', index=47, number=9160,
+      name='k_EMsgGCCStrike15_v2_MatchListUploadTournamentPredictions', index=47, number=9161,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_MatchListUploadTournamentPredictions', index=48, number=9161,
+      name='k_EMsgGCCStrike15_v2_DraftSummary', index=48, number=9162,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_DraftSummary', index=49, number=9162,
+      name='k_EMsgGCCStrike15_v2_ClientRequestJoinFriendData', index=49, number=9163,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientRequestJoinFriendData', index=50, number=9163,
+      name='k_EMsgGCCStrike15_v2_ClientRequestJoinServerData', index=50, number=9164,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientRequestJoinServerData', index=51, number=9164,
+      name='k_EMsgGCCStrike15_v2_ClientRequestNewMission', index=51, number=9165,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientRequestNewMission', index=52, number=9165,
+      name='k_EMsgGCCStrike15_v2_GC2ClientTournamentInfo', index=52, number=9167,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GC2ClientTournamentInfo', index=53, number=9167,
+      name='k_EMsgGC_GlobalGame_Subscribe', index=53, number=9168,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGC_GlobalGame_Subscribe', index=54, number=9168,
+      name='k_EMsgGC_GlobalGame_Unsubscribe', index=54, number=9169,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGC_GlobalGame_Unsubscribe', index=55, number=9169,
+      name='k_EMsgGC_GlobalGame_Play', index=55, number=9170,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGC_GlobalGame_Play', index=56, number=9170,
+      name='k_EMsgGCCStrike15_v2_AcknowledgePenalty', index=56, number=9171,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_AcknowledgePenalty', index=57, number=9171,
+      name='k_EMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin', index=57, number=9172,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin', index=58, number=9172,
+      name='k_EMsgGCCStrike15_v2_GC2ClientGlobalStats', index=58, number=9173,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GC2ClientGlobalStats', index=59, number=9173,
+      name='k_EMsgGCCStrike15_v2_Client2GCStreamUnlock', index=59, number=9174,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_Client2GCStreamUnlock', index=60, number=9174,
+      name='k_EMsgGCCStrike15_v2_FantasyRequestClientData', index=60, number=9175,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_FantasyRequestClientData', index=61, number=9175,
+      name='k_EMsgGCCStrike15_v2_FantasyUpdateClientData', index=61, number=9176,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_FantasyUpdateClientData', index=62, number=9176,
+      name='k_EMsgGCCStrike15_v2_GCToClientSteamdatagramTicket', index=62, number=9177,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GCToClientSteamdatagramTicket', index=63, number=9177,
+      name='k_EMsgGCCStrike15_v2_ClientToGCRequestTicket', index=63, number=9178,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientToGCRequestTicket', index=64, number=9178,
+      name='k_EMsgGCCStrike15_v2_ClientToGCRequestElevate', index=64, number=9179,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientToGCRequestElevate', index=65, number=9179,
+      name='k_EMsgGCCStrike15_v2_GlobalChat', index=65, number=9180,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GlobalChat', index=66, number=9180,
+      name='k_EMsgGCCStrike15_v2_GlobalChat_Subscribe', index=66, number=9181,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GlobalChat_Subscribe', index=67, number=9181,
+      name='k_EMsgGCCStrike15_v2_GlobalChat_Unsubscribe', index=67, number=9182,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GlobalChat_Unsubscribe', index=68, number=9182,
+      name='k_EMsgGCCStrike15_v2_ClientAuthKeyCode', index=68, number=9183,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientAuthKeyCode', index=69, number=9183,
+      name='k_EMsgGCCStrike15_v2_GotvSyncPacket', index=69, number=9184,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GotvSyncPacket', index=70, number=9184,
+      name='k_EMsgGCCStrike15_v2_ClientPlayerDecalSign', index=70, number=9185,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientPlayerDecalSign', index=71, number=9185,
+      name='k_EMsgGCCStrike15_v2_ClientLogonFatalError', index=71, number=9187,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientLogonFatalError', index=72, number=9187,
+      name='k_EMsgGCCStrike15_v2_ClientPollState', index=72, number=9188,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientPollState', index=73, number=9188,
+      name='k_EMsgGCCStrike15_v2_Party_Register', index=73, number=9189,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_Party_Register', index=74, number=9189,
+      name='k_EMsgGCCStrike15_v2_Party_Unregister', index=74, number=9190,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_Party_Unregister', index=75, number=9190,
+      name='k_EMsgGCCStrike15_v2_Party_Search', index=75, number=9191,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_Party_Search', index=76, number=9191,
+      name='k_EMsgGCCStrike15_v2_Party_Invite', index=76, number=9192,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_Party_Invite', index=77, number=9192,
+      name='k_EMsgGCCStrike15_v2_Account_RequestCoPlays', index=77, number=9193,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_Account_RequestCoPlays', index=78, number=9193,
+      name='k_EMsgGCCStrike15_v2_ClientGCRankUpdate', index=78, number=9194,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientGCRankUpdate', index=79, number=9194,
+      name='k_EMsgGCCStrike15_v2_ClientRequestOffers', index=79, number=9195,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientRequestOffers', index=80, number=9195,
+      name='k_EMsgGCCStrike15_v2_ClientAccountBalance', index=80, number=9196,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientAccountBalance', index=81, number=9196,
+      name='k_EMsgGCCStrike15_v2_ClientPartyJoinRelay', index=81, number=9197,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientPartyJoinRelay', index=82, number=9197,
+      name='k_EMsgGCCStrike15_v2_ClientPartyWarning', index=82, number=9198,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientPartyWarning', index=83, number=9198,
+      name='k_EMsgGCCStrike15_v2_SetEventFavorite', index=83, number=9200,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_SetEventFavorite', index=84, number=9200,
+      name='k_EMsgGCCStrike15_v2_GetEventFavorites_Request', index=84, number=9201,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GetEventFavorites_Request', index=85, number=9201,
+      name='k_EMsgGCCStrike15_v2_ClientPerfReport', index=85, number=9202,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientPerfReport', index=86, number=9202,
+      name='k_EMsgGCCStrike15_v2_GetEventFavorites_Response', index=86, number=9203,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GetEventFavorites_Response', index=87, number=9203,
+      name='k_EMsgGCCStrike15_v2_ClientRequestSouvenir', index=87, number=9204,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientRequestSouvenir', index=88, number=9204,
+      name='k_EMsgGCCStrike15_v2_ClientReportValidation', index=88, number=9205,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientReportValidation', index=89, number=9205,
+      name='k_EMsgGCCStrike15_v2_GC2ClientRefuseSecureMode', index=89, number=9206,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GC2ClientRefuseSecureMode', index=90, number=9206,
+      name='k_EMsgGCCStrike15_v2_GC2ClientRequestValidation', index=90, number=9207,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_GC2ClientRequestValidation', index=91, number=9207,
+      name='k_EMsgGCCStrike15_v2_ClientRedeemMissionReward', index=91, number=9209,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_v2_ClientRedeemMissionReward', index=92, number=9209,
+      name='k_EMsgGCCStrike15_ClientDeepStats', index=92, number=9210,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_ClientDeepStats', index=93, number=9210,
+      name='k_EMsgGCCStrike15_StartAgreementSessionInGame', index=93, number=9211,
       serialized_options=None,
       type=None),
     _descriptor.EnumValueDescriptor(
-      name='k_EMsgGCCStrike15_StartAgreementSessionInGame', index=94, number=9211,
+      name='k_EMsgGCCStrike15_v2_GC2ClientInitSystem', index=94, number=9212,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_GC2ClientInitSystem_Response', index=95, number=9213,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_PrivateQueues', index=96, number=9214,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt', index=97, number=9215,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_BetaEnrollment', index=98, number=9217,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName', index=99, number=9218,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_ClientRedeemFreeReward', index=100, number=9219,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_ClientNetworkConfig', index=101, number=9220,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_GC2ClientNotifyXPShop', index=102, number=9221,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_Client2GcAckXPShopTracks', index=103, number=9222,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats', index=104, number=9223,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_PremierSeasonSummary', index=105, number=9224,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_RequestRecurringMissionSchedule', index=106, number=9225,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EMsgGCCStrike15_v2_RecurringMissionSchema', index=107, number=9226,
       serialized_options=None,
       type=None),
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=23682,
-  serialized_end=28473,
+  serialized_start=28418,
+  serialized_end=33867,
 )
 _sym_db.RegisterEnumDescriptor(_ECSGOGCMSG)
 
@@ -443,12 +496,35 @@ _ECSGOSTEAMUSERSTAT = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=28476,
-  serialized_end=28628,
+  serialized_start=33870,
+  serialized_end=34022,
 )
 _sym_db.RegisterEnumDescriptor(_ECSGOSTEAMUSERSTAT)
 
 ECsgoSteamUserStat = enum_type_wrapper.EnumTypeWrapper(_ECSGOSTEAMUSERSTAT)
+_QUESTTYPE = _descriptor.EnumDescriptor(
+  name='QuestType',
+  full_name='csgo.QuestType',
+  filename=None,
+  file=DESCRIPTOR,
+  values=[
+    _descriptor.EnumValueDescriptor(
+      name='k_EQuestType_Operation', index=0, number=1,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EQuestType_RecurringMission', index=1, number=2,
+      serialized_options=None,
+      type=None),
+  ],
+  containing_type=None,
+  serialized_options=None,
+  serialized_start=34024,
+  serialized_end=34098,
+)
+_sym_db.RegisterEnumDescriptor(_QUESTTYPE)
+
+QuestType = enum_type_wrapper.EnumTypeWrapper(_QUESTTYPE)
 _ECLIENTREPORTINGVERSION = _descriptor.EnumDescriptor(
   name='EClientReportingVersion',
   full_name='csgo.EClientReportingVersion',
@@ -470,12 +546,63 @@ _ECLIENTREPORTINGVERSION = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=28631,
-  serialized_end=28792,
+  serialized_start=34101,
+  serialized_end=34262,
 )
 _sym_db.RegisterEnumDescriptor(_ECLIENTREPORTINGVERSION)
 
 EClientReportingVersion = enum_type_wrapper.EnumTypeWrapper(_ECLIENTREPORTINGVERSION)
+_EINITSYSTEMRESULT = _descriptor.EnumDescriptor(
+  name='EInitSystemResult',
+  full_name='csgo.EInitSystemResult',
+  filename=None,
+  file=DESCRIPTOR,
+  values=[
+    _descriptor.EnumValueDescriptor(
+      name='k_EInitSystemResult_Invalid', index=0, number=0,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EInitSystemResult_Success', index=1, number=1,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EInitSystemResult_None', index=2, number=2,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EInitSystemResult_NotFound', index=3, number=3,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EInitSystemResult_Existing', index=4, number=4,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EInitSystemResult_FailedOpen', index=5, number=5,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EInitSystemResult_Mismatch', index=6, number=6,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EInitSystemResult_FailedInit', index=7, number=7,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EInitSystemResult_Max', index=8, number=8,
+      serialized_options=None,
+      type=None),
+  ],
+  containing_type=None,
+  serialized_options=None,
+  serialized_start=34265,
+  serialized_end=34583,
+)
+_sym_db.RegisterEnumDescriptor(_EINITSYSTEMRESULT)
+
+EInitSystemResult = enum_type_wrapper.EnumTypeWrapper(_EINITSYSTEMRESULT)
 k_EMsgGCCStrike15_v2_Base = 9100
 k_EMsgGCCStrike15_v2_MatchmakingStart = 9101
 k_EMsgGCCStrike15_v2_MatchmakingStop = 9102
@@ -486,7 +613,6 @@ k_EMsgGCCStrike15_v2_MatchmakingGC2ClientReserve = 9107
 k_EMsgGCCStrike15_v2_MatchmakingClient2GCHello = 9109
 k_EMsgGCCStrike15_v2_MatchmakingGC2ClientHello = 9110
 k_EMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon = 9112
-k_EMsgGCCStrike15_v2_MatchmakingGCOperationalStats = 9115
 k_EMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate = 9117
 k_EMsgGCCStrike15_v2_ServerNotificationForUserPenalty = 9118
 k_EMsgGCCStrike15_v2_ClientReportPlayer = 9119
@@ -571,12 +697,37 @@ k_EMsgGCCStrike15_v2_GC2ClientRequestValidation = 9207
 k_EMsgGCCStrike15_v2_ClientRedeemMissionReward = 9209
 k_EMsgGCCStrike15_ClientDeepStats = 9210
 k_EMsgGCCStrike15_StartAgreementSessionInGame = 9211
+k_EMsgGCCStrike15_v2_GC2ClientInitSystem = 9212
+k_EMsgGCCStrike15_v2_GC2ClientInitSystem_Response = 9213
+k_EMsgGCCStrike15_v2_PrivateQueues = 9214
+k_EMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt = 9215
+k_EMsgGCCStrike15_v2_BetaEnrollment = 9217
+k_EMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName = 9218
+k_EMsgGCCStrike15_v2_ClientRedeemFreeReward = 9219
+k_EMsgGCCStrike15_v2_ClientNetworkConfig = 9220
+k_EMsgGCCStrike15_v2_GC2ClientNotifyXPShop = 9221
+k_EMsgGCCStrike15_v2_Client2GcAckXPShopTracks = 9222
+k_EMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats = 9223
+k_EMsgGCCStrike15_v2_PremierSeasonSummary = 9224
+k_EMsgGCCStrike15_v2_RequestRecurringMissionSchedule = 9225
+k_EMsgGCCStrike15_v2_RecurringMissionSchema = 9226
 k_ECsgoSteamUserStat_XpEarnedGames = 1
 k_ECsgoSteamUserStat_MatchWinsCompetitive = 2
 k_ECsgoSteamUserStat_SurvivedDangerZone = 3
+k_EQuestType_Operation = 1
+k_EQuestType_RecurringMission = 2
 k_EClientReportingVersion_OldVersion = 0
 k_EClientReportingVersion_BetaVersion = 1
 k_EClientReportingVersion_SupportsTrustedMode = 2
+k_EInitSystemResult_Invalid = 0
+k_EInitSystemResult_Success = 1
+k_EInitSystemResult_None = 2
+k_EInitSystemResult_NotFound = 3
+k_EInitSystemResult_Existing = 4
+k_EInitSystemResult_FailedOpen = 5
+k_EInitSystemResult_Mismatch = 6
+k_EInitSystemResult_FailedInit = 7
+k_EInitSystemResult_Max = 8
 
 
 
@@ -620,8 +771,8 @@ _GAMESERVERPING = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=82,
-  serialized_end=143,
+  serialized_start=106,
+  serialized_end=167,
 )
 
 
@@ -658,8 +809,8 @@ _DATACENTERPING = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=145,
-  serialized_end=199,
+  serialized_start=169,
+  serialized_end=223,
 )
 
 
@@ -703,8 +854,8 @@ _DETAILEDSEARCHSTATISTIC = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=201,
-  serialized_end=297,
+  serialized_start=225,
+  serialized_end=321,
 )
 
 
@@ -776,8 +927,8 @@ _TOURNAMENTPLAYER = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=300,
-  serialized_end=467,
+  serialized_start=324,
+  serialized_end=491,
 )
 
 
@@ -835,8 +986,8 @@ _TOURNAMENTTEAM = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=470,
-  serialized_end=600,
+  serialized_start=494,
+  serialized_end=624,
 )
 
 
@@ -922,8 +1073,8 @@ _TOURNAMENTEVENT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=603,
-  serialized_end=826,
+  serialized_start=627,
+  serialized_end=850,
 )
 
 
@@ -1039,6 +1190,13 @@ _GLOBALSTATISTICS = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='required_appid_version2', full_name='csgo.GlobalStatistics.required_appid_version2', index=15,
+      number=16, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -1051,8 +1209,8 @@ _GLOBALSTATISTICS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=829,
-  serialized_end=1283,
+  serialized_start=853,
+  serialized_end=1340,
 )
 
 
@@ -1089,8 +1247,8 @@ _OPERATIONALSTATISTICDESCRIPTION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1285,
-  serialized_end=1347,
+  serialized_start=1342,
+  serialized_end=1404,
 )
 
 
@@ -1127,8 +1285,8 @@ _OPERATIONALSTATISTICELEMENT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1349,
-  serialized_end=1409,
+  serialized_start=1406,
+  serialized_end=1466,
 )
 
 
@@ -1172,10 +1330,106 @@ _OPERATIONALSTATISTICSPACKET = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1411,
-  serialized_end=1530,
+  serialized_start=1468,
+  serialized_end=1587,
 )
 
+
+_OPERATIONALVARVALUE = _descriptor.Descriptor(
+  name='OperationalVarValue',
+  full_name='csgo.OperationalVarValue',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='name', full_name='csgo.OperationalVarValue.name', index=0,
+      number=1, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='ivalue', full_name='csgo.OperationalVarValue.ivalue', index=1,
+      number=2, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='fvalue', full_name='csgo.OperationalVarValue.fvalue', index=2,
+      number=3, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='svalue', full_name='csgo.OperationalVarValue.svalue', index=3,
+      number=4, type=12, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b(""),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=1589,
+  serialized_end=1672,
+)
+
+
+_PLAYERRANKINGINFO_PERMAPRANK = _descriptor.Descriptor(
+  name='PerMapRank',
+  full_name='csgo.PlayerRankingInfo.PerMapRank',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='map_id', full_name='csgo.PlayerRankingInfo.PerMapRank.map_id', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rank_id', full_name='csgo.PlayerRankingInfo.PerMapRank.rank_id', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='wins', full_name='csgo.PlayerRankingInfo.PerMapRank.wins', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=2061,
+  serialized_end=2120,
+)
 
 _PLAYERRANKINGINFO = _descriptor.Descriptor(
   name='PlayerRankingInfo',
@@ -1226,10 +1480,73 @@ _PLAYERRANKINGINFO = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rank_window_stats', full_name='csgo.PlayerRankingInfo.rank_window_stats', index=6,
+      number=8, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='leaderboard_name', full_name='csgo.PlayerRankingInfo.leaderboard_name', index=7,
+      number=9, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rank_if_win', full_name='csgo.PlayerRankingInfo.rank_if_win', index=8,
+      number=10, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rank_if_lose', full_name='csgo.PlayerRankingInfo.rank_if_lose', index=9,
+      number=11, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rank_if_tie', full_name='csgo.PlayerRankingInfo.rank_if_tie', index=10,
+      number=12, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='per_map_rank', full_name='csgo.PlayerRankingInfo.per_map_rank', index=11,
+      number=13, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='leaderboard_name_status', full_name='csgo.PlayerRankingInfo.leaderboard_name_status', index=12,
+      number=14, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='highest_rank', full_name='csgo.PlayerRankingInfo.highest_rank', index=13,
+      number=15, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rank_expiry', full_name='csgo.PlayerRankingInfo.rank_expiry', index=14,
+      number=16, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
-  nested_types=[],
+  nested_types=[_PLAYERRANKINGINFO_PERMAPRANK, ],
   enum_types=[
   ],
   serialized_options=None,
@@ -1238,8 +1555,8 @@ _PLAYERRANKINGINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1533,
-  serialized_end=1666,
+  serialized_start=1675,
+  serialized_end=2120,
 )
 
 
@@ -1283,8 +1600,8 @@ _PLAYERCOMMENDATIONINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1668,
-  serialized_end=1756,
+  serialized_start=2122,
+  serialized_end=2210,
 )
 
 
@@ -1321,8 +1638,8 @@ _PLAYERMEDALSINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1758,
-  serialized_end=1844,
+  serialized_start=2212,
+  serialized_end=2298,
 )
 
 
@@ -1373,8 +1690,8 @@ _ACCOUNTACTIVITY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1846,
-  serialized_end=1925,
+  serialized_start=2300,
+  serialized_end=2379,
 )
 
 
@@ -1425,8 +1742,8 @@ _TOURNAMENTMATCHSETUP = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1927,
-  serialized_end=2030,
+  serialized_start=2381,
+  serialized_end=2484,
 )
 
 
@@ -1589,8 +1906,8 @@ _SERVERHLTVINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2033,
-  serialized_end=2496,
+  serialized_start=2487,
+  serialized_end=2950,
 )
 
 
@@ -1655,8 +1972,8 @@ _IPADDRESSMASK = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2498,
-  serialized_end=2586,
+  serialized_start=2952,
+  serialized_end=3040,
 )
 
 
@@ -1700,8 +2017,8 @@ _CMSGCSGOSTEAMUSERSTATCHANGE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2588,
-  serialized_end=2678,
+  serialized_start=3042,
+  serialized_end=3132,
 )
 
 
@@ -1738,8 +2055,8 @@ _XPPROGRESSDATA = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2680,
-  serialized_end=2736,
+  serialized_start=3134,
+  serialized_end=3190,
 )
 
 
@@ -1783,8 +2100,8 @@ _MATCHENDITEMUPDATES = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2738,
-  serialized_end=2833,
+  serialized_start=3192,
+  serialized_end=3287,
 )
 
 
@@ -1821,8 +2138,8 @@ _SCORELEADERBOARDDATA_ENTRY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3016,
-  serialized_end=3049,
+  serialized_start=3496,
+  serialized_end=3529,
 )
 
 _SCORELEADERBOARDDATA_ACCOUNTENTRIES = _descriptor.Descriptor(
@@ -1858,8 +2175,8 @@ _SCORELEADERBOARDDATA_ACCOUNTENTRIES = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3051,
-  serialized_end=3137,
+  serialized_start=3531,
+  serialized_end=3617,
 )
 
 _SCORELEADERBOARDDATA = _descriptor.Descriptor(
@@ -1897,6 +2214,13 @@ _SCORELEADERBOARDDATA = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='leaderboard_name', full_name='csgo.ScoreLeaderboardData.leaderboard_name', index=4,
+      number=6, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -1909,8 +2233,8 @@ _SCORELEADERBOARDDATA = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2836,
-  serialized_end=3137,
+  serialized_start=3290,
+  serialized_end=3617,
 )
 
 
@@ -1942,6 +2266,34 @@ _PLAYERQUESTDATA_QUESTITEMDATA = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='quest_normal_points_required', full_name='csgo.PlayerQuestData.QuestItemData.quest_normal_points_required', index=3,
+      number=4, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='quest_reward_xp', full_name='csgo.PlayerQuestData.QuestItemData.quest_reward_xp', index=4,
+      number=5, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='quest_period', full_name='csgo.PlayerQuestData.QuestItemData.quest_period', index=5,
+      number=6, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='quest_type', full_name='csgo.PlayerQuestData.QuestItemData.quest_type', index=6,
+      number=7, type=14, cpp_type=8, label=1,
+      has_default_value=True, default_value=1,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -1954,8 +2306,8 @@ _PLAYERQUESTDATA_QUESTITEMDATA = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3484,
-  serialized_end=3588,
+  serialized_start=3965,
+  serialized_end=4215,
 )
 
 _PLAYERQUESTDATA = _descriptor.Descriptor(
@@ -2033,8 +2385,8 @@ _PLAYERQUESTDATA = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3140,
-  serialized_end=3588,
+  serialized_start=3620,
+  serialized_end=4215,
 )
 
 
@@ -2253,8 +2605,8 @@ _DEEPPLAYERSTATSENTRY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3591,
-  serialized_end=4253,
+  serialized_start=4218,
+  serialized_end=4880,
 )
 
 
@@ -2375,8 +2727,8 @@ _DEEPPLAYERMATCHEVENT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4256,
-  serialized_end=4561,
+  serialized_start=4883,
+  serialized_end=5188,
 )
 
 
@@ -2415,51 +2767,13 @@ _CMSGGC_SERVERQUESTUPDATEDATA = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
-  ],
-  extensions=[
-  ],
-  nested_types=[],
-  enum_types=[
-  ],
-  serialized_options=None,
-  is_extendable=False,
-  syntax='proto2',
-  extension_ranges=[],
-  oneofs=[
-  ],
-  serialized_start=4564,
-  serialized_end=4739,
-)
-
-
-_CMSGGCCSTRIKE15_V2_MATCHMAKINGGCOPERATIONALSTATS = _descriptor.Descriptor(
-  name='CMsgGCCStrike15_v2_MatchmakingGCOperationalStats',
-  full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGCOperationalStats',
-  filename=None,
-  file=DESCRIPTOR,
-  containing_type=None,
-  fields=[
     _descriptor.FieldDescriptor(
-      name='packetid', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGCOperationalStats.packetid', index=0,
-      number=1, type=5, cpp_type=1, label=1,
+      name='flags', full_name='csgo.CMsgGC_ServerQuestUpdateData.flags', index=4,
+      number=5, type=13, cpp_type=3, label=1,
       has_default_value=False, default_value=0,
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='namekeys', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGCOperationalStats.namekeys', index=1,
-      number=2, type=11, cpp_type=10, label=3,
-      has_default_value=False, default_value=[],
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='packets', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGCOperationalStats.packets', index=2,
-      number=3, type=11, cpp_type=10, label=3,
-      has_default_value=False, default_value=[],
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -2472,8 +2786,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGCOPERATIONALSTATS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4742,
-  serialized_end=4919,
+  serialized_start=5191,
+  serialized_end=5381,
 )
 
 
@@ -2505,6 +2819,13 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERCONFIRM = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='retry', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm.retry', index=3,
+      number=4, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -2517,8 +2838,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERCONFIRM = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4921,
-  serialized_end=5017,
+  serialized_start=5383,
+  serialized_end=5494,
 )
 
 
@@ -2555,8 +2876,8 @@ _CMSGGCCSTRIKE15_V2_GC2SERVERRESERVATIONUPDATE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5019,
-  serialized_end=5130,
+  serialized_start=5496,
+  serialized_end=5607,
 )
 
 
@@ -2609,6 +2930,20 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGSTART = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='tv_control', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingStart.tv_control', index=6,
+      number=7, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='lobby_id', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingStart.lobby_id', index=7,
+      number=8, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -2621,8 +2956,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGSTART = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5133,
-  serialized_end=5329,
+  serialized_start=5610,
+  serialized_end=5844,
 )
 
 
@@ -2652,8 +2987,60 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGSTOP = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5331,
-  serialized_end=5384,
+  serialized_start=5846,
+  serialized_end=5899,
+)
+
+
+_CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE_NOTE = _descriptor.Descriptor(
+  name='CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note',
+  full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='type', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note.type', index=0,
+      number=1, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='region_id', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note.region_id', index=1,
+      number=2, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='region_r', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note.region_r', index=2,
+      number=3, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='distance', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note.distance', index=3,
+      number=4, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=5901,
+  serialized_end=6022,
 )
 
 
@@ -2706,55 +3093,24 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGCLIENT2SERVERPING = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
-  ],
-  extensions=[
-  ],
-  nested_types=[],
-  enum_types=[
-  ],
-  serialized_options=None,
-  is_extendable=False,
-  syntax='proto2',
-  extension_ranges=[],
-  oneofs=[
-  ],
-  serialized_start=5387,
-  serialized_end=5613,
-)
-
-
-_CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE_NOTE = _descriptor.Descriptor(
-  name='Note',
-  full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate.Note',
-  filename=None,
-  file=DESCRIPTOR,
-  containing_type=None,
-  fields=[
     _descriptor.FieldDescriptor(
-      name='type', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate.Note.type', index=0,
-      number=1, type=5, cpp_type=1, label=1,
-      has_default_value=False, default_value=0,
+      name='search_key', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingClient2ServerPing.search_key', index=6,
+      number=7, type=12, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b(""),
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
     _descriptor.FieldDescriptor(
-      name='region_id', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate.Note.region_id', index=1,
-      number=2, type=5, cpp_type=1, label=1,
-      has_default_value=False, default_value=0,
+      name='notes', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingClient2ServerPing.notes', index=7,
+      number=8, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
     _descriptor.FieldDescriptor(
-      name='region_r', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate.Note.region_r', index=2,
-      number=3, type=2, cpp_type=6, label=1,
-      has_default_value=False, default_value=float(0),
-      message_type=None, enum_type=None, containing_type=None,
-      is_extension=False, extension_scope=None,
-      serialized_options=None, file=DESCRIPTOR),
-    _descriptor.FieldDescriptor(
-      name='distance', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate.Note.distance', index=3,
-      number=4, type=2, cpp_type=6, label=1,
-      has_default_value=False, default_value=float(0),
+      name='debug_message', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingClient2ServerPing.debug_message', index=8,
+      number=9, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
@@ -2770,9 +3126,10 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE_NOTE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6295,
-  serialized_end=6370,
+  serialized_start=6025,
+  serialized_end=6367,
 )
+
 
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE = _descriptor.Descriptor(
   name='CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate',
@@ -2896,7 +3253,7 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE = _descriptor.Descriptor(
   ],
   extensions=[
   ],
-  nested_types=[_CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE_NOTE, ],
+  nested_types=[],
   enum_types=[
   ],
   serialized_options=None,
@@ -2905,8 +3262,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5616,
-  serialized_end=6370,
+  serialized_start=6370,
+  serialized_end=7047,
 )
 
 
@@ -2943,8 +3300,8 @@ _CDATAGCCSTRIKE15_V2_TOURNAMENTMATCHDRAFT_ENTRY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6678,
-  serialized_end=6720,
+  serialized_start=7588,
+  serialized_end=7630,
 )
 
 _CDATAGCCSTRIKE15_V2_TOURNAMENTMATCHDRAFT = _descriptor.Descriptor(
@@ -3024,6 +3381,76 @@ _CDATAGCCSTRIKE15_V2_TOURNAMENTMATCHDRAFT = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='vote_mapid_0', full_name='csgo.CDataGCCStrike15_v2_TournamentMatchDraft.vote_mapid_0', index=10,
+      number=11, type=5, cpp_type=1, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='vote_mapid_1', full_name='csgo.CDataGCCStrike15_v2_TournamentMatchDraft.vote_mapid_1', index=11,
+      number=12, type=5, cpp_type=1, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='vote_mapid_2', full_name='csgo.CDataGCCStrike15_v2_TournamentMatchDraft.vote_mapid_2', index=12,
+      number=13, type=5, cpp_type=1, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='vote_mapid_3', full_name='csgo.CDataGCCStrike15_v2_TournamentMatchDraft.vote_mapid_3', index=13,
+      number=14, type=5, cpp_type=1, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='vote_mapid_4', full_name='csgo.CDataGCCStrike15_v2_TournamentMatchDraft.vote_mapid_4', index=14,
+      number=15, type=5, cpp_type=1, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='vote_mapid_5', full_name='csgo.CDataGCCStrike15_v2_TournamentMatchDraft.vote_mapid_5', index=15,
+      number=16, type=5, cpp_type=1, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='vote_starting_side', full_name='csgo.CDataGCCStrike15_v2_TournamentMatchDraft.vote_starting_side', index=16,
+      number=17, type=5, cpp_type=1, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='vote_phase', full_name='csgo.CDataGCCStrike15_v2_TournamentMatchDraft.vote_phase', index=17,
+      number=18, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='vote_phase_start', full_name='csgo.CDataGCCStrike15_v2_TournamentMatchDraft.vote_phase_start', index=18,
+      number=19, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='vote_phase_length', full_name='csgo.CDataGCCStrike15_v2_TournamentMatchDraft.vote_phase_length', index=19,
+      number=20, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -3036,8 +3463,8 @@ _CDATAGCCSTRIKE15_V2_TOURNAMENTMATCHDRAFT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6373,
-  serialized_end=6720,
+  serialized_start=7050,
+  serialized_end=7630,
 )
 
 
@@ -3081,8 +3508,8 @@ _CPREMATCHINFODATA_TEAMSTATS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6896,
-  serialized_end=6984,
+  serialized_start=7806,
+  serialized_end=7894,
 )
 
 _CPREMATCHINFODATA = _descriptor.Descriptor(
@@ -3132,8 +3559,8 @@ _CPREMATCHINFODATA = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6723,
-  serialized_end=6984,
+  serialized_start=7633,
+  serialized_end=7894,
 )
 
 
@@ -3270,6 +3697,34 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='op_var_values', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve.op_var_values', index=18,
+      number=19, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='socache_control', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve.socache_control', index=19,
+      number=20, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='teammate_colors', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve.teammate_colors', index=20,
+      number=21, type=5, cpp_type=1, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='match_id_additional', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve.match_id_additional', index=21,
+      number=22, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -3282,8 +3737,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=6987,
-  serialized_end=7574,
+  serialized_start=7897,
+  serialized_end=8613,
 )
 
 
@@ -3413,6 +3868,20 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERRESERVATIONRESPONSE = _descriptor.Descripto
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='system_load', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingServerReservationResponse.system_load', index=17,
+      number=18, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='cpus_online', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingServerReservationResponse.cpus_online', index=18,
+      number=19, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -3425,8 +3894,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERRESERVATIONRESPONSE = _descriptor.Descripto
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=7577,
-  serialized_end=8153,
+  serialized_start=8616,
+  serialized_end=9234,
 )
 
 
@@ -3486,6 +3955,20 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTRESERVE = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='gs_ping', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve.gs_ping', index=7,
+      number=8, type=11, cpp_type=10, label=1,
+      has_default_value=False, default_value=None,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='gs_location_id', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve.gs_location_id', index=8,
+      number=9, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -3498,8 +3981,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTRESERVE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=8156,
-  serialized_end=8405,
+  serialized_start=9237,
+  serialized_end=9549,
 )
 
 
@@ -3529,8 +4012,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS_DROPINFO = _descriptor.Descripto
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=9254,
-  serialized_end=9285,
+  serialized_start=10434,
+  serialized_end=10465,
 )
 
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS = _descriptor.Descriptor(
@@ -3750,6 +4233,20 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='max_rounds', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingServerRoundStats.max_rounds', index=30,
+      number=31, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='map_id', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingServerRoundStats.map_id', index=31,
+      number=32, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -3762,8 +4259,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=8408,
-  serialized_end=9285,
+  serialized_start=9552,
+  serialized_end=10465,
 )
 
 
@@ -3786,8 +4283,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGCLIENT2GCHELLO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=9287,
-  serialized_end=9333,
+  serialized_start=10467,
+  serialized_end=10513,
 )
 
 
@@ -3931,6 +4428,13 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTHELLO = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='owcaseid', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientHello.owcaseid', index=19,
+      number=21, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -3943,8 +4447,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTHELLO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=9336,
-  serialized_end=10114,
+  serialized_start=10516,
+  serialized_end=11312,
 )
 
 
@@ -3981,8 +4485,8 @@ _CMSGGCCSTRIKE15_V2_ACCOUNTPRIVACYSETTINGS_SETTING = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=10237,
-  serialized_end=10291,
+  serialized_start=11435,
+  serialized_end=11489,
 )
 
 _CMSGGCCSTRIKE15_V2_ACCOUNTPRIVACYSETTINGS = _descriptor.Descriptor(
@@ -4011,8 +4515,8 @@ _CMSGGCCSTRIKE15_V2_ACCOUNTPRIVACYSETTINGS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=10117,
-  serialized_end=10291,
+  serialized_start=11315,
+  serialized_end=11489,
 )
 
 
@@ -4063,8 +4567,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTABANDON = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=10294,
-  serialized_end=10490,
+  serialized_start=11492,
+  serialized_end=11688,
 )
 
 
@@ -4094,8 +4598,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTGCRANKUPDATE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=10492,
-  serialized_end=10574,
+  serialized_start=11690,
+  serialized_end=11772,
 )
 
 
@@ -4125,8 +4629,8 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGOPERATOR2GCBLOGUPDATE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=10576,
-  serialized_end=10652,
+  serialized_start=11774,
+  serialized_end=11850,
 )
 
 
@@ -4177,8 +4681,8 @@ _CMSGGCCSTRIKE15_V2_SERVERNOTIFICATIONFORUSERPENALTY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=10655,
-  serialized_end=10793,
+  serialized_start=11853,
+  serialized_end=11991,
 )
 
 
@@ -4264,8 +4768,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTREPORTPLAYER = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=10796,
-  serialized_end=11033,
+  serialized_start=11994,
+  serialized_end=12231,
 )
 
 
@@ -4316,8 +4820,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTCOMMENDPLAYER = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=11036,
-  serialized_end=11182,
+  serialized_start=12234,
+  serialized_end=12380,
 )
 
 
@@ -4382,8 +4886,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTREPORTSERVER = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=11185,
-  serialized_end=11366,
+  serialized_start=12383,
+  serialized_end=12564,
 )
 
 
@@ -4448,8 +4952,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTREPORTRESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=11369,
-  serialized_end=11538,
+  serialized_start=12567,
+  serialized_end=12736,
 )
 
 
@@ -4514,8 +5018,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTREQUESTWATCHINFOFRIENDS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=11541,
-  serialized_end=11741,
+  serialized_start=12739,
+  serialized_end=12939,
 )
 
 
@@ -4629,8 +5133,8 @@ _WATCHABLEMATCHINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=11744,
-  serialized_end=12048,
+  serialized_start=12942,
+  serialized_end=13246,
 )
 
 
@@ -4695,8 +5199,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTREQUESTJOINFRIENDDATA = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=12051,
-  serialized_end=12259,
+  serialized_start=13249,
+  serialized_end=13457,
 )
 
 
@@ -4768,8 +5272,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTREQUESTJOINSERVERDATA = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=12262,
-  serialized_end=12490,
+  serialized_start=13460,
+  serialized_end=13688,
 )
 
 
@@ -4806,8 +5310,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTREQUESTNEWMISSION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=12492,
-  serialized_end=12577,
+  serialized_start=13690,
+  serialized_end=13775,
 )
 
 
@@ -4858,8 +5362,53 @@ _CMSGGCCSTRIKE15_V2_CLIENTREDEEMMISSIONREWARD = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=12580,
-  serialized_end=12717,
+  serialized_start=13778,
+  serialized_end=13915,
+)
+
+
+_CMSGGCCSTRIKE15_V2_CLIENTREDEEMFREEREWARD = _descriptor.Descriptor(
+  name='CMsgGCCstrike15_v2_ClientRedeemFreeReward',
+  full_name='csgo.CMsgGCCstrike15_v2_ClientRedeemFreeReward',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='generation_time', full_name='csgo.CMsgGCCstrike15_v2_ClientRedeemFreeReward.generation_time', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='redeemable_balance', full_name='csgo.CMsgGCCstrike15_v2_ClientRedeemFreeReward.redeemable_balance', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='items', full_name='csgo.CMsgGCCstrike15_v2_ClientRedeemFreeReward.items', index=2,
+      number=3, type=4, cpp_type=4, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=13917,
+  serialized_end=14028,
 )
 
 
@@ -4912,6 +5461,34 @@ _CMSGGCCSTRIKE15_V2_GC2SERVERNOTIFYXPREWARDED = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='free_rewards', full_name='csgo.CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded.free_rewards', index=6,
+      number=7, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='xp_trail_remaining', full_name='csgo.CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded.xp_trail_remaining', index=7,
+      number=8, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='xp_trail_xp_needed', full_name='csgo.CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded.xp_trail_xp_needed', index=8,
+      number=9, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='xp_trail_level', full_name='csgo.CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded.xp_trail_level', index=9,
+      number=10, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -4924,8 +5501,39 @@ _CMSGGCCSTRIKE15_V2_GC2SERVERNOTIFYXPREWARDED = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=12720,
-  serialized_end=12936,
+  serialized_start=14031,
+  serialized_end=14349,
+)
+
+
+_CMSGGCCSTRIKE15_V2_CLIENTNETWORKCONFIG = _descriptor.Descriptor(
+  name='CMsgGCCStrike15_v2_ClientNetworkConfig',
+  full_name='csgo.CMsgGCCStrike15_v2_ClientNetworkConfig',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='data', full_name='csgo.CMsgGCCStrike15_v2_ClientNetworkConfig.data', index=0,
+      number=1, type=12, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b(""),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=14351,
+  serialized_end=14405,
 )
 
 
@@ -4969,8 +5577,8 @@ _CMSGGCCSTRIKE15_CLIENTDEEPSTATS_DEEPSTATSRANGE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=13134,
-  serialized_end=13194,
+  serialized_start=14603,
+  serialized_end=14663,
 )
 
 _CMSGGCCSTRIKE15_CLIENTDEEPSTATS_DEEPSTATSMATCH = _descriptor.Descriptor(
@@ -5006,8 +5614,8 @@ _CMSGGCCSTRIKE15_CLIENTDEEPSTATS_DEEPSTATSMATCH = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=13196,
-  serialized_end=13300,
+  serialized_start=14665,
+  serialized_end=14769,
 )
 
 _CMSGGCCSTRIKE15_CLIENTDEEPSTATS = _descriptor.Descriptor(
@@ -5050,8 +5658,8 @@ _CMSGGCCSTRIKE15_CLIENTDEEPSTATS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=12939,
-  serialized_end=13300,
+  serialized_start=14408,
+  serialized_end=14769,
 )
 
 
@@ -5102,8 +5710,8 @@ _CMSGGCCSTRIKE15_V2_WATCHINFOUSERS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=13303,
-  serialized_end=13462,
+  serialized_start=14772,
+  serialized_end=14931,
 )
 
 
@@ -5154,8 +5762,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTREQUESTPLAYERSPROFILE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=13465,
-  serialized_end=13621,
+  serialized_start=14934,
+  serialized_end=15090,
 )
 
 
@@ -5192,8 +5800,218 @@ _CMSGGCCSTRIKE15_V2_PLAYERSPROFILE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=13624,
-  serialized_end=13757,
+  serialized_start=15093,
+  serialized_end=15226,
+)
+
+
+_CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY_DATAPERWEEK = _descriptor.Descriptor(
+  name='DataPerWeek',
+  full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerWeek',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='week_id', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerWeek.week_id', index=0,
+      number=1, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rank_id', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerWeek.rank_id', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='matches_played', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerWeek.matches_played', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=15473,
+  serialized_end=15544,
+)
+
+_CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY_DATAPERMAP = _descriptor.Descriptor(
+  name='DataPerMap',
+  full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='map_id', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.map_id', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='wins', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.wins', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='ties', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.ties', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='losses', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.losses', index=3,
+      number=4, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rounds', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.rounds', index=4,
+      number=5, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='kills', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.kills', index=5,
+      number=6, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='headshots', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.headshots', index=6,
+      number=7, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='assists', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.assists', index=7,
+      number=8, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='deaths', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.deaths', index=8,
+      number=9, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='mvps', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.mvps', index=9,
+      number=10, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rounds_3k', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.rounds_3k', index=10,
+      number=11, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rounds_4k', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.rounds_4k', index=11,
+      number=12, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rounds_5k', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap.rounds_5k', index=12,
+      number=13, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=15547,
+  serialized_end=15773,
+)
+
+_CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY = _descriptor.Descriptor(
+  name='CMsgGCCStrike15_v2_PremierSeasonSummary',
+  full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='account_id', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.account_id', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='season_id', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.season_id', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='data_per_week', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.data_per_week', index=2,
+      number=3, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='data_per_map', full_name='csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.data_per_map', index=3,
+      number=4, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[_CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY_DATAPERWEEK, _CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY_DATAPERMAP, ],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=15229,
+  serialized_end=15773,
 )
 
 
@@ -5272,8 +6090,8 @@ _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASEUPDATE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=13760,
-  serialized_end=13964,
+  serialized_start=15776,
+  serialized_end=15980,
 )
 
 
@@ -5373,8 +6191,8 @@ _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASEASSIGNMENT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=13967,
-  serialized_end=14236,
+  serialized_start=15983,
+  serialized_end=16252,
 )
 
 
@@ -5411,8 +6229,8 @@ _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASESTATUS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=14238,
-  serialized_end=14318,
+  serialized_start=16254,
+  serialized_end=16334,
 )
 
 
@@ -5449,8 +6267,8 @@ _CCLIENTHEADEROVERWATCHEVIDENCE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=14320,
-  serialized_end=14387,
+  serialized_start=16336,
+  serialized_end=16403,
 )
 
 
@@ -5494,8 +6312,8 @@ _CMSGGCCSTRIKE15_V2_GC2CLIENTTEXTMSG = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=14389,
-  serialized_end=14469,
+  serialized_start=16405,
+  serialized_end=16485,
 )
 
 
@@ -5532,8 +6350,8 @@ _CMSGGCCSTRIKE15_V2_CLIENT2GCTEXTMSG = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=14471,
-  serialized_end=14534,
+  serialized_start=16487,
+  serialized_end=16550,
 )
 
 
@@ -5570,8 +6388,8 @@ _CMSGGCCSTRIKE15_V2_MATCHENDRUNREWARDDROPS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=14537,
-  serialized_end=14729,
+  serialized_start=16553,
+  serialized_end=16745,
 )
 
 
@@ -5624,6 +6442,34 @@ _CECONITEMPREVIEWDATABLOCK_STICKER = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='offset_x', full_name='csgo.CEconItemPreviewDataBlock.Sticker.offset_x', index=6,
+      number=7, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='offset_y', full_name='csgo.CEconItemPreviewDataBlock.Sticker.offset_y', index=7,
+      number=8, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='offset_z', full_name='csgo.CEconItemPreviewDataBlock.Sticker.offset_z', index=8,
+      number=9, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='pattern', full_name='csgo.CEconItemPreviewDataBlock.Sticker.pattern', index=9,
+      number=10, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -5636,8 +6482,8 @@ _CECONITEMPREVIEWDATABLOCK_STICKER = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=15146,
-  serialized_end=15253,
+  serialized_start=17241,
+  serialized_end=17419,
 )
 
 _CECONITEMPREVIEWDATABLOCK = _descriptor.Descriptor(
@@ -5773,6 +6619,20 @@ _CECONITEMPREVIEWDATABLOCK = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='petindex', full_name='csgo.CEconItemPreviewDataBlock.petindex', index=18,
+      number=19, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='keychains', full_name='csgo.CEconItemPreviewDataBlock.keychains', index=19,
+      number=20, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -5785,8 +6645,8 @@ _CECONITEMPREVIEWDATABLOCK = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=14732,
-  serialized_end=15253,
+  serialized_start=16748,
+  serialized_end=17419,
 )
 
 
@@ -5816,8 +6676,8 @@ _CMSGGCCSTRIKE15_V2_MATCHENDREWARDDROPSNOTIFICATION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=15255,
-  serialized_end=15358,
+  serialized_start=17421,
+  serialized_end=17524,
 )
 
 
@@ -5847,8 +6707,8 @@ _CMSGITEMACKNOWLEDGED = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=15360,
-  serialized_end=15433,
+  serialized_start=17526,
+  serialized_end=17599,
 )
 
 
@@ -5899,8 +6759,8 @@ _CMSGGCCSTRIKE15_V2_CLIENT2GCECONPREVIEWDATABLOCKREQUEST = _descriptor.Descripto
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=15435,
-  serialized_end=15560,
+  serialized_start=17601,
+  serialized_end=17726,
 )
 
 
@@ -5930,8 +6790,8 @@ _CMSGGCCSTRIKE15_V2_CLIENT2GCECONPREVIEWDATABLOCKRESPONSE = _descriptor.Descript
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=15562,
-  serialized_end=15671,
+  serialized_start=17728,
+  serialized_end=17837,
 )
 
 
@@ -5954,8 +6814,8 @@ _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTCURRENTLIVEGAMES = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=15673,
-  serialized_end=15726,
+  serialized_start=17839,
+  serialized_end=17892,
 )
 
 
@@ -5985,8 +6845,8 @@ _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTLIVEGAMEFORUSER = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=15728,
-  serialized_end=15799,
+  serialized_start=17894,
+  serialized_end=17965,
 )
 
 
@@ -6016,8 +6876,8 @@ _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTRECENTUSERGAMES = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=15801,
-  serialized_end=15872,
+  serialized_start=17967,
+  serialized_end=18038,
 )
 
 
@@ -6047,8 +6907,8 @@ _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTTOURNAMENTGAMES = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=15874,
-  serialized_end=15943,
+  serialized_start=18040,
+  serialized_end=18109,
 )
 
 
@@ -6092,8 +6952,8 @@ _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTFULLGAMEINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=15945,
-  serialized_end=16045,
+  serialized_start=18111,
+  serialized_end=18211,
 )
 
 
@@ -6151,8 +7011,8 @@ _CDATAGCCSTRIKE15_V2_MATCHINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=16048,
-  serialized_end=16327,
+  serialized_start=18214,
+  serialized_end=18493,
 )
 
 
@@ -6196,8 +7056,8 @@ _CDATAGCCSTRIKE15_V2_TOURNAMENTGROUPTEAM = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=16329,
-  serialized_end=16423,
+  serialized_start=18495,
+  serialized_end=18589,
 )
 
 
@@ -6227,8 +7087,8 @@ _CDATAGCCSTRIKE15_V2_TOURNAMENTGROUP_PICKS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=16757,
-  serialized_end=16781,
+  serialized_start=18923,
+  serialized_end=18947,
 )
 
 _CDATAGCCSTRIKE15_V2_TOURNAMENTGROUP = _descriptor.Descriptor(
@@ -6320,8 +7180,8 @@ _CDATAGCCSTRIKE15_V2_TOURNAMENTGROUP = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=16426,
-  serialized_end=16781,
+  serialized_start=18592,
+  serialized_end=18947,
 )
 
 
@@ -6372,8 +7232,8 @@ _CDATAGCCSTRIKE15_V2_TOURNAMENTSECTION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=16784,
-  serialized_end=16929,
+  serialized_start=18950,
+  serialized_end=19095,
 )
 
 
@@ -6417,8 +7277,8 @@ _CDATAGCCSTRIKE15_V2_TOURNAMENTINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=16932,
-  serialized_end=17128,
+  serialized_start=19098,
+  serialized_end=19294,
 )
 
 
@@ -6483,8 +7343,53 @@ _CMSGGCCSTRIKE15_V2_MATCHLIST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=17131,
-  serialized_end=17381,
+  serialized_start=19297,
+  serialized_end=19547,
+)
+
+
+_CMSGGCCSTRIKE15_V2_MATCHLISTTOURNAMENTOPERATORMGMT = _descriptor.Descriptor(
+  name='CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt',
+  full_name='csgo.CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='eventid', full_name='csgo.CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt.eventid', index=0,
+      number=1, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='matches', full_name='csgo.CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt.matches', index=1,
+      number=2, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='accountid', full_name='csgo.CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt.accountid', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=19550,
+  serialized_end=19692,
 )
 
 
@@ -6542,8 +7447,8 @@ _CMSGGCCSTRIKE15_V2_PREDICTIONS_GROUPMATCHTEAMPICK = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=17525,
-  serialized_end=17628,
+  serialized_start=19836,
+  serialized_end=19939,
 )
 
 _CMSGGCCSTRIKE15_V2_PREDICTIONS = _descriptor.Descriptor(
@@ -6579,8 +7484,8 @@ _CMSGGCCSTRIKE15_V2_PREDICTIONS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=17384,
-  serialized_end=17628,
+  serialized_start=19695,
+  serialized_end=19939,
 )
 
 
@@ -6624,8 +7529,8 @@ _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYSLOT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=17740,
-  serialized_end=17797,
+  serialized_start=20051,
+  serialized_end=20108,
 )
 
 _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYTEAM = _descriptor.Descriptor(
@@ -6661,8 +7566,8 @@ _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYTEAM = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=17799,
-  serialized_end=17892,
+  serialized_start=20110,
+  serialized_end=20203,
 )
 
 _CMSGGCCSTRIKE15_V2_FANTASY = _descriptor.Descriptor(
@@ -6698,8 +7603,8 @@ _CMSGGCCSTRIKE15_V2_FANTASY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=17631,
-  serialized_end=17892,
+  serialized_start=19942,
+  serialized_end=20203,
 )
 
 
@@ -6729,8 +7634,153 @@ _CATTRIBUTE_STRING = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=17894,
-  serialized_end=17928,
+  serialized_start=20205,
+  serialized_end=20239,
+)
+
+
+_CMSGLEGACYSOURCE1CLIENTWELCOME_LOCATION = _descriptor.Descriptor(
+  name='Location',
+  full_name='csgo.CMsgLegacySource1ClientWelcome.Location',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='latitude', full_name='csgo.CMsgLegacySource1ClientWelcome.Location.latitude', index=0,
+      number=1, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='longitude', full_name='csgo.CMsgLegacySource1ClientWelcome.Location.longitude', index=1,
+      number=2, type=2, cpp_type=6, label=1,
+      has_default_value=False, default_value=float(0),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='country', full_name='csgo.CMsgLegacySource1ClientWelcome.Location.country', index=2,
+      number=3, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=20655,
+  serialized_end=20719,
+)
+
+_CMSGLEGACYSOURCE1CLIENTWELCOME = _descriptor.Descriptor(
+  name='CMsgLegacySource1ClientWelcome',
+  full_name='csgo.CMsgLegacySource1ClientWelcome',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='version', full_name='csgo.CMsgLegacySource1ClientWelcome.version', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='game_data', full_name='csgo.CMsgLegacySource1ClientWelcome.game_data', index=1,
+      number=2, type=12, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b(""),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='outofdate_subscribed_caches', full_name='csgo.CMsgLegacySource1ClientWelcome.outofdate_subscribed_caches', index=2,
+      number=3, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='uptodate_subscribed_caches', full_name='csgo.CMsgLegacySource1ClientWelcome.uptodate_subscribed_caches', index=3,
+      number=4, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='location', full_name='csgo.CMsgLegacySource1ClientWelcome.location', index=4,
+      number=5, type=11, cpp_type=10, label=1,
+      has_default_value=False, default_value=None,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='game_data2', full_name='csgo.CMsgLegacySource1ClientWelcome.game_data2', index=5,
+      number=6, type=12, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b(""),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='rtime32_gc_welcome_timestamp', full_name='csgo.CMsgLegacySource1ClientWelcome.rtime32_gc_welcome_timestamp', index=6,
+      number=7, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='currency', full_name='csgo.CMsgLegacySource1ClientWelcome.currency', index=7,
+      number=8, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='balance', full_name='csgo.CMsgLegacySource1ClientWelcome.balance', index=8,
+      number=9, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='balance_url', full_name='csgo.CMsgLegacySource1ClientWelcome.balance_url', index=9,
+      number=10, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='txn_country_code', full_name='csgo.CMsgLegacySource1ClientWelcome.txn_country_code', index=10,
+      number=11, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[_CMSGLEGACYSOURCE1CLIENTWELCOME_LOCATION, ],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=20242,
+  serialized_end=20719,
 )
 
 
@@ -6802,8 +7852,8 @@ _CMSGCSTRIKE15WELCOME = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=17931,
-  serialized_end=18127,
+  serialized_start=20722,
+  serialized_end=20918,
 )
 
 
@@ -6861,8 +7911,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTVARVALUENOTIFICATIONINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=18130,
-  serialized_end=18285,
+  serialized_start=20921,
+  serialized_end=21076,
 )
 
 
@@ -6894,6 +7944,13 @@ _CMSGGCCSTRIKE15_V2_SERVERVARVALUENOTIFICATIONINFO = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='userdata', full_name='csgo.CMsgGCCStrike15_v2_ServerVarValueNotificationInfo.userdata', index=3,
+      number=4, type=13, cpp_type=3, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -6906,8 +7963,8 @@ _CMSGGCCSTRIKE15_V2_SERVERVARVALUENOTIFICATIONINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=18287,
-  serialized_end=18391,
+  serialized_start=21078,
+  serialized_end=21200,
 )
 
 
@@ -6930,8 +7987,8 @@ _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDREQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=18393,
-  serialized_end=18437,
+  serialized_start=21202,
+  serialized_end=21246,
 )
 
 
@@ -6968,8 +8025,8 @@ _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDRESPONSE_GIFTLEADERBOARDENTRY = _descriptor.
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=18674,
-  serialized_end=18730,
+  serialized_start=21483,
+  serialized_end=21539,
 )
 
 _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDRESPONSE = _descriptor.Descriptor(
@@ -7026,8 +8083,8 @@ _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDRESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=18440,
-  serialized_end=18730,
+  serialized_start=21249,
+  serialized_end=21539,
 )
 
 
@@ -7064,8 +8121,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTSUBMITSURVEYVOTE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=18732,
-  serialized_end=18808,
+  serialized_start=21541,
+  serialized_end=21617,
 )
 
 
@@ -7095,8 +8152,8 @@ _CMSGGCCSTRIKE15_V2_SERVER2GCCLIENTVALIDATE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=18810,
-  serialized_end=18873,
+  serialized_start=21619,
+  serialized_end=21682,
 )
 
 
@@ -7147,8 +8204,8 @@ _CMSGGCCSTRIKE15_V2_GC2CLIENTTOURNAMENTINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=18875,
-  serialized_end=18989,
+  serialized_start=21684,
+  serialized_end=21798,
 )
 
 
@@ -7192,8 +8249,129 @@ _CSOECONCOUPON = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=18991,
-  serialized_end=19070,
+  serialized_start=21800,
+  serialized_end=21879,
+)
+
+
+_CSOACCOUNTITEMPERSONALSTORE = _descriptor.Descriptor(
+  name='CSOAccountItemPersonalStore',
+  full_name='csgo.CSOAccountItemPersonalStore',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='generation_time', full_name='csgo.CSOAccountItemPersonalStore.generation_time', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='redeemable_balance', full_name='csgo.CSOAccountItemPersonalStore.redeemable_balance', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='items', full_name='csgo.CSOAccountItemPersonalStore.items', index=2,
+      number=3, type=4, cpp_type=4, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=21881,
+  serialized_end=21978,
+)
+
+
+_CSOACCOUNTXPSHOP = _descriptor.Descriptor(
+  name='CSOAccountXpShop',
+  full_name='csgo.CSOAccountXpShop',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='generation_time', full_name='csgo.CSOAccountXpShop.generation_time', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='redeemable_balance', full_name='csgo.CSOAccountXpShop.redeemable_balance', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='xp_tracks', full_name='csgo.CSOAccountXpShop.xp_tracks', index=2,
+      number=3, type=13, cpp_type=3, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=21980,
+  serialized_end=22070,
+)
+
+
+_CSOACCOUNTKEYCHAINREMOVETOOLCHARGES = _descriptor.Descriptor(
+  name='CSOAccountKeychainRemoveToolCharges',
+  full_name='csgo.CSOAccountKeychainRemoveToolCharges',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='charges', full_name='csgo.CSOAccountKeychainRemoveToolCharges.charges', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=22072,
+  serialized_end=22126,
 )
 
 
@@ -7237,8 +8415,8 @@ _CSOQUESTPROGRESS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=19072,
-  serialized_end=19161,
+  serialized_start=22128,
+  serialized_end=22217,
 )
 
 
@@ -7310,8 +8488,91 @@ _CSOACCOUNTSEASONALOPERATION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=19164,
-  serialized_end=19369,
+  serialized_start=22220,
+  serialized_end=22425,
+)
+
+
+_CSOACCOUNTRECURRINGSUBSCRIPTION = _descriptor.Descriptor(
+  name='CSOAccountRecurringSubscription',
+  full_name='csgo.CSOAccountRecurringSubscription',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='time_next_cycle', full_name='csgo.CSOAccountRecurringSubscription.time_next_cycle', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='time_initiated', full_name='csgo.CSOAccountRecurringSubscription.time_initiated', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=22427,
+  serialized_end=22509,
+)
+
+
+_CSOGAMEACCOUNTSTEAMCHINA = _descriptor.Descriptor(
+  name='CSOGameAccountSteamChina',
+  full_name='csgo.CSOGameAccountSteamChina',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='time_last_update', full_name='csgo.CSOGameAccountSteamChina.time_last_update', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='time_comms_ban', full_name='csgo.CSOGameAccountSteamChina.time_comms_ban', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='time_play_ban', full_name='csgo.CSOGameAccountSteamChina.time_play_ban', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=22511,
+  serialized_end=22610,
 )
 
 
@@ -7343,6 +8604,20 @@ _CSOPERSONADATAPUBLIC = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='xp_trail_timestamp_refresh', full_name='csgo.CSOPersonaDataPublic.xp_trail_timestamp_refresh', index=3,
+      number=4, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='xp_trail_level', full_name='csgo.CSOPersonaDataPublic.xp_trail_level', index=4,
+      number=5, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -7355,8 +8630,195 @@ _CSOPERSONADATAPUBLIC = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=19371,
-  serialized_end=19491,
+  serialized_start=22613,
+  serialized_end=22793,
+)
+
+
+_CSOACCOUNTRECURRINGMISSION = _descriptor.Descriptor(
+  name='CSOAccountRecurringMission',
+  full_name='csgo.CSOAccountRecurringMission',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='account_id', full_name='csgo.CSOAccountRecurringMission.account_id', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='mission_id', full_name='csgo.CSOAccountRecurringMission.mission_id', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='period', full_name='csgo.CSOAccountRecurringMission.period', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='progress', full_name='csgo.CSOAccountRecurringMission.progress', index=3,
+      number=4, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=22795,
+  serialized_end=22897,
+)
+
+
+_CMSGGCCSTRIKE15_V2_GC2CLIENTNOTIFYXPSHOP = _descriptor.Descriptor(
+  name='CMsgGCCStrike15_v2_GC2ClientNotifyXPShop',
+  full_name='csgo.CMsgGCCStrike15_v2_GC2ClientNotifyXPShop',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='prematch', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientNotifyXPShop.prematch', index=0,
+      number=1, type=11, cpp_type=10, label=1,
+      has_default_value=False, default_value=None,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='postmatch', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientNotifyXPShop.postmatch', index=1,
+      number=2, type=11, cpp_type=10, label=1,
+      has_default_value=False, default_value=None,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='current_xp', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientNotifyXPShop.current_xp', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='current_level', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientNotifyXPShop.current_level', index=3,
+      number=4, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=22900,
+  serialized_end=23070,
+)
+
+
+_CMSGGCCSTRIKE15_V2_CLIENT2GCACKXPSHOPTRACKS = _descriptor.Descriptor(
+  name='CMsgGCCStrike15_v2_Client2GcAckXPShopTracks',
+  full_name='csgo.CMsgGCCStrike15_v2_Client2GcAckXPShopTracks',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=23072,
+  serialized_end=23117,
+)
+
+
+_CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTSEARCHSTATS = _descriptor.Descriptor(
+  name='CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats',
+  full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='gs_location_id', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats.gs_location_id', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='data_center_id', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats.data_center_id', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='num_locked_in', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats.num_locked_in', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='num_found_nearby', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats.num_found_nearby', index=3,
+      number=4, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='note_level', full_name='csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats.note_level', index=4,
+      number=5, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=23120,
+  serialized_end=23289,
 )
 
 
@@ -7386,8 +8848,8 @@ _CMSGGC_GLOBALGAME_SUBSCRIBE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=19493,
-  serialized_end=19538,
+  serialized_start=23291,
+  serialized_end=23336,
 )
 
 
@@ -7417,8 +8879,8 @@ _CMSGGC_GLOBALGAME_UNSUBSCRIBE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=19540,
-  serialized_end=19589,
+  serialized_start=23338,
+  serialized_end=23387,
 )
 
 
@@ -7462,8 +8924,8 @@ _CMSGGC_GLOBALGAME_PLAY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=19591,
-  serialized_end=19671,
+  serialized_start=23389,
+  serialized_end=23469,
 )
 
 
@@ -7493,8 +8955,8 @@ _CMSGGCCSTRIKE15_V2_ACKNOWLEDGEPENALTY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=19673,
-  serialized_end=19734,
+  serialized_start=23471,
+  serialized_end=23532,
 )
 
 
@@ -7545,8 +9007,8 @@ _CMSGGCCSTRIKE15_V2_CLIENT2GCREQUESTPRESTIGECOIN = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=19736,
-  serialized_end=19859,
+  serialized_start=23534,
+  serialized_end=23657,
 )
 
 
@@ -7583,8 +9045,8 @@ _CMSGGCCSTRIKE15_V2_CLIENT2GCSTREAMUNLOCK = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=19861,
-  serialized_end=19931,
+  serialized_start=23659,
+  serialized_end=23729,
 )
 
 
@@ -7614,8 +9076,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTTOGCREQUESTELEVATE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=19933,
-  serialized_end=19993,
+  serialized_start=23731,
+  serialized_end=23791,
 )
 
 
@@ -7652,8 +9114,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTTOGCCHAT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=19995,
-  serialized_end=20062,
+  serialized_start=23793,
+  serialized_end=23860,
 )
 
 
@@ -7690,8 +9152,8 @@ _CMSGGCCSTRIKE15_V2_GCTOCLIENTCHAT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=20064,
-  serialized_end=20133,
+  serialized_start=23862,
+  serialized_end=23931,
 )
 
 
@@ -7728,8 +9190,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTAUTHKEYCODE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=20135,
-  serialized_end=20204,
+  serialized_start=23933,
+  serialized_end=24002,
 )
 
 
@@ -7759,8 +9221,8 @@ _CMSGGCCSTRIKE15_GOTVSYNCPACKET = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=20206,
-  serialized_end=20281,
+  serialized_start=24004,
+  serialized_end=24079,
 )
 
 
@@ -7807,7 +9269,7 @@ _PLAYERDECALDIGITALSIGNATURE = _descriptor.Descriptor(
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
     _descriptor.FieldDescriptor(
-      name='right', full_name='csgo.PlayerDecalDigitalSignature.right', index=5,
+      name='left', full_name='csgo.PlayerDecalDigitalSignature.left', index=5,
       number=6, type=2, cpp_type=6, label=3,
       has_default_value=False, default_value=[],
       message_type=None, enum_type=None, containing_type=None,
@@ -7881,8 +9343,8 @@ _PLAYERDECALDIGITALSIGNATURE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=20284,
-  serialized_end=20560,
+  serialized_start=24082,
+  serialized_end=24357,
 )
 
 
@@ -7919,8 +9381,39 @@ _CMSGGCCSTRIKE15_V2_CLIENTPLAYERDECALSIGN = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=20562,
-  serialized_end=20669,
+  serialized_start=24359,
+  serialized_end=24466,
+)
+
+
+_CMSGGCCSTRIKE15_V2_BETAENROLLMENT = _descriptor.Descriptor(
+  name='CMsgGCCStrike15_v2_BetaEnrollment',
+  full_name='csgo.CMsgGCCStrike15_v2_BetaEnrollment',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='eresult', full_name='csgo.CMsgGCCStrike15_v2_BetaEnrollment.eresult', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=24468,
+  serialized_end=24520,
 )
 
 
@@ -7964,8 +9457,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTLOGONFATALERROR = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=20671,
-  serialized_end=20766,
+  serialized_start=24522,
+  serialized_end=24617,
 )
 
 
@@ -8009,8 +9502,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTPOLLSTATE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=20768,
-  serialized_end=20851,
+  serialized_start=24619,
+  serialized_end=24702,
 )
 
 
@@ -8096,8 +9589,8 @@ _CMSGGCCSTRIKE15_V2_PARTY_REGISTER = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=20854,
-  serialized_end=21018,
+  serialized_start=24705,
+  serialized_end=24869,
 )
 
 
@@ -8162,8 +9655,8 @@ _CMSGGCCSTRIKE15_V2_PARTY_SEARCH = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=21020,
-  serialized_end=21143,
+  serialized_start=24871,
+  serialized_end=24994,
 )
 
 
@@ -8216,6 +9709,13 @@ _CMSGGCCSTRIKE15_V2_PARTY_SEARCHRESULTS_ENTRY = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='accountid', full_name='csgo.CMsgGCCStrike15_v2_Party_SearchResults.Entry.accountid', index=6,
+      number=7, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -8228,8 +9728,8 @@ _CMSGGCCSTRIKE15_V2_PARTY_SEARCHRESULTS_ENTRY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=21257,
-  serialized_end=21347,
+  serialized_start=25108,
+  serialized_end=25217,
 )
 
 _CMSGGCCSTRIKE15_V2_PARTY_SEARCHRESULTS = _descriptor.Descriptor(
@@ -8258,8 +9758,8 @@ _CMSGGCCSTRIKE15_V2_PARTY_SEARCHRESULTS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=21146,
-  serialized_end=21347,
+  serialized_start=24997,
+  serialized_end=25217,
 )
 
 
@@ -8296,8 +9796,8 @@ _CMSGGCCSTRIKE15_V2_PARTY_INVITE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=21349,
-  serialized_end=21418,
+  serialized_start=25219,
+  serialized_end=25288,
 )
 
 
@@ -8341,8 +9841,8 @@ _CMSGGCCSTRIKE15_V2_ACCOUNT_REQUESTCOPLAYS_PLAYER = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=21559,
-  serialized_end=21620,
+  serialized_start=25429,
+  serialized_end=25490,
 )
 
 _CMSGGCCSTRIKE15_V2_ACCOUNT_REQUESTCOPLAYS = _descriptor.Descriptor(
@@ -8378,8 +9878,8 @@ _CMSGGCCSTRIKE15_V2_ACCOUNT_REQUESTCOPLAYS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=21421,
-  serialized_end=21620,
+  serialized_start=25291,
+  serialized_end=25490,
 )
 
 
@@ -8430,8 +9930,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTTOGCREQUESTTICKET = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=21623,
-  serialized_end=21787,
+  serialized_start=25493,
+  serialized_end=25657,
 )
 
 
@@ -8461,8 +9961,8 @@ _CMSGGCTOCLIENTSTEAMDATAGRAMTICKET = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=21789,
-  serialized_end=21851,
+  serialized_start=25659,
+  serialized_end=25721,
 )
 
 
@@ -8485,8 +9985,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTREQUESTOFFERS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=21853,
-  serialized_end=21893,
+  serialized_start=25723,
+  serialized_end=25763,
 )
 
 
@@ -8530,8 +10030,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTREQUESTSOUVENIR = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=21895,
-  serialized_end=21987,
+  serialized_start=25765,
+  serialized_end=25857,
 )
 
 
@@ -8568,8 +10068,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTACCOUNTBALANCE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=21989,
-  serialized_end=22059,
+  serialized_start=25859,
+  serialized_end=25929,
 )
 
 
@@ -8606,8 +10106,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTPARTYJOINRELAY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=22061,
-  serialized_end=22138,
+  serialized_start=25931,
+  serialized_end=26008,
 )
 
 
@@ -8644,8 +10144,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTPARTYWARNING_ENTRY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=22250,
-  serialized_end=22294,
+  serialized_start=26120,
+  serialized_end=26164,
 )
 
 _CMSGGCCSTRIKE15_V2_CLIENTPARTYWARNING = _descriptor.Descriptor(
@@ -8674,8 +10174,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTPARTYWARNING = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=22141,
-  serialized_end=22294,
+  serialized_start=26011,
+  serialized_end=26164,
 )
 
 
@@ -8712,8 +10212,8 @@ _CMSGGCCSTRIKE15_V2_SETEVENTFAVORITE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=22296,
-  serialized_end=22371,
+  serialized_start=26166,
+  serialized_end=26241,
 )
 
 
@@ -8743,8 +10243,8 @@ _CMSGGCCSTRIKE15_V2_GETEVENTFAVORITES_REQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=22373,
-  serialized_end=22439,
+  serialized_start=26243,
+  serialized_end=26309,
 )
 
 
@@ -8788,8 +10288,8 @@ _CMSGGCCSTRIKE15_V2_GETEVENTFAVORITES_RESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=22441,
-  serialized_end=22555,
+  serialized_start=26311,
+  serialized_end=26425,
 )
 
 
@@ -8854,8 +10354,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTPERFREPORT_ENTRY = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=22663,
-  serialized_end=22776,
+  serialized_start=26533,
+  serialized_end=26646,
 )
 
 _CMSGGCCSTRIKE15_V2_CLIENTPERFREPORT = _descriptor.Descriptor(
@@ -8884,8 +10384,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTPERFREPORT = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=22558,
-  serialized_end=22776,
+  serialized_start=26428,
+  serialized_end=26646,
 )
 
 
@@ -8936,8 +10436,8 @@ _CVDIAGNOSTIC = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=22778,
-  serialized_end=22859,
+  serialized_start=26648,
+  serialized_end=26729,
 )
 
 
@@ -9100,8 +10600,8 @@ _CMSGGCCSTRIKE15_V2_CLIENTREPORTVALIDATION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=22862,
-  serialized_end=23363,
+  serialized_start=26732,
+  serialized_end=27233,
 )
 
 
@@ -9161,6 +10661,20 @@ _CMSGGCCSTRIKE15_V2_GC2CLIENTREFUSESECUREMODE = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='show_warning_not_trusted_2', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode.show_warning_not_trusted_2', index=7,
+      number=8, type=8, cpp_type=7, label=1,
+      has_default_value=False, default_value=False,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='files_prevented_trusted', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode.files_prevented_trusted', index=8,
+      number=9, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -9173,8 +10687,8 @@ _CMSGGCCSTRIKE15_V2_GC2CLIENTREFUSESECUREMODE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=23366,
-  serialized_end=23593,
+  serialized_start=27236,
+  serialized_end=27532,
 )
 
 
@@ -9211,18 +10725,325 @@ _CMSGGCCSTRIKE15_V2_GC2CLIENTREQUESTVALIDATION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=23595,
-  serialized_end=23679,
+  serialized_start=27534,
+  serialized_end=27618,
+)
+
+
+_CMSGGCCSTRIKE15_V2_GC2CLIENTINITSYSTEM = _descriptor.Descriptor(
+  name='CMsgGCCStrike15_v2_GC2ClientInitSystem',
+  full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='load', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem.load', index=0,
+      number=1, type=8, cpp_type=7, label=1,
+      has_default_value=False, default_value=False,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='name', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem.name', index=1,
+      number=2, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='outputname', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem.outputname', index=2,
+      number=3, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='key_data', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem.key_data', index=3,
+      number=4, type=12, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b(""),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='sha_hash', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem.sha_hash', index=4,
+      number=5, type=12, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b(""),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='cookie', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem.cookie', index=5,
+      number=6, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='manifest', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem.manifest', index=6,
+      number=7, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='system_package', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem.system_package', index=7,
+      number=8, type=12, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b(""),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='load_system', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem.load_system', index=8,
+      number=9, type=8, cpp_type=7, label=1,
+      has_default_value=False, default_value=False,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=27621,
+  serialized_end=27824,
+)
+
+
+_CMSGGCCSTRIKE15_V2_GC2CLIENTINITSYSTEM_RESPONSE = _descriptor.Descriptor(
+  name='CMsgGCCStrike15_v2_GC2ClientInitSystem_Response',
+  full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='success', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response.success', index=0,
+      number=1, type=8, cpp_type=7, label=1,
+      has_default_value=False, default_value=False,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='diagnostic', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response.diagnostic', index=1,
+      number=2, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='sha_hash', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response.sha_hash', index=2,
+      number=3, type=12, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b(""),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='response', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response.response', index=3,
+      number=4, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='error_code1', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response.error_code1', index=4,
+      number=5, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='error_code2', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response.error_code2', index=5,
+      number=6, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='handle', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response.handle', index=6,
+      number=7, type=3, cpp_type=2, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='einit_result', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response.einit_result', index=7,
+      number=8, type=14, cpp_type=8, label=1,
+      has_default_value=True, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='aux_system1', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response.aux_system1', index=8,
+      number=9, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='aux_system2', full_name='csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response.aux_system2', index=9,
+      number=10, type=5, cpp_type=1, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=27827,
+  serialized_end=28125,
+)
+
+
+_CMSGGCCSTRIKE15_V2_SETPLAYERLEADERBOARDSAFENAME = _descriptor.Descriptor(
+  name='CMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName',
+  full_name='csgo.CMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='leaderboard_safe_name', full_name='csgo.CMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName.leaderboard_safe_name', index=0,
+      number=1, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=28127,
+  serialized_end=28207,
+)
+
+
+_CMSGREQUESTRECURRINGMISSIONSCHEDULE = _descriptor.Descriptor(
+  name='CMsgRequestRecurringMissionSchedule',
+  full_name='csgo.CMsgRequestRecurringMissionSchedule',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=28209,
+  serialized_end=28246,
+)
+
+
+_CMSGRECURRINGMISSIONSCHEMA_MISSIONTEMPLATELIST = _descriptor.Descriptor(
+  name='MissionTemplateList',
+  full_name='csgo.CMsgRecurringMissionSchema.MissionTemplateList',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='period', full_name='csgo.CMsgRecurringMissionSchema.MissionTemplateList.period', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='mission_templates', full_name='csgo.CMsgRecurringMissionSchema.MissionTemplateList.mission_templates', index=1,
+      number=2, type=12, cpp_type=9, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=28351,
+  serialized_end=28415,
+)
+
+_CMSGRECURRINGMISSIONSCHEMA = _descriptor.Descriptor(
+  name='CMsgRecurringMissionSchema',
+  full_name='csgo.CMsgRecurringMissionSchema',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='missions', full_name='csgo.CMsgRecurringMissionSchema.missions', index=0,
+      number=1, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[_CMSGRECURRINGMISSIONSCHEMA_MISSIONTEMPLATELIST, ],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=28249,
+  serialized_end=28415,
 )
 
 _TOURNAMENTTEAM.fields_by_name['players'].message_type = _TOURNAMENTPLAYER
 _GLOBALSTATISTICS.fields_by_name['search_statistics'].message_type = _DETAILEDSEARCHSTATISTIC
 _OPERATIONALSTATISTICSPACKET.fields_by_name['values'].message_type = _OPERATIONALSTATISTICELEMENT
+_PLAYERRANKINGINFO_PERMAPRANK.containing_type = _PLAYERRANKINGINFO
+_PLAYERRANKINGINFO.fields_by_name['per_map_rank'].message_type = _PLAYERRANKINGINFO_PERMAPRANK
 _SCORELEADERBOARDDATA_ENTRY.containing_type = _SCORELEADERBOARDDATA
 _SCORELEADERBOARDDATA_ACCOUNTENTRIES.fields_by_name['entries'].message_type = _SCORELEADERBOARDDATA_ENTRY
 _SCORELEADERBOARDDATA_ACCOUNTENTRIES.containing_type = _SCORELEADERBOARDDATA
 _SCORELEADERBOARDDATA.fields_by_name['accountentries'].message_type = _SCORELEADERBOARDDATA_ACCOUNTENTRIES
 _SCORELEADERBOARDDATA.fields_by_name['matchentries'].message_type = _SCORELEADERBOARDDATA_ENTRY
+_PLAYERQUESTDATA_QUESTITEMDATA.fields_by_name['quest_type'].enum_type = _QUESTTYPE
 _PLAYERQUESTDATA_QUESTITEMDATA.containing_type = _PLAYERQUESTDATA
 _PLAYERQUESTDATA.fields_by_name['quest_item_data'].message_type = _PLAYERQUESTDATA_QUESTITEMDATA
 _PLAYERQUESTDATA.fields_by_name['xp_progress_data'].message_type = _XPPROGRESSDATA
@@ -9230,12 +11051,10 @@ _PLAYERQUESTDATA.fields_by_name['item_updates'].message_type = _MATCHENDITEMUPDA
 _PLAYERQUESTDATA.fields_by_name['userstatchanges'].message_type = _CMSGCSGOSTEAMUSERSTATCHANGE
 _CMSGGC_SERVERQUESTUPDATEDATA.fields_by_name['player_quest_data'].message_type = _PLAYERQUESTDATA
 _CMSGGC_SERVERQUESTUPDATEDATA.fields_by_name['missionlbsdata'].message_type = _SCORELEADERBOARDDATA
-_CMSGGCCSTRIKE15_V2_MATCHMAKINGGCOPERATIONALSTATS.fields_by_name['namekeys'].message_type = _OPERATIONALSTATISTICDESCRIPTION
-_CMSGGCCSTRIKE15_V2_MATCHMAKINGGCOPERATIONALSTATS.fields_by_name['packets'].message_type = _OPERATIONALSTATISTICSPACKET
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGSTART.fields_by_name['tournament_match'].message_type = _TOURNAMENTMATCHSETUP
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGCLIENT2SERVERPING.fields_by_name['gameserverpings'].message_type = _GAMESERVERPING
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGCLIENT2SERVERPING.fields_by_name['data_center_pings'].message_type = _DATACENTERPING
-_CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE_NOTE.containing_type = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE
+_CMSGGCCSTRIKE15_V2_MATCHMAKINGCLIENT2SERVERPING.fields_by_name['notes'].message_type = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE_NOTE
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE.fields_by_name['global_stats'].message_type = _GLOBALSTATISTICS
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE.fields_by_name['server_ipaddress_mask'].message_type = _IPADDRESSMASK
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE.fields_by_name['notes'].message_type = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE_NOTE
@@ -9249,9 +11068,11 @@ _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE.fields_by_name['whitelist'].mess
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE.fields_by_name['tournament_event'].message_type = _TOURNAMENTEVENT
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE.fields_by_name['tournament_teams'].message_type = _TOURNAMENTTEAM
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE.fields_by_name['pre_match_data'].message_type = _CPREMATCHINFODATA
+_CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE.fields_by_name['op_var_values'].message_type = _OPERATIONALVARVALUE
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERRESERVATIONRESPONSE.fields_by_name['reservation'].message_type = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERRESERVATIONRESPONSE.fields_by_name['tv_info'].message_type = _SERVERHLTVINFO
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTRESERVE.fields_by_name['reservation'].message_type = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE
+_CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTRESERVE.fields_by_name['gs_ping'].message_type = _DATACENTERPING
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS_DROPINFO.containing_type = _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS.fields_by_name['reservation'].message_type = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE
 _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS.fields_by_name['confirm'].message_type = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERCONFIRM
@@ -9284,10 +11105,15 @@ _CMSGGCCSTRIKE15_CLIENTDEEPSTATS.fields_by_name['range'].message_type = _CMSGGCC
 _CMSGGCCSTRIKE15_CLIENTDEEPSTATS.fields_by_name['matches'].message_type = _CMSGGCCSTRIKE15_CLIENTDEEPSTATS_DEEPSTATSMATCH
 _CMSGGCCSTRIKE15_V2_WATCHINFOUSERS.fields_by_name['watchable_match_infos'].message_type = _WATCHABLEMATCHINFO
 _CMSGGCCSTRIKE15_V2_PLAYERSPROFILE.fields_by_name['account_profiles'].message_type = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTHELLO
+_CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY_DATAPERWEEK.containing_type = _CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY
+_CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY_DATAPERMAP.containing_type = _CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY
+_CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY.fields_by_name['data_per_week'].message_type = _CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY_DATAPERWEEK
+_CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY.fields_by_name['data_per_map'].message_type = _CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY_DATAPERMAP
 _CMSGGCCSTRIKE15_V2_MATCHENDRUNREWARDDROPS.fields_by_name['serverinfo'].message_type = _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERRESERVATIONRESPONSE
 _CMSGGCCSTRIKE15_V2_MATCHENDRUNREWARDDROPS.fields_by_name['match_end_quest_data'].message_type = _CMSGGC_SERVERQUESTUPDATEDATA
 _CECONITEMPREVIEWDATABLOCK_STICKER.containing_type = _CECONITEMPREVIEWDATABLOCK
 _CECONITEMPREVIEWDATABLOCK.fields_by_name['stickers'].message_type = _CECONITEMPREVIEWDATABLOCK_STICKER
+_CECONITEMPREVIEWDATABLOCK.fields_by_name['keychains'].message_type = _CECONITEMPREVIEWDATABLOCK_STICKER
 _CMSGGCCSTRIKE15_V2_MATCHENDREWARDDROPSNOTIFICATION.fields_by_name['iteminfo'].message_type = _CECONITEMPREVIEWDATABLOCK
 _CMSGITEMACKNOWLEDGED.fields_by_name['iteminfo'].message_type = _CECONITEMPREVIEWDATABLOCK
 _CMSGGCCSTRIKE15_V2_CLIENT2GCECONPREVIEWDATABLOCKRESPONSE.fields_by_name['iteminfo'].message_type = _CECONITEMPREVIEWDATABLOCK
@@ -9304,15 +11130,22 @@ _CDATAGCCSTRIKE15_V2_TOURNAMENTINFO.fields_by_name['tournament_teams'].message_t
 _CMSGGCCSTRIKE15_V2_MATCHLIST.fields_by_name['matches'].message_type = _CDATAGCCSTRIKE15_V2_MATCHINFO
 _CMSGGCCSTRIKE15_V2_MATCHLIST.fields_by_name['streams'].message_type = _TOURNAMENTTEAM
 _CMSGGCCSTRIKE15_V2_MATCHLIST.fields_by_name['tournamentinfo'].message_type = _CDATAGCCSTRIKE15_V2_TOURNAMENTINFO
+_CMSGGCCSTRIKE15_V2_MATCHLISTTOURNAMENTOPERATORMGMT.fields_by_name['matches'].message_type = _CDATAGCCSTRIKE15_V2_MATCHINFO
 _CMSGGCCSTRIKE15_V2_PREDICTIONS_GROUPMATCHTEAMPICK.containing_type = _CMSGGCCSTRIKE15_V2_PREDICTIONS
 _CMSGGCCSTRIKE15_V2_PREDICTIONS.fields_by_name['group_match_team_picks'].message_type = _CMSGGCCSTRIKE15_V2_PREDICTIONS_GROUPMATCHTEAMPICK
 _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYSLOT.containing_type = _CMSGGCCSTRIKE15_V2_FANTASY
 _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYTEAM.fields_by_name['slots'].message_type = _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYSLOT
 _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYTEAM.containing_type = _CMSGGCCSTRIKE15_V2_FANTASY
 _CMSGGCCSTRIKE15_V2_FANTASY.fields_by_name['teams'].message_type = _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYTEAM
+_CMSGLEGACYSOURCE1CLIENTWELCOME_LOCATION.containing_type = _CMSGLEGACYSOURCE1CLIENTWELCOME
+_CMSGLEGACYSOURCE1CLIENTWELCOME.fields_by_name['outofdate_subscribed_caches'].message_type = gcsdk__gcmessages__pb2._CMSGSOCACHESUBSCRIBED
+_CMSGLEGACYSOURCE1CLIENTWELCOME.fields_by_name['uptodate_subscribed_caches'].message_type = gcsdk__gcmessages__pb2._CMSGSOCACHESUBSCRIPTIONCHECK
+_CMSGLEGACYSOURCE1CLIENTWELCOME.fields_by_name['location'].message_type = _CMSGLEGACYSOURCE1CLIENTWELCOME_LOCATION
 _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDRESPONSE_GIFTLEADERBOARDENTRY.containing_type = _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDRESPONSE
 _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDRESPONSE.fields_by_name['entries'].message_type = _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDRESPONSE_GIFTLEADERBOARDENTRY
 _CSOPERSONADATAPUBLIC.fields_by_name['commendation'].message_type = _PLAYERCOMMENDATIONINFO
+_CMSGGCCSTRIKE15_V2_GC2CLIENTNOTIFYXPSHOP.fields_by_name['prematch'].message_type = _CSOACCOUNTXPSHOP
+_CMSGGCCSTRIKE15_V2_GC2CLIENTNOTIFYXPSHOP.fields_by_name['postmatch'].message_type = _CSOACCOUNTXPSHOP
 _CMSGGCCSTRIKE15_GOTVSYNCPACKET.fields_by_name['data'].message_type = engine__gcmessages__pb2._CENGINEGOTVSYNCPACKET
 _CMSGGCCSTRIKE15_V2_CLIENTPLAYERDECALSIGN.fields_by_name['data'].message_type = _PLAYERDECALDIGITALSIGNATURE
 _CMSGGCCSTRIKE15_V2_PARTY_SEARCHRESULTS_ENTRY.containing_type = _CMSGGCCSTRIKE15_V2_PARTY_SEARCHRESULTS
@@ -9324,6 +11157,9 @@ _CMSGGCCSTRIKE15_V2_CLIENTPARTYWARNING.fields_by_name['entries'].message_type = 
 _CMSGGCCSTRIKE15_V2_CLIENTPERFREPORT_ENTRY.containing_type = _CMSGGCCSTRIKE15_V2_CLIENTPERFREPORT
 _CMSGGCCSTRIKE15_V2_CLIENTPERFREPORT.fields_by_name['entries'].message_type = _CMSGGCCSTRIKE15_V2_CLIENTPERFREPORT_ENTRY
 _CMSGGCCSTRIKE15_V2_CLIENTREPORTVALIDATION.fields_by_name['diagnostics'].message_type = _CVDIAGNOSTIC
+_CMSGGCCSTRIKE15_V2_GC2CLIENTINITSYSTEM_RESPONSE.fields_by_name['einit_result'].enum_type = _EINITSYSTEMRESULT
+_CMSGRECURRINGMISSIONSCHEMA_MISSIONTEMPLATELIST.containing_type = _CMSGRECURRINGMISSIONSCHEMA
+_CMSGRECURRINGMISSIONSCHEMA.fields_by_name['missions'].message_type = _CMSGRECURRINGMISSIONSCHEMA_MISSIONTEMPLATELIST
 DESCRIPTOR.message_types_by_name['GameServerPing'] = _GAMESERVERPING
 DESCRIPTOR.message_types_by_name['DataCenterPing'] = _DATACENTERPING
 DESCRIPTOR.message_types_by_name['DetailedSearchStatistic'] = _DETAILEDSEARCHSTATISTIC
@@ -9334,6 +11170,7 @@ DESCRIPTOR.message_types_by_name['GlobalStatistics'] = _GLOBALSTATISTICS
 DESCRIPTOR.message_types_by_name['OperationalStatisticDescription'] = _OPERATIONALSTATISTICDESCRIPTION
 DESCRIPTOR.message_types_by_name['OperationalStatisticElement'] = _OPERATIONALSTATISTICELEMENT
 DESCRIPTOR.message_types_by_name['OperationalStatisticsPacket'] = _OPERATIONALSTATISTICSPACKET
+DESCRIPTOR.message_types_by_name['OperationalVarValue'] = _OPERATIONALVARVALUE
 DESCRIPTOR.message_types_by_name['PlayerRankingInfo'] = _PLAYERRANKINGINFO
 DESCRIPTOR.message_types_by_name['PlayerCommendationInfo'] = _PLAYERCOMMENDATIONINFO
 DESCRIPTOR.message_types_by_name['PlayerMedalsInfo'] = _PLAYERMEDALSINFO
@@ -9349,11 +11186,11 @@ DESCRIPTOR.message_types_by_name['PlayerQuestData'] = _PLAYERQUESTDATA
 DESCRIPTOR.message_types_by_name['DeepPlayerStatsEntry'] = _DEEPPLAYERSTATSENTRY
 DESCRIPTOR.message_types_by_name['DeepPlayerMatchEvent'] = _DEEPPLAYERMATCHEVENT
 DESCRIPTOR.message_types_by_name['CMsgGC_ServerQuestUpdateData'] = _CMSGGC_SERVERQUESTUPDATEDATA
-DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_MatchmakingGCOperationalStats'] = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGCOPERATIONALSTATS
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm'] = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERCONFIRM
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_GC2ServerReservationUpdate'] = _CMSGGCCSTRIKE15_V2_GC2SERVERRESERVATIONUPDATE
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_MatchmakingStart'] = _CMSGGCCSTRIKE15_V2_MATCHMAKINGSTART
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_MatchmakingStop'] = _CMSGGCCSTRIKE15_V2_MATCHMAKINGSTOP
+DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note'] = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE_NOTE
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_MatchmakingClient2ServerPing'] = _CMSGGCCSTRIKE15_V2_MATCHMAKINGCLIENT2SERVERPING
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate'] = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE
 DESCRIPTOR.message_types_by_name['CDataGCCStrike15_v2_TournamentMatchDraft'] = _CDATAGCCSTRIKE15_V2_TOURNAMENTMATCHDRAFT
@@ -9379,11 +11216,14 @@ DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ClientRequestJoinFriendData
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ClientRequestJoinServerData'] = _CMSGGCCSTRIKE15_V2_CLIENTREQUESTJOINSERVERDATA
 DESCRIPTOR.message_types_by_name['CMsgGCCstrike15_v2_ClientRequestNewMission'] = _CMSGGCCSTRIKE15_V2_CLIENTREQUESTNEWMISSION
 DESCRIPTOR.message_types_by_name['CMsgGCCstrike15_v2_ClientRedeemMissionReward'] = _CMSGGCCSTRIKE15_V2_CLIENTREDEEMMISSIONREWARD
+DESCRIPTOR.message_types_by_name['CMsgGCCstrike15_v2_ClientRedeemFreeReward'] = _CMSGGCCSTRIKE15_V2_CLIENTREDEEMFREEREWARD
 DESCRIPTOR.message_types_by_name['CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded'] = _CMSGGCCSTRIKE15_V2_GC2SERVERNOTIFYXPREWARDED
+DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ClientNetworkConfig'] = _CMSGGCCSTRIKE15_V2_CLIENTNETWORKCONFIG
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_ClientDeepStats'] = _CMSGGCCSTRIKE15_CLIENTDEEPSTATS
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_WatchInfoUsers'] = _CMSGGCCSTRIKE15_V2_WATCHINFOUSERS
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ClientRequestPlayersProfile'] = _CMSGGCCSTRIKE15_V2_CLIENTREQUESTPLAYERSPROFILE
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_PlayersProfile'] = _CMSGGCCSTRIKE15_V2_PLAYERSPROFILE
+DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_PremierSeasonSummary'] = _CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate'] = _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASEUPDATE
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment'] = _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASEASSIGNMENT
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_PlayerOverwatchCaseStatus'] = _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASESTATUS
@@ -9407,9 +11247,11 @@ DESCRIPTOR.message_types_by_name['CDataGCCStrike15_v2_TournamentGroup'] = _CDATA
 DESCRIPTOR.message_types_by_name['CDataGCCStrike15_v2_TournamentSection'] = _CDATAGCCSTRIKE15_V2_TOURNAMENTSECTION
 DESCRIPTOR.message_types_by_name['CDataGCCStrike15_v2_TournamentInfo'] = _CDATAGCCSTRIKE15_V2_TOURNAMENTINFO
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_MatchList'] = _CMSGGCCSTRIKE15_V2_MATCHLIST
+DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt'] = _CMSGGCCSTRIKE15_V2_MATCHLISTTOURNAMENTOPERATORMGMT
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_Predictions'] = _CMSGGCCSTRIKE15_V2_PREDICTIONS
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_Fantasy'] = _CMSGGCCSTRIKE15_V2_FANTASY
 DESCRIPTOR.message_types_by_name['CAttribute_String'] = _CATTRIBUTE_STRING
+DESCRIPTOR.message_types_by_name['CMsgLegacySource1ClientWelcome'] = _CMSGLEGACYSOURCE1CLIENTWELCOME
 DESCRIPTOR.message_types_by_name['CMsgCStrike15Welcome'] = _CMSGCSTRIKE15WELCOME
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ClientVarValueNotificationInfo'] = _CMSGGCCSTRIKE15_V2_CLIENTVARVALUENOTIFICATIONINFO
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ServerVarValueNotificationInfo'] = _CMSGGCCSTRIKE15_V2_SERVERVARVALUENOTIFICATIONINFO
@@ -9419,9 +11261,18 @@ DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ClientSubmitSurveyVote'] = 
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_Server2GCClientValidate'] = _CMSGGCCSTRIKE15_V2_SERVER2GCCLIENTVALIDATE
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_GC2ClientTournamentInfo'] = _CMSGGCCSTRIKE15_V2_GC2CLIENTTOURNAMENTINFO
 DESCRIPTOR.message_types_by_name['CSOEconCoupon'] = _CSOECONCOUPON
+DESCRIPTOR.message_types_by_name['CSOAccountItemPersonalStore'] = _CSOACCOUNTITEMPERSONALSTORE
+DESCRIPTOR.message_types_by_name['CSOAccountXpShop'] = _CSOACCOUNTXPSHOP
+DESCRIPTOR.message_types_by_name['CSOAccountKeychainRemoveToolCharges'] = _CSOACCOUNTKEYCHAINREMOVETOOLCHARGES
 DESCRIPTOR.message_types_by_name['CSOQuestProgress'] = _CSOQUESTPROGRESS
 DESCRIPTOR.message_types_by_name['CSOAccountSeasonalOperation'] = _CSOACCOUNTSEASONALOPERATION
+DESCRIPTOR.message_types_by_name['CSOAccountRecurringSubscription'] = _CSOACCOUNTRECURRINGSUBSCRIPTION
+DESCRIPTOR.message_types_by_name['CSOGameAccountSteamChina'] = _CSOGAMEACCOUNTSTEAMCHINA
 DESCRIPTOR.message_types_by_name['CSOPersonaDataPublic'] = _CSOPERSONADATAPUBLIC
+DESCRIPTOR.message_types_by_name['CSOAccountRecurringMission'] = _CSOACCOUNTRECURRINGMISSION
+DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_GC2ClientNotifyXPShop'] = _CMSGGCCSTRIKE15_V2_GC2CLIENTNOTIFYXPSHOP
+DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_Client2GcAckXPShopTracks'] = _CMSGGCCSTRIKE15_V2_CLIENT2GCACKXPSHOPTRACKS
+DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats'] = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTSEARCHSTATS
 DESCRIPTOR.message_types_by_name['CMsgGC_GlobalGame_Subscribe'] = _CMSGGC_GLOBALGAME_SUBSCRIBE
 DESCRIPTOR.message_types_by_name['CMsgGC_GlobalGame_Unsubscribe'] = _CMSGGC_GLOBALGAME_UNSUBSCRIBE
 DESCRIPTOR.message_types_by_name['CMsgGC_GlobalGame_Play'] = _CMSGGC_GLOBALGAME_PLAY
@@ -9435,6 +11286,7 @@ DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ClientAuthKeyCode'] = _CMSG
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_GotvSyncPacket'] = _CMSGGCCSTRIKE15_GOTVSYNCPACKET
 DESCRIPTOR.message_types_by_name['PlayerDecalDigitalSignature'] = _PLAYERDECALDIGITALSIGNATURE
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ClientPlayerDecalSign'] = _CMSGGCCSTRIKE15_V2_CLIENTPLAYERDECALSIGN
+DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_BetaEnrollment'] = _CMSGGCCSTRIKE15_V2_BETAENROLLMENT
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ClientLogonFatalError'] = _CMSGGCCSTRIKE15_V2_CLIENTLOGONFATALERROR
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ClientPollState'] = _CMSGGCCSTRIKE15_V2_CLIENTPOLLSTATE
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_Party_Register'] = _CMSGGCCSTRIKE15_V2_PARTY_REGISTER
@@ -9457,1104 +11309,1289 @@ DESCRIPTOR.message_types_by_name['CVDiagnostic'] = _CVDIAGNOSTIC
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_ClientReportValidation'] = _CMSGGCCSTRIKE15_V2_CLIENTREPORTVALIDATION
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode'] = _CMSGGCCSTRIKE15_V2_GC2CLIENTREFUSESECUREMODE
 DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_GC2ClientRequestValidation'] = _CMSGGCCSTRIKE15_V2_GC2CLIENTREQUESTVALIDATION
+DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_GC2ClientInitSystem'] = _CMSGGCCSTRIKE15_V2_GC2CLIENTINITSYSTEM
+DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_GC2ClientInitSystem_Response'] = _CMSGGCCSTRIKE15_V2_GC2CLIENTINITSYSTEM_RESPONSE
+DESCRIPTOR.message_types_by_name['CMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName'] = _CMSGGCCSTRIKE15_V2_SETPLAYERLEADERBOARDSAFENAME
+DESCRIPTOR.message_types_by_name['CMsgRequestRecurringMissionSchedule'] = _CMSGREQUESTRECURRINGMISSIONSCHEDULE
+DESCRIPTOR.message_types_by_name['CMsgRecurringMissionSchema'] = _CMSGRECURRINGMISSIONSCHEMA
 DESCRIPTOR.enum_types_by_name['ECsgoGCMsg'] = _ECSGOGCMSG
 DESCRIPTOR.enum_types_by_name['ECsgoSteamUserStat'] = _ECSGOSTEAMUSERSTAT
+DESCRIPTOR.enum_types_by_name['QuestType'] = _QUESTTYPE
 DESCRIPTOR.enum_types_by_name['EClientReportingVersion'] = _ECLIENTREPORTINGVERSION
+DESCRIPTOR.enum_types_by_name['EInitSystemResult'] = _EINITSYSTEMRESULT
 _sym_db.RegisterFileDescriptor(DESCRIPTOR)
 
-GameServerPing = _reflection.GeneratedProtocolMessageType('GameServerPing', (_message.Message,), dict(
-  DESCRIPTOR = _GAMESERVERPING,
-  __module__ = 'cstrike15_gcmessages_pb2'
+GameServerPing = _reflection.GeneratedProtocolMessageType('GameServerPing', (_message.Message,), {
+  'DESCRIPTOR' : _GAMESERVERPING,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.GameServerPing)
-  ))
+  })
 _sym_db.RegisterMessage(GameServerPing)
 
-DataCenterPing = _reflection.GeneratedProtocolMessageType('DataCenterPing', (_message.Message,), dict(
-  DESCRIPTOR = _DATACENTERPING,
-  __module__ = 'cstrike15_gcmessages_pb2'
+DataCenterPing = _reflection.GeneratedProtocolMessageType('DataCenterPing', (_message.Message,), {
+  'DESCRIPTOR' : _DATACENTERPING,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.DataCenterPing)
-  ))
+  })
 _sym_db.RegisterMessage(DataCenterPing)
 
-DetailedSearchStatistic = _reflection.GeneratedProtocolMessageType('DetailedSearchStatistic', (_message.Message,), dict(
-  DESCRIPTOR = _DETAILEDSEARCHSTATISTIC,
-  __module__ = 'cstrike15_gcmessages_pb2'
+DetailedSearchStatistic = _reflection.GeneratedProtocolMessageType('DetailedSearchStatistic', (_message.Message,), {
+  'DESCRIPTOR' : _DETAILEDSEARCHSTATISTIC,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.DetailedSearchStatistic)
-  ))
+  })
 _sym_db.RegisterMessage(DetailedSearchStatistic)
 
-TournamentPlayer = _reflection.GeneratedProtocolMessageType('TournamentPlayer', (_message.Message,), dict(
-  DESCRIPTOR = _TOURNAMENTPLAYER,
-  __module__ = 'cstrike15_gcmessages_pb2'
+TournamentPlayer = _reflection.GeneratedProtocolMessageType('TournamentPlayer', (_message.Message,), {
+  'DESCRIPTOR' : _TOURNAMENTPLAYER,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.TournamentPlayer)
-  ))
+  })
 _sym_db.RegisterMessage(TournamentPlayer)
 
-TournamentTeam = _reflection.GeneratedProtocolMessageType('TournamentTeam', (_message.Message,), dict(
-  DESCRIPTOR = _TOURNAMENTTEAM,
-  __module__ = 'cstrike15_gcmessages_pb2'
+TournamentTeam = _reflection.GeneratedProtocolMessageType('TournamentTeam', (_message.Message,), {
+  'DESCRIPTOR' : _TOURNAMENTTEAM,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.TournamentTeam)
-  ))
+  })
 _sym_db.RegisterMessage(TournamentTeam)
 
-TournamentEvent = _reflection.GeneratedProtocolMessageType('TournamentEvent', (_message.Message,), dict(
-  DESCRIPTOR = _TOURNAMENTEVENT,
-  __module__ = 'cstrike15_gcmessages_pb2'
+TournamentEvent = _reflection.GeneratedProtocolMessageType('TournamentEvent', (_message.Message,), {
+  'DESCRIPTOR' : _TOURNAMENTEVENT,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.TournamentEvent)
-  ))
+  })
 _sym_db.RegisterMessage(TournamentEvent)
 
-GlobalStatistics = _reflection.GeneratedProtocolMessageType('GlobalStatistics', (_message.Message,), dict(
-  DESCRIPTOR = _GLOBALSTATISTICS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+GlobalStatistics = _reflection.GeneratedProtocolMessageType('GlobalStatistics', (_message.Message,), {
+  'DESCRIPTOR' : _GLOBALSTATISTICS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.GlobalStatistics)
-  ))
+  })
 _sym_db.RegisterMessage(GlobalStatistics)
 
-OperationalStatisticDescription = _reflection.GeneratedProtocolMessageType('OperationalStatisticDescription', (_message.Message,), dict(
-  DESCRIPTOR = _OPERATIONALSTATISTICDESCRIPTION,
-  __module__ = 'cstrike15_gcmessages_pb2'
+OperationalStatisticDescription = _reflection.GeneratedProtocolMessageType('OperationalStatisticDescription', (_message.Message,), {
+  'DESCRIPTOR' : _OPERATIONALSTATISTICDESCRIPTION,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.OperationalStatisticDescription)
-  ))
+  })
 _sym_db.RegisterMessage(OperationalStatisticDescription)
 
-OperationalStatisticElement = _reflection.GeneratedProtocolMessageType('OperationalStatisticElement', (_message.Message,), dict(
-  DESCRIPTOR = _OPERATIONALSTATISTICELEMENT,
-  __module__ = 'cstrike15_gcmessages_pb2'
+OperationalStatisticElement = _reflection.GeneratedProtocolMessageType('OperationalStatisticElement', (_message.Message,), {
+  'DESCRIPTOR' : _OPERATIONALSTATISTICELEMENT,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.OperationalStatisticElement)
-  ))
+  })
 _sym_db.RegisterMessage(OperationalStatisticElement)
 
-OperationalStatisticsPacket = _reflection.GeneratedProtocolMessageType('OperationalStatisticsPacket', (_message.Message,), dict(
-  DESCRIPTOR = _OPERATIONALSTATISTICSPACKET,
-  __module__ = 'cstrike15_gcmessages_pb2'
+OperationalStatisticsPacket = _reflection.GeneratedProtocolMessageType('OperationalStatisticsPacket', (_message.Message,), {
+  'DESCRIPTOR' : _OPERATIONALSTATISTICSPACKET,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.OperationalStatisticsPacket)
-  ))
+  })
 _sym_db.RegisterMessage(OperationalStatisticsPacket)
 
-PlayerRankingInfo = _reflection.GeneratedProtocolMessageType('PlayerRankingInfo', (_message.Message,), dict(
-  DESCRIPTOR = _PLAYERRANKINGINFO,
-  __module__ = 'cstrike15_gcmessages_pb2'
-  # @@protoc_insertion_point(class_scope:csgo.PlayerRankingInfo)
-  ))
-_sym_db.RegisterMessage(PlayerRankingInfo)
+OperationalVarValue = _reflection.GeneratedProtocolMessageType('OperationalVarValue', (_message.Message,), {
+  'DESCRIPTOR' : _OPERATIONALVARVALUE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.OperationalVarValue)
+  })
+_sym_db.RegisterMessage(OperationalVarValue)
 
-PlayerCommendationInfo = _reflection.GeneratedProtocolMessageType('PlayerCommendationInfo', (_message.Message,), dict(
-  DESCRIPTOR = _PLAYERCOMMENDATIONINFO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+PlayerRankingInfo = _reflection.GeneratedProtocolMessageType('PlayerRankingInfo', (_message.Message,), {
+
+  'PerMapRank' : _reflection.GeneratedProtocolMessageType('PerMapRank', (_message.Message,), {
+    'DESCRIPTOR' : _PLAYERRANKINGINFO_PERMAPRANK,
+    '__module__' : 'cstrike15_gcmessages_pb2'
+    # @@protoc_insertion_point(class_scope:csgo.PlayerRankingInfo.PerMapRank)
+    })
+  ,
+  'DESCRIPTOR' : _PLAYERRANKINGINFO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.PlayerRankingInfo)
+  })
+_sym_db.RegisterMessage(PlayerRankingInfo)
+_sym_db.RegisterMessage(PlayerRankingInfo.PerMapRank)
+
+PlayerCommendationInfo = _reflection.GeneratedProtocolMessageType('PlayerCommendationInfo', (_message.Message,), {
+  'DESCRIPTOR' : _PLAYERCOMMENDATIONINFO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.PlayerCommendationInfo)
-  ))
+  })
 _sym_db.RegisterMessage(PlayerCommendationInfo)
 
-PlayerMedalsInfo = _reflection.GeneratedProtocolMessageType('PlayerMedalsInfo', (_message.Message,), dict(
-  DESCRIPTOR = _PLAYERMEDALSINFO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+PlayerMedalsInfo = _reflection.GeneratedProtocolMessageType('PlayerMedalsInfo', (_message.Message,), {
+  'DESCRIPTOR' : _PLAYERMEDALSINFO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.PlayerMedalsInfo)
-  ))
+  })
 _sym_db.RegisterMessage(PlayerMedalsInfo)
 
-AccountActivity = _reflection.GeneratedProtocolMessageType('AccountActivity', (_message.Message,), dict(
-  DESCRIPTOR = _ACCOUNTACTIVITY,
-  __module__ = 'cstrike15_gcmessages_pb2'
+AccountActivity = _reflection.GeneratedProtocolMessageType('AccountActivity', (_message.Message,), {
+  'DESCRIPTOR' : _ACCOUNTACTIVITY,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.AccountActivity)
-  ))
+  })
 _sym_db.RegisterMessage(AccountActivity)
 
-TournamentMatchSetup = _reflection.GeneratedProtocolMessageType('TournamentMatchSetup', (_message.Message,), dict(
-  DESCRIPTOR = _TOURNAMENTMATCHSETUP,
-  __module__ = 'cstrike15_gcmessages_pb2'
+TournamentMatchSetup = _reflection.GeneratedProtocolMessageType('TournamentMatchSetup', (_message.Message,), {
+  'DESCRIPTOR' : _TOURNAMENTMATCHSETUP,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.TournamentMatchSetup)
-  ))
+  })
 _sym_db.RegisterMessage(TournamentMatchSetup)
 
-ServerHltvInfo = _reflection.GeneratedProtocolMessageType('ServerHltvInfo', (_message.Message,), dict(
-  DESCRIPTOR = _SERVERHLTVINFO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+ServerHltvInfo = _reflection.GeneratedProtocolMessageType('ServerHltvInfo', (_message.Message,), {
+  'DESCRIPTOR' : _SERVERHLTVINFO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.ServerHltvInfo)
-  ))
+  })
 _sym_db.RegisterMessage(ServerHltvInfo)
 
-IpAddressMask = _reflection.GeneratedProtocolMessageType('IpAddressMask', (_message.Message,), dict(
-  DESCRIPTOR = _IPADDRESSMASK,
-  __module__ = 'cstrike15_gcmessages_pb2'
+IpAddressMask = _reflection.GeneratedProtocolMessageType('IpAddressMask', (_message.Message,), {
+  'DESCRIPTOR' : _IPADDRESSMASK,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.IpAddressMask)
-  ))
+  })
 _sym_db.RegisterMessage(IpAddressMask)
 
-CMsgCsgoSteamUserStatChange = _reflection.GeneratedProtocolMessageType('CMsgCsgoSteamUserStatChange', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGCSGOSTEAMUSERSTATCHANGE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgCsgoSteamUserStatChange = _reflection.GeneratedProtocolMessageType('CMsgCsgoSteamUserStatChange', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGCSGOSTEAMUSERSTATCHANGE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgCsgoSteamUserStatChange)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgCsgoSteamUserStatChange)
 
-XpProgressData = _reflection.GeneratedProtocolMessageType('XpProgressData', (_message.Message,), dict(
-  DESCRIPTOR = _XPPROGRESSDATA,
-  __module__ = 'cstrike15_gcmessages_pb2'
+XpProgressData = _reflection.GeneratedProtocolMessageType('XpProgressData', (_message.Message,), {
+  'DESCRIPTOR' : _XPPROGRESSDATA,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.XpProgressData)
-  ))
+  })
 _sym_db.RegisterMessage(XpProgressData)
 
-MatchEndItemUpdates = _reflection.GeneratedProtocolMessageType('MatchEndItemUpdates', (_message.Message,), dict(
-  DESCRIPTOR = _MATCHENDITEMUPDATES,
-  __module__ = 'cstrike15_gcmessages_pb2'
+MatchEndItemUpdates = _reflection.GeneratedProtocolMessageType('MatchEndItemUpdates', (_message.Message,), {
+  'DESCRIPTOR' : _MATCHENDITEMUPDATES,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.MatchEndItemUpdates)
-  ))
+  })
 _sym_db.RegisterMessage(MatchEndItemUpdates)
 
-ScoreLeaderboardData = _reflection.GeneratedProtocolMessageType('ScoreLeaderboardData', (_message.Message,), dict(
+ScoreLeaderboardData = _reflection.GeneratedProtocolMessageType('ScoreLeaderboardData', (_message.Message,), {
 
-  Entry = _reflection.GeneratedProtocolMessageType('Entry', (_message.Message,), dict(
-    DESCRIPTOR = _SCORELEADERBOARDDATA_ENTRY,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'Entry' : _reflection.GeneratedProtocolMessageType('Entry', (_message.Message,), {
+    'DESCRIPTOR' : _SCORELEADERBOARDDATA_ENTRY,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.ScoreLeaderboardData.Entry)
-    ))
+    })
   ,
 
-  AccountEntries = _reflection.GeneratedProtocolMessageType('AccountEntries', (_message.Message,), dict(
-    DESCRIPTOR = _SCORELEADERBOARDDATA_ACCOUNTENTRIES,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'AccountEntries' : _reflection.GeneratedProtocolMessageType('AccountEntries', (_message.Message,), {
+    'DESCRIPTOR' : _SCORELEADERBOARDDATA_ACCOUNTENTRIES,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.ScoreLeaderboardData.AccountEntries)
-    ))
+    })
   ,
-  DESCRIPTOR = _SCORELEADERBOARDDATA,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _SCORELEADERBOARDDATA,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.ScoreLeaderboardData)
-  ))
+  })
 _sym_db.RegisterMessage(ScoreLeaderboardData)
 _sym_db.RegisterMessage(ScoreLeaderboardData.Entry)
 _sym_db.RegisterMessage(ScoreLeaderboardData.AccountEntries)
 
-PlayerQuestData = _reflection.GeneratedProtocolMessageType('PlayerQuestData', (_message.Message,), dict(
+PlayerQuestData = _reflection.GeneratedProtocolMessageType('PlayerQuestData', (_message.Message,), {
 
-  QuestItemData = _reflection.GeneratedProtocolMessageType('QuestItemData', (_message.Message,), dict(
-    DESCRIPTOR = _PLAYERQUESTDATA_QUESTITEMDATA,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'QuestItemData' : _reflection.GeneratedProtocolMessageType('QuestItemData', (_message.Message,), {
+    'DESCRIPTOR' : _PLAYERQUESTDATA_QUESTITEMDATA,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.PlayerQuestData.QuestItemData)
-    ))
+    })
   ,
-  DESCRIPTOR = _PLAYERQUESTDATA,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _PLAYERQUESTDATA,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.PlayerQuestData)
-  ))
+  })
 _sym_db.RegisterMessage(PlayerQuestData)
 _sym_db.RegisterMessage(PlayerQuestData.QuestItemData)
 
-DeepPlayerStatsEntry = _reflection.GeneratedProtocolMessageType('DeepPlayerStatsEntry', (_message.Message,), dict(
-  DESCRIPTOR = _DEEPPLAYERSTATSENTRY,
-  __module__ = 'cstrike15_gcmessages_pb2'
+DeepPlayerStatsEntry = _reflection.GeneratedProtocolMessageType('DeepPlayerStatsEntry', (_message.Message,), {
+  'DESCRIPTOR' : _DEEPPLAYERSTATSENTRY,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.DeepPlayerStatsEntry)
-  ))
+  })
 _sym_db.RegisterMessage(DeepPlayerStatsEntry)
 
-DeepPlayerMatchEvent = _reflection.GeneratedProtocolMessageType('DeepPlayerMatchEvent', (_message.Message,), dict(
-  DESCRIPTOR = _DEEPPLAYERMATCHEVENT,
-  __module__ = 'cstrike15_gcmessages_pb2'
+DeepPlayerMatchEvent = _reflection.GeneratedProtocolMessageType('DeepPlayerMatchEvent', (_message.Message,), {
+  'DESCRIPTOR' : _DEEPPLAYERMATCHEVENT,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.DeepPlayerMatchEvent)
-  ))
+  })
 _sym_db.RegisterMessage(DeepPlayerMatchEvent)
 
-CMsgGC_ServerQuestUpdateData = _reflection.GeneratedProtocolMessageType('CMsgGC_ServerQuestUpdateData', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGC_SERVERQUESTUPDATEDATA,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGC_ServerQuestUpdateData = _reflection.GeneratedProtocolMessageType('CMsgGC_ServerQuestUpdateData', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGC_SERVERQUESTUPDATEDATA,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGC_ServerQuestUpdateData)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGC_ServerQuestUpdateData)
 
-CMsgGCCStrike15_v2_MatchmakingGCOperationalStats = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGCOperationalStats', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGCOPERATIONALSTATS,
-  __module__ = 'cstrike15_gcmessages_pb2'
-  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingGCOperationalStats)
-  ))
-_sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingGCOperationalStats)
-
-CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERCONFIRM,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERCONFIRM,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm)
 
-CMsgGCCStrike15_v2_GC2ServerReservationUpdate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ServerReservationUpdate', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GC2SERVERRESERVATIONUPDATE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_GC2ServerReservationUpdate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ServerReservationUpdate', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GC2SERVERRESERVATIONUPDATE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GC2ServerReservationUpdate)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_GC2ServerReservationUpdate)
 
-CMsgGCCStrike15_v2_MatchmakingStart = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingStart', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGSTART,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingStart = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingStart', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGSTART,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingStart)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingStart)
 
-CMsgGCCStrike15_v2_MatchmakingStop = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingStop', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGSTOP,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingStop = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingStop', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGSTOP,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingStop)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingStop)
 
-CMsgGCCStrike15_v2_MatchmakingClient2ServerPing = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingClient2ServerPing', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGCLIENT2SERVERPING,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE_NOTE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note)
+  })
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note)
+
+CMsgGCCStrike15_v2_MatchmakingClient2ServerPing = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingClient2ServerPing', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGCLIENT2SERVERPING,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingClient2ServerPing)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingClient2ServerPing)
 
-CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate', (_message.Message,), dict(
-
-  Note = _reflection.GeneratedProtocolMessageType('Note', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE_NOTE,
-    __module__ = 'cstrike15_gcmessages_pb2'
-    # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate.Note)
-    ))
-  ,
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTUPDATE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate)
-_sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate.Note)
 
-CDataGCCStrike15_v2_TournamentMatchDraft = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_TournamentMatchDraft', (_message.Message,), dict(
+CDataGCCStrike15_v2_TournamentMatchDraft = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_TournamentMatchDraft', (_message.Message,), {
 
-  Entry = _reflection.GeneratedProtocolMessageType('Entry', (_message.Message,), dict(
-    DESCRIPTOR = _CDATAGCCSTRIKE15_V2_TOURNAMENTMATCHDRAFT_ENTRY,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'Entry' : _reflection.GeneratedProtocolMessageType('Entry', (_message.Message,), {
+    'DESCRIPTOR' : _CDATAGCCSTRIKE15_V2_TOURNAMENTMATCHDRAFT_ENTRY,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CDataGCCStrike15_v2_TournamentMatchDraft.Entry)
-    ))
+    })
   ,
-  DESCRIPTOR = _CDATAGCCSTRIKE15_V2_TOURNAMENTMATCHDRAFT,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CDATAGCCSTRIKE15_V2_TOURNAMENTMATCHDRAFT,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CDataGCCStrike15_v2_TournamentMatchDraft)
-  ))
+  })
 _sym_db.RegisterMessage(CDataGCCStrike15_v2_TournamentMatchDraft)
 _sym_db.RegisterMessage(CDataGCCStrike15_v2_TournamentMatchDraft.Entry)
 
-CPreMatchInfoData = _reflection.GeneratedProtocolMessageType('CPreMatchInfoData', (_message.Message,), dict(
+CPreMatchInfoData = _reflection.GeneratedProtocolMessageType('CPreMatchInfoData', (_message.Message,), {
 
-  TeamStats = _reflection.GeneratedProtocolMessageType('TeamStats', (_message.Message,), dict(
-    DESCRIPTOR = _CPREMATCHINFODATA_TEAMSTATS,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'TeamStats' : _reflection.GeneratedProtocolMessageType('TeamStats', (_message.Message,), {
+    'DESCRIPTOR' : _CPREMATCHINFODATA_TEAMSTATS,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CPreMatchInfoData.TeamStats)
-    ))
+    })
   ,
-  DESCRIPTOR = _CPREMATCHINFODATA,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CPREMATCHINFODATA,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CPreMatchInfoData)
-  ))
+  })
 _sym_db.RegisterMessage(CPreMatchInfoData)
 _sym_db.RegisterMessage(CPreMatchInfoData.TeamStats)
 
-CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2SERVERRESERVE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve)
 
-CMsgGCCStrike15_v2_MatchmakingServerReservationResponse = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingServerReservationResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERRESERVATIONRESPONSE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingServerReservationResponse = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingServerReservationResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERRESERVATIONRESPONSE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingServerReservationResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingServerReservationResponse)
 
-CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTRESERVE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTRESERVE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve)
 
-CMsgGCCStrike15_v2_MatchmakingServerRoundStats = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingServerRoundStats', (_message.Message,), dict(
+CMsgGCCStrike15_v2_MatchmakingServerRoundStats = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingServerRoundStats', (_message.Message,), {
 
-  DropInfo = _reflection.GeneratedProtocolMessageType('DropInfo', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS_DROPINFO,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'DropInfo' : _reflection.GeneratedProtocolMessageType('DropInfo', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS_DROPINFO,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingServerRoundStats.DropInfo)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGSERVERROUNDSTATS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingServerRoundStats)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingServerRoundStats)
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingServerRoundStats.DropInfo)
 
-CMsgGCCStrike15_v2_MatchmakingClient2GCHello = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingClient2GCHello', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGCLIENT2GCHELLO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingClient2GCHello = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingClient2GCHello', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGCLIENT2GCHELLO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingClient2GCHello)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingClient2GCHello)
 
-CMsgGCCStrike15_v2_MatchmakingGC2ClientHello = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ClientHello', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTHELLO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingGC2ClientHello = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ClientHello', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTHELLO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientHello)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingGC2ClientHello)
 
-CMsgGCCStrike15_v2_AccountPrivacySettings = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_AccountPrivacySettings', (_message.Message,), dict(
+CMsgGCCStrike15_v2_AccountPrivacySettings = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_AccountPrivacySettings', (_message.Message,), {
 
-  Setting = _reflection.GeneratedProtocolMessageType('Setting', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_V2_ACCOUNTPRIVACYSETTINGS_SETTING,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'Setting' : _reflection.GeneratedProtocolMessageType('Setting', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_ACCOUNTPRIVACYSETTINGS_SETTING,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_AccountPrivacySettings.Setting)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_ACCOUNTPRIVACYSETTINGS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_ACCOUNTPRIVACYSETTINGS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_AccountPrivacySettings)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_AccountPrivacySettings)
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_AccountPrivacySettings.Setting)
 
-CMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTABANDON,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTABANDON,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon)
 
-CMsgGCCStrike15_v2_ClientGCRankUpdate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientGCRankUpdate', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTGCRANKUPDATE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientGCRankUpdate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientGCRankUpdate', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTGCRANKUPDATE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientGCRankUpdate)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientGCRankUpdate)
 
-CMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHMAKINGOPERATOR2GCBLOGUPDATE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGOPERATOR2GCBLOGUPDATE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate)
 
-CMsgGCCStrike15_v2_ServerNotificationForUserPenalty = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ServerNotificationForUserPenalty', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_SERVERNOTIFICATIONFORUSERPENALTY,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ServerNotificationForUserPenalty = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ServerNotificationForUserPenalty', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_SERVERNOTIFICATIONFORUSERPENALTY,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ServerNotificationForUserPenalty)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ServerNotificationForUserPenalty)
 
-CMsgGCCStrike15_v2_ClientReportPlayer = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientReportPlayer', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREPORTPLAYER,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientReportPlayer = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientReportPlayer', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREPORTPLAYER,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientReportPlayer)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientReportPlayer)
 
-CMsgGCCStrike15_v2_ClientCommendPlayer = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientCommendPlayer', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTCOMMENDPLAYER,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientCommendPlayer = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientCommendPlayer', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTCOMMENDPLAYER,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientCommendPlayer)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientCommendPlayer)
 
-CMsgGCCStrike15_v2_ClientReportServer = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientReportServer', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREPORTSERVER,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientReportServer = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientReportServer', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREPORTSERVER,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientReportServer)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientReportServer)
 
-CMsgGCCStrike15_v2_ClientReportResponse = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientReportResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREPORTRESPONSE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientReportResponse = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientReportResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREPORTRESPONSE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientReportResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientReportResponse)
 
-CMsgGCCStrike15_v2_ClientRequestWatchInfoFriends = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestWatchInfoFriends', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREQUESTWATCHINFOFRIENDS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientRequestWatchInfoFriends = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestWatchInfoFriends', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREQUESTWATCHINFOFRIENDS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientRequestWatchInfoFriends)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientRequestWatchInfoFriends)
 
-WatchableMatchInfo = _reflection.GeneratedProtocolMessageType('WatchableMatchInfo', (_message.Message,), dict(
-  DESCRIPTOR = _WATCHABLEMATCHINFO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+WatchableMatchInfo = _reflection.GeneratedProtocolMessageType('WatchableMatchInfo', (_message.Message,), {
+  'DESCRIPTOR' : _WATCHABLEMATCHINFO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.WatchableMatchInfo)
-  ))
+  })
 _sym_db.RegisterMessage(WatchableMatchInfo)
 
-CMsgGCCStrike15_v2_ClientRequestJoinFriendData = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestJoinFriendData', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREQUESTJOINFRIENDDATA,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientRequestJoinFriendData = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestJoinFriendData', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREQUESTJOINFRIENDDATA,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientRequestJoinFriendData)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientRequestJoinFriendData)
 
-CMsgGCCStrike15_v2_ClientRequestJoinServerData = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestJoinServerData', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREQUESTJOINSERVERDATA,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientRequestJoinServerData = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestJoinServerData', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREQUESTJOINSERVERDATA,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientRequestJoinServerData)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientRequestJoinServerData)
 
-CMsgGCCstrike15_v2_ClientRequestNewMission = _reflection.GeneratedProtocolMessageType('CMsgGCCstrike15_v2_ClientRequestNewMission', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREQUESTNEWMISSION,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCstrike15_v2_ClientRequestNewMission = _reflection.GeneratedProtocolMessageType('CMsgGCCstrike15_v2_ClientRequestNewMission', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREQUESTNEWMISSION,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCstrike15_v2_ClientRequestNewMission)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCstrike15_v2_ClientRequestNewMission)
 
-CMsgGCCstrike15_v2_ClientRedeemMissionReward = _reflection.GeneratedProtocolMessageType('CMsgGCCstrike15_v2_ClientRedeemMissionReward', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREDEEMMISSIONREWARD,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCstrike15_v2_ClientRedeemMissionReward = _reflection.GeneratedProtocolMessageType('CMsgGCCstrike15_v2_ClientRedeemMissionReward', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREDEEMMISSIONREWARD,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCstrike15_v2_ClientRedeemMissionReward)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCstrike15_v2_ClientRedeemMissionReward)
 
-CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded = _reflection.GeneratedProtocolMessageType('CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GC2SERVERNOTIFYXPREWARDED,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCstrike15_v2_ClientRedeemFreeReward = _reflection.GeneratedProtocolMessageType('CMsgGCCstrike15_v2_ClientRedeemFreeReward', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREDEEMFREEREWARD,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCstrike15_v2_ClientRedeemFreeReward)
+  })
+_sym_db.RegisterMessage(CMsgGCCstrike15_v2_ClientRedeemFreeReward)
+
+CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded = _reflection.GeneratedProtocolMessageType('CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GC2SERVERNOTIFYXPREWARDED,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded)
 
-CMsgGCCStrike15_ClientDeepStats = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_ClientDeepStats', (_message.Message,), dict(
+CMsgGCCStrike15_v2_ClientNetworkConfig = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientNetworkConfig', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTNETWORKCONFIG,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientNetworkConfig)
+  })
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientNetworkConfig)
 
-  DeepStatsRange = _reflection.GeneratedProtocolMessageType('DeepStatsRange', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_CLIENTDEEPSTATS_DEEPSTATSRANGE,
-    __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_ClientDeepStats = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_ClientDeepStats', (_message.Message,), {
+
+  'DeepStatsRange' : _reflection.GeneratedProtocolMessageType('DeepStatsRange', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_CLIENTDEEPSTATS_DEEPSTATSRANGE,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_ClientDeepStats.DeepStatsRange)
-    ))
+    })
   ,
 
-  DeepStatsMatch = _reflection.GeneratedProtocolMessageType('DeepStatsMatch', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_CLIENTDEEPSTATS_DEEPSTATSMATCH,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'DeepStatsMatch' : _reflection.GeneratedProtocolMessageType('DeepStatsMatch', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_CLIENTDEEPSTATS_DEEPSTATSMATCH,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_ClientDeepStats.DeepStatsMatch)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGGCCSTRIKE15_CLIENTDEEPSTATS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_CLIENTDEEPSTATS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_ClientDeepStats)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_ClientDeepStats)
 _sym_db.RegisterMessage(CMsgGCCStrike15_ClientDeepStats.DeepStatsRange)
 _sym_db.RegisterMessage(CMsgGCCStrike15_ClientDeepStats.DeepStatsMatch)
 
-CMsgGCCStrike15_v2_WatchInfoUsers = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_WatchInfoUsers', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_WATCHINFOUSERS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_WatchInfoUsers = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_WatchInfoUsers', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_WATCHINFOUSERS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_WatchInfoUsers)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_WatchInfoUsers)
 
-CMsgGCCStrike15_v2_ClientRequestPlayersProfile = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestPlayersProfile', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREQUESTPLAYERSPROFILE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientRequestPlayersProfile = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestPlayersProfile', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREQUESTPLAYERSPROFILE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientRequestPlayersProfile)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientRequestPlayersProfile)
 
-CMsgGCCStrike15_v2_PlayersProfile = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_PlayersProfile', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_PLAYERSPROFILE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_PlayersProfile = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_PlayersProfile', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PLAYERSPROFILE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_PlayersProfile)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_PlayersProfile)
 
-CMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASEUPDATE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_PremierSeasonSummary = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_PremierSeasonSummary', (_message.Message,), {
+
+  'DataPerWeek' : _reflection.GeneratedProtocolMessageType('DataPerWeek', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY_DATAPERWEEK,
+    '__module__' : 'cstrike15_gcmessages_pb2'
+    # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerWeek)
+    })
+  ,
+
+  'DataPerMap' : _reflection.GeneratedProtocolMessageType('DataPerMap', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY_DATAPERMAP,
+    '__module__' : 'cstrike15_gcmessages_pb2'
+    # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap)
+    })
+  ,
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PREMIERSEASONSUMMARY,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_PremierSeasonSummary)
+  })
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_PremierSeasonSummary)
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerWeek)
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap)
+
+CMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASEUPDATE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate)
 
-CMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASEASSIGNMENT,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASEASSIGNMENT,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_PlayerOverwatchCaseAssignment)
 
-CMsgGCCStrike15_v2_PlayerOverwatchCaseStatus = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_PlayerOverwatchCaseStatus', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASESTATUS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_PlayerOverwatchCaseStatus = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_PlayerOverwatchCaseStatus', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PLAYEROVERWATCHCASESTATUS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_PlayerOverwatchCaseStatus)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_PlayerOverwatchCaseStatus)
 
-CClientHeaderOverwatchEvidence = _reflection.GeneratedProtocolMessageType('CClientHeaderOverwatchEvidence', (_message.Message,), dict(
-  DESCRIPTOR = _CCLIENTHEADEROVERWATCHEVIDENCE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CClientHeaderOverwatchEvidence = _reflection.GeneratedProtocolMessageType('CClientHeaderOverwatchEvidence', (_message.Message,), {
+  'DESCRIPTOR' : _CCLIENTHEADEROVERWATCHEVIDENCE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CClientHeaderOverwatchEvidence)
-  ))
+  })
 _sym_db.RegisterMessage(CClientHeaderOverwatchEvidence)
 
-CMsgGCCStrike15_v2_GC2ClientTextMsg = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ClientTextMsg', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GC2CLIENTTEXTMSG,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_GC2ClientTextMsg = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ClientTextMsg', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GC2CLIENTTEXTMSG,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GC2ClientTextMsg)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_GC2ClientTextMsg)
 
-CMsgGCCStrike15_v2_Client2GCTextMsg = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Client2GCTextMsg', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENT2GCTEXTMSG,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_Client2GCTextMsg = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Client2GCTextMsg', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENT2GCTEXTMSG,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Client2GCTextMsg)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Client2GCTextMsg)
 
-CMsgGCCStrike15_v2_MatchEndRunRewardDrops = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchEndRunRewardDrops', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHENDRUNREWARDDROPS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchEndRunRewardDrops = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchEndRunRewardDrops', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHENDRUNREWARDDROPS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchEndRunRewardDrops)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchEndRunRewardDrops)
 
-CEconItemPreviewDataBlock = _reflection.GeneratedProtocolMessageType('CEconItemPreviewDataBlock', (_message.Message,), dict(
+CEconItemPreviewDataBlock = _reflection.GeneratedProtocolMessageType('CEconItemPreviewDataBlock', (_message.Message,), {
 
-  Sticker = _reflection.GeneratedProtocolMessageType('Sticker', (_message.Message,), dict(
-    DESCRIPTOR = _CECONITEMPREVIEWDATABLOCK_STICKER,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'Sticker' : _reflection.GeneratedProtocolMessageType('Sticker', (_message.Message,), {
+    'DESCRIPTOR' : _CECONITEMPREVIEWDATABLOCK_STICKER,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CEconItemPreviewDataBlock.Sticker)
-    ))
+    })
   ,
-  DESCRIPTOR = _CECONITEMPREVIEWDATABLOCK,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CECONITEMPREVIEWDATABLOCK,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CEconItemPreviewDataBlock)
-  ))
+  })
 _sym_db.RegisterMessage(CEconItemPreviewDataBlock)
 _sym_db.RegisterMessage(CEconItemPreviewDataBlock.Sticker)
 
-CMsgGCCStrike15_v2_MatchEndRewardDropsNotification = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchEndRewardDropsNotification', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHENDREWARDDROPSNOTIFICATION,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchEndRewardDropsNotification = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchEndRewardDropsNotification', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHENDREWARDDROPSNOTIFICATION,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchEndRewardDropsNotification)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchEndRewardDropsNotification)
 
-CMsgItemAcknowledged = _reflection.GeneratedProtocolMessageType('CMsgItemAcknowledged', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGITEMACKNOWLEDGED,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgItemAcknowledged = _reflection.GeneratedProtocolMessageType('CMsgItemAcknowledged', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGITEMACKNOWLEDGED,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgItemAcknowledged)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgItemAcknowledged)
 
-CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENT2GCECONPREVIEWDATABLOCKREQUEST,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENT2GCECONPREVIEWDATABLOCKREQUEST,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockRequest)
 
-CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENT2GCECONPREVIEWDATABLOCKRESPONSE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENT2GCECONPREVIEWDATABLOCKRESPONSE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse)
 
-CMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTCURRENTLIVEGAMES,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTCURRENTLIVEGAMES,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchListRequestCurrentLiveGames)
 
-CMsgGCCStrike15_v2_MatchListRequestLiveGameForUser = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchListRequestLiveGameForUser', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTLIVEGAMEFORUSER,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchListRequestLiveGameForUser = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchListRequestLiveGameForUser', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTLIVEGAMEFORUSER,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchListRequestLiveGameForUser)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchListRequestLiveGameForUser)
 
-CMsgGCCStrike15_v2_MatchListRequestRecentUserGames = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchListRequestRecentUserGames', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTRECENTUSERGAMES,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchListRequestRecentUserGames = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchListRequestRecentUserGames', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTRECENTUSERGAMES,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchListRequestRecentUserGames)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchListRequestRecentUserGames)
 
-CMsgGCCStrike15_v2_MatchListRequestTournamentGames = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchListRequestTournamentGames', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTTOURNAMENTGAMES,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchListRequestTournamentGames = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchListRequestTournamentGames', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTTOURNAMENTGAMES,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchListRequestTournamentGames)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchListRequestTournamentGames)
 
-CMsgGCCStrike15_v2_MatchListRequestFullGameInfo = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchListRequestFullGameInfo', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTFULLGAMEINFO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchListRequestFullGameInfo = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchListRequestFullGameInfo', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHLISTREQUESTFULLGAMEINFO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchListRequestFullGameInfo)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchListRequestFullGameInfo)
 
-CDataGCCStrike15_v2_MatchInfo = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_MatchInfo', (_message.Message,), dict(
-  DESCRIPTOR = _CDATAGCCSTRIKE15_V2_MATCHINFO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CDataGCCStrike15_v2_MatchInfo = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_MatchInfo', (_message.Message,), {
+  'DESCRIPTOR' : _CDATAGCCSTRIKE15_V2_MATCHINFO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CDataGCCStrike15_v2_MatchInfo)
-  ))
+  })
 _sym_db.RegisterMessage(CDataGCCStrike15_v2_MatchInfo)
 
-CDataGCCStrike15_v2_TournamentGroupTeam = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_TournamentGroupTeam', (_message.Message,), dict(
-  DESCRIPTOR = _CDATAGCCSTRIKE15_V2_TOURNAMENTGROUPTEAM,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CDataGCCStrike15_v2_TournamentGroupTeam = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_TournamentGroupTeam', (_message.Message,), {
+  'DESCRIPTOR' : _CDATAGCCSTRIKE15_V2_TOURNAMENTGROUPTEAM,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CDataGCCStrike15_v2_TournamentGroupTeam)
-  ))
+  })
 _sym_db.RegisterMessage(CDataGCCStrike15_v2_TournamentGroupTeam)
 
-CDataGCCStrike15_v2_TournamentGroup = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_TournamentGroup', (_message.Message,), dict(
+CDataGCCStrike15_v2_TournamentGroup = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_TournamentGroup', (_message.Message,), {
 
-  Picks = _reflection.GeneratedProtocolMessageType('Picks', (_message.Message,), dict(
-    DESCRIPTOR = _CDATAGCCSTRIKE15_V2_TOURNAMENTGROUP_PICKS,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'Picks' : _reflection.GeneratedProtocolMessageType('Picks', (_message.Message,), {
+    'DESCRIPTOR' : _CDATAGCCSTRIKE15_V2_TOURNAMENTGROUP_PICKS,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CDataGCCStrike15_v2_TournamentGroup.Picks)
-    ))
+    })
   ,
-  DESCRIPTOR = _CDATAGCCSTRIKE15_V2_TOURNAMENTGROUP,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CDATAGCCSTRIKE15_V2_TOURNAMENTGROUP,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CDataGCCStrike15_v2_TournamentGroup)
-  ))
+  })
 _sym_db.RegisterMessage(CDataGCCStrike15_v2_TournamentGroup)
 _sym_db.RegisterMessage(CDataGCCStrike15_v2_TournamentGroup.Picks)
 
-CDataGCCStrike15_v2_TournamentSection = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_TournamentSection', (_message.Message,), dict(
-  DESCRIPTOR = _CDATAGCCSTRIKE15_V2_TOURNAMENTSECTION,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CDataGCCStrike15_v2_TournamentSection = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_TournamentSection', (_message.Message,), {
+  'DESCRIPTOR' : _CDATAGCCSTRIKE15_V2_TOURNAMENTSECTION,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CDataGCCStrike15_v2_TournamentSection)
-  ))
+  })
 _sym_db.RegisterMessage(CDataGCCStrike15_v2_TournamentSection)
 
-CDataGCCStrike15_v2_TournamentInfo = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_TournamentInfo', (_message.Message,), dict(
-  DESCRIPTOR = _CDATAGCCSTRIKE15_V2_TOURNAMENTINFO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CDataGCCStrike15_v2_TournamentInfo = _reflection.GeneratedProtocolMessageType('CDataGCCStrike15_v2_TournamentInfo', (_message.Message,), {
+  'DESCRIPTOR' : _CDATAGCCSTRIKE15_V2_TOURNAMENTINFO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CDataGCCStrike15_v2_TournamentInfo)
-  ))
+  })
 _sym_db.RegisterMessage(CDataGCCStrike15_v2_TournamentInfo)
 
-CMsgGCCStrike15_v2_MatchList = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchList', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_MATCHLIST,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_MatchList = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchList', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHLIST,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchList)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchList)
 
-CMsgGCCStrike15_v2_Predictions = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Predictions', (_message.Message,), dict(
+CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHLISTTOURNAMENTOPERATORMGMT,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt)
+  })
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt)
 
-  GroupMatchTeamPick = _reflection.GeneratedProtocolMessageType('GroupMatchTeamPick', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_V2_PREDICTIONS_GROUPMATCHTEAMPICK,
-    __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_Predictions = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Predictions', (_message.Message,), {
+
+  'GroupMatchTeamPick' : _reflection.GeneratedProtocolMessageType('GroupMatchTeamPick', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PREDICTIONS_GROUPMATCHTEAMPICK,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Predictions.GroupMatchTeamPick)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_PREDICTIONS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PREDICTIONS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Predictions)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Predictions)
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Predictions.GroupMatchTeamPick)
 
-CMsgGCCStrike15_v2_Fantasy = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Fantasy', (_message.Message,), dict(
+CMsgGCCStrike15_v2_Fantasy = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Fantasy', (_message.Message,), {
 
-  FantasySlot = _reflection.GeneratedProtocolMessageType('FantasySlot', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYSLOT,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'FantasySlot' : _reflection.GeneratedProtocolMessageType('FantasySlot', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYSLOT,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Fantasy.FantasySlot)
-    ))
+    })
   ,
 
-  FantasyTeam = _reflection.GeneratedProtocolMessageType('FantasyTeam', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYTEAM,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'FantasyTeam' : _reflection.GeneratedProtocolMessageType('FantasyTeam', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_FANTASY_FANTASYTEAM,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Fantasy.FantasyTeam)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_FANTASY,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_FANTASY,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Fantasy)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Fantasy)
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Fantasy.FantasySlot)
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Fantasy.FantasyTeam)
 
-CAttribute_String = _reflection.GeneratedProtocolMessageType('CAttribute_String', (_message.Message,), dict(
-  DESCRIPTOR = _CATTRIBUTE_STRING,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CAttribute_String = _reflection.GeneratedProtocolMessageType('CAttribute_String', (_message.Message,), {
+  'DESCRIPTOR' : _CATTRIBUTE_STRING,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CAttribute_String)
-  ))
+  })
 _sym_db.RegisterMessage(CAttribute_String)
 
-CMsgCStrike15Welcome = _reflection.GeneratedProtocolMessageType('CMsgCStrike15Welcome', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGCSTRIKE15WELCOME,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgLegacySource1ClientWelcome = _reflection.GeneratedProtocolMessageType('CMsgLegacySource1ClientWelcome', (_message.Message,), {
+
+  'Location' : _reflection.GeneratedProtocolMessageType('Location', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGLEGACYSOURCE1CLIENTWELCOME_LOCATION,
+    '__module__' : 'cstrike15_gcmessages_pb2'
+    # @@protoc_insertion_point(class_scope:csgo.CMsgLegacySource1ClientWelcome.Location)
+    })
+  ,
+  'DESCRIPTOR' : _CMSGLEGACYSOURCE1CLIENTWELCOME,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgLegacySource1ClientWelcome)
+  })
+_sym_db.RegisterMessage(CMsgLegacySource1ClientWelcome)
+_sym_db.RegisterMessage(CMsgLegacySource1ClientWelcome.Location)
+
+CMsgCStrike15Welcome = _reflection.GeneratedProtocolMessageType('CMsgCStrike15Welcome', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGCSTRIKE15WELCOME,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgCStrike15Welcome)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgCStrike15Welcome)
 
-CMsgGCCStrike15_v2_ClientVarValueNotificationInfo = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientVarValueNotificationInfo', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTVARVALUENOTIFICATIONINFO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientVarValueNotificationInfo = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientVarValueNotificationInfo', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTVARVALUENOTIFICATIONINFO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientVarValueNotificationInfo)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientVarValueNotificationInfo)
 
-CMsgGCCStrike15_v2_ServerVarValueNotificationInfo = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ServerVarValueNotificationInfo', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_SERVERVARVALUENOTIFICATIONINFO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ServerVarValueNotificationInfo = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ServerVarValueNotificationInfo', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_SERVERVARVALUENOTIFICATIONINFO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ServerVarValueNotificationInfo)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ServerVarValueNotificationInfo)
 
-CMsgGCCStrike15_v2_GiftsLeaderboardRequest = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GiftsLeaderboardRequest', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDREQUEST,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_GiftsLeaderboardRequest = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GiftsLeaderboardRequest', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDREQUEST,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GiftsLeaderboardRequest)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_GiftsLeaderboardRequest)
 
-CMsgGCCStrike15_v2_GiftsLeaderboardResponse = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GiftsLeaderboardResponse', (_message.Message,), dict(
+CMsgGCCStrike15_v2_GiftsLeaderboardResponse = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GiftsLeaderboardResponse', (_message.Message,), {
 
-  GiftLeaderboardEntry = _reflection.GeneratedProtocolMessageType('GiftLeaderboardEntry', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDRESPONSE_GIFTLEADERBOARDENTRY,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'GiftLeaderboardEntry' : _reflection.GeneratedProtocolMessageType('GiftLeaderboardEntry', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDRESPONSE_GIFTLEADERBOARDENTRY,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GiftsLeaderboardResponse.GiftLeaderboardEntry)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDRESPONSE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GIFTSLEADERBOARDRESPONSE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GiftsLeaderboardResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_GiftsLeaderboardResponse)
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_GiftsLeaderboardResponse.GiftLeaderboardEntry)
 
-CMsgGCCStrike15_v2_ClientSubmitSurveyVote = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientSubmitSurveyVote', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTSUBMITSURVEYVOTE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientSubmitSurveyVote = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientSubmitSurveyVote', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTSUBMITSURVEYVOTE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientSubmitSurveyVote)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientSubmitSurveyVote)
 
-CMsgGCCStrike15_v2_Server2GCClientValidate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Server2GCClientValidate', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_SERVER2GCCLIENTVALIDATE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_Server2GCClientValidate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Server2GCClientValidate', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_SERVER2GCCLIENTVALIDATE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Server2GCClientValidate)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Server2GCClientValidate)
 
-CMsgGCCStrike15_v2_GC2ClientTournamentInfo = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ClientTournamentInfo', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GC2CLIENTTOURNAMENTINFO,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_GC2ClientTournamentInfo = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ClientTournamentInfo', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GC2CLIENTTOURNAMENTINFO,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GC2ClientTournamentInfo)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_GC2ClientTournamentInfo)
 
-CSOEconCoupon = _reflection.GeneratedProtocolMessageType('CSOEconCoupon', (_message.Message,), dict(
-  DESCRIPTOR = _CSOECONCOUPON,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CSOEconCoupon = _reflection.GeneratedProtocolMessageType('CSOEconCoupon', (_message.Message,), {
+  'DESCRIPTOR' : _CSOECONCOUPON,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOEconCoupon)
-  ))
+  })
 _sym_db.RegisterMessage(CSOEconCoupon)
 
-CSOQuestProgress = _reflection.GeneratedProtocolMessageType('CSOQuestProgress', (_message.Message,), dict(
-  DESCRIPTOR = _CSOQUESTPROGRESS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CSOAccountItemPersonalStore = _reflection.GeneratedProtocolMessageType('CSOAccountItemPersonalStore', (_message.Message,), {
+  'DESCRIPTOR' : _CSOACCOUNTITEMPERSONALSTORE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CSOAccountItemPersonalStore)
+  })
+_sym_db.RegisterMessage(CSOAccountItemPersonalStore)
+
+CSOAccountXpShop = _reflection.GeneratedProtocolMessageType('CSOAccountXpShop', (_message.Message,), {
+  'DESCRIPTOR' : _CSOACCOUNTXPSHOP,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CSOAccountXpShop)
+  })
+_sym_db.RegisterMessage(CSOAccountXpShop)
+
+CSOAccountKeychainRemoveToolCharges = _reflection.GeneratedProtocolMessageType('CSOAccountKeychainRemoveToolCharges', (_message.Message,), {
+  'DESCRIPTOR' : _CSOACCOUNTKEYCHAINREMOVETOOLCHARGES,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CSOAccountKeychainRemoveToolCharges)
+  })
+_sym_db.RegisterMessage(CSOAccountKeychainRemoveToolCharges)
+
+CSOQuestProgress = _reflection.GeneratedProtocolMessageType('CSOQuestProgress', (_message.Message,), {
+  'DESCRIPTOR' : _CSOQUESTPROGRESS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOQuestProgress)
-  ))
+  })
 _sym_db.RegisterMessage(CSOQuestProgress)
 
-CSOAccountSeasonalOperation = _reflection.GeneratedProtocolMessageType('CSOAccountSeasonalOperation', (_message.Message,), dict(
-  DESCRIPTOR = _CSOACCOUNTSEASONALOPERATION,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CSOAccountSeasonalOperation = _reflection.GeneratedProtocolMessageType('CSOAccountSeasonalOperation', (_message.Message,), {
+  'DESCRIPTOR' : _CSOACCOUNTSEASONALOPERATION,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOAccountSeasonalOperation)
-  ))
+  })
 _sym_db.RegisterMessage(CSOAccountSeasonalOperation)
 
-CSOPersonaDataPublic = _reflection.GeneratedProtocolMessageType('CSOPersonaDataPublic', (_message.Message,), dict(
-  DESCRIPTOR = _CSOPERSONADATAPUBLIC,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CSOAccountRecurringSubscription = _reflection.GeneratedProtocolMessageType('CSOAccountRecurringSubscription', (_message.Message,), {
+  'DESCRIPTOR' : _CSOACCOUNTRECURRINGSUBSCRIPTION,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CSOAccountRecurringSubscription)
+  })
+_sym_db.RegisterMessage(CSOAccountRecurringSubscription)
+
+CSOGameAccountSteamChina = _reflection.GeneratedProtocolMessageType('CSOGameAccountSteamChina', (_message.Message,), {
+  'DESCRIPTOR' : _CSOGAMEACCOUNTSTEAMCHINA,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CSOGameAccountSteamChina)
+  })
+_sym_db.RegisterMessage(CSOGameAccountSteamChina)
+
+CSOPersonaDataPublic = _reflection.GeneratedProtocolMessageType('CSOPersonaDataPublic', (_message.Message,), {
+  'DESCRIPTOR' : _CSOPERSONADATAPUBLIC,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CSOPersonaDataPublic)
-  ))
+  })
 _sym_db.RegisterMessage(CSOPersonaDataPublic)
 
-CMsgGC_GlobalGame_Subscribe = _reflection.GeneratedProtocolMessageType('CMsgGC_GlobalGame_Subscribe', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGC_GLOBALGAME_SUBSCRIBE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CSOAccountRecurringMission = _reflection.GeneratedProtocolMessageType('CSOAccountRecurringMission', (_message.Message,), {
+  'DESCRIPTOR' : _CSOACCOUNTRECURRINGMISSION,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CSOAccountRecurringMission)
+  })
+_sym_db.RegisterMessage(CSOAccountRecurringMission)
+
+CMsgGCCStrike15_v2_GC2ClientNotifyXPShop = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ClientNotifyXPShop', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GC2CLIENTNOTIFYXPSHOP,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GC2ClientNotifyXPShop)
+  })
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_GC2ClientNotifyXPShop)
+
+CMsgGCCStrike15_v2_Client2GcAckXPShopTracks = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Client2GcAckXPShopTracks', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENT2GCACKXPSHOPTRACKS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Client2GcAckXPShopTracks)
+  })
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_Client2GcAckXPShopTracks)
+
+CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_MATCHMAKINGGC2CLIENTSEARCHSTATS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats)
+  })
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats)
+
+CMsgGC_GlobalGame_Subscribe = _reflection.GeneratedProtocolMessageType('CMsgGC_GlobalGame_Subscribe', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGC_GLOBALGAME_SUBSCRIBE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGC_GlobalGame_Subscribe)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGC_GlobalGame_Subscribe)
 
-CMsgGC_GlobalGame_Unsubscribe = _reflection.GeneratedProtocolMessageType('CMsgGC_GlobalGame_Unsubscribe', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGC_GLOBALGAME_UNSUBSCRIBE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGC_GlobalGame_Unsubscribe = _reflection.GeneratedProtocolMessageType('CMsgGC_GlobalGame_Unsubscribe', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGC_GLOBALGAME_UNSUBSCRIBE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGC_GlobalGame_Unsubscribe)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGC_GlobalGame_Unsubscribe)
 
-CMsgGC_GlobalGame_Play = _reflection.GeneratedProtocolMessageType('CMsgGC_GlobalGame_Play', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGC_GLOBALGAME_PLAY,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGC_GlobalGame_Play = _reflection.GeneratedProtocolMessageType('CMsgGC_GlobalGame_Play', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGC_GLOBALGAME_PLAY,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGC_GlobalGame_Play)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGC_GlobalGame_Play)
 
-CMsgGCCStrike15_v2_AcknowledgePenalty = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_AcknowledgePenalty', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_ACKNOWLEDGEPENALTY,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_AcknowledgePenalty = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_AcknowledgePenalty', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_ACKNOWLEDGEPENALTY,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_AcknowledgePenalty)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_AcknowledgePenalty)
 
-CMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENT2GCREQUESTPRESTIGECOIN,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENT2GCREQUESTPRESTIGECOIN,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Client2GCRequestPrestigeCoin)
 
-CMsgGCCStrike15_v2_Client2GCStreamUnlock = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Client2GCStreamUnlock', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENT2GCSTREAMUNLOCK,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_Client2GCStreamUnlock = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Client2GCStreamUnlock', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENT2GCSTREAMUNLOCK,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Client2GCStreamUnlock)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Client2GCStreamUnlock)
 
-CMsgGCCStrike15_v2_ClientToGCRequestElevate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientToGCRequestElevate', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTTOGCREQUESTELEVATE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientToGCRequestElevate = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientToGCRequestElevate', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTTOGCREQUESTELEVATE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientToGCRequestElevate)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientToGCRequestElevate)
 
-CMsgGCCStrike15_v2_ClientToGCChat = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientToGCChat', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTTOGCCHAT,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientToGCChat = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientToGCChat', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTTOGCCHAT,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientToGCChat)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientToGCChat)
 
-CMsgGCCStrike15_v2_GCToClientChat = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GCToClientChat', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GCTOCLIENTCHAT,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_GCToClientChat = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GCToClientChat', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GCTOCLIENTCHAT,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GCToClientChat)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_GCToClientChat)
 
-CMsgGCCStrike15_v2_ClientAuthKeyCode = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientAuthKeyCode', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTAUTHKEYCODE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientAuthKeyCode = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientAuthKeyCode', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTAUTHKEYCODE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientAuthKeyCode)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientAuthKeyCode)
 
-CMsgGCCStrike15_GotvSyncPacket = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_GotvSyncPacket', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_GOTVSYNCPACKET,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_GotvSyncPacket = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_GotvSyncPacket', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_GOTVSYNCPACKET,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_GotvSyncPacket)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_GotvSyncPacket)
 
-PlayerDecalDigitalSignature = _reflection.GeneratedProtocolMessageType('PlayerDecalDigitalSignature', (_message.Message,), dict(
-  DESCRIPTOR = _PLAYERDECALDIGITALSIGNATURE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+PlayerDecalDigitalSignature = _reflection.GeneratedProtocolMessageType('PlayerDecalDigitalSignature', (_message.Message,), {
+  'DESCRIPTOR' : _PLAYERDECALDIGITALSIGNATURE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.PlayerDecalDigitalSignature)
-  ))
+  })
 _sym_db.RegisterMessage(PlayerDecalDigitalSignature)
 
-CMsgGCCStrike15_v2_ClientPlayerDecalSign = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientPlayerDecalSign', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTPLAYERDECALSIGN,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientPlayerDecalSign = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientPlayerDecalSign', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTPLAYERDECALSIGN,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientPlayerDecalSign)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientPlayerDecalSign)
 
-CMsgGCCStrike15_v2_ClientLogonFatalError = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientLogonFatalError', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTLOGONFATALERROR,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_BetaEnrollment = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_BetaEnrollment', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_BETAENROLLMENT,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_BetaEnrollment)
+  })
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_BetaEnrollment)
+
+CMsgGCCStrike15_v2_ClientLogonFatalError = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientLogonFatalError', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTLOGONFATALERROR,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientLogonFatalError)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientLogonFatalError)
 
-CMsgGCCStrike15_v2_ClientPollState = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientPollState', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTPOLLSTATE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientPollState = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientPollState', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTPOLLSTATE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientPollState)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientPollState)
 
-CMsgGCCStrike15_v2_Party_Register = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Party_Register', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_PARTY_REGISTER,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_Party_Register = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Party_Register', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PARTY_REGISTER,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Party_Register)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Party_Register)
 
-CMsgGCCStrike15_v2_Party_Search = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Party_Search', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_PARTY_SEARCH,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_Party_Search = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Party_Search', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PARTY_SEARCH,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Party_Search)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Party_Search)
 
-CMsgGCCStrike15_v2_Party_SearchResults = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Party_SearchResults', (_message.Message,), dict(
+CMsgGCCStrike15_v2_Party_SearchResults = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Party_SearchResults', (_message.Message,), {
 
-  Entry = _reflection.GeneratedProtocolMessageType('Entry', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_V2_PARTY_SEARCHRESULTS_ENTRY,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'Entry' : _reflection.GeneratedProtocolMessageType('Entry', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PARTY_SEARCHRESULTS_ENTRY,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Party_SearchResults.Entry)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_PARTY_SEARCHRESULTS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PARTY_SEARCHRESULTS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Party_SearchResults)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Party_SearchResults)
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Party_SearchResults.Entry)
 
-CMsgGCCStrike15_v2_Party_Invite = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Party_Invite', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_PARTY_INVITE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_Party_Invite = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Party_Invite', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_PARTY_INVITE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Party_Invite)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Party_Invite)
 
-CMsgGCCStrike15_v2_Account_RequestCoPlays = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Account_RequestCoPlays', (_message.Message,), dict(
+CMsgGCCStrike15_v2_Account_RequestCoPlays = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_Account_RequestCoPlays', (_message.Message,), {
 
-  Player = _reflection.GeneratedProtocolMessageType('Player', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_V2_ACCOUNT_REQUESTCOPLAYS_PLAYER,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'Player' : _reflection.GeneratedProtocolMessageType('Player', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_ACCOUNT_REQUESTCOPLAYS_PLAYER,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Account_RequestCoPlays.Player)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_ACCOUNT_REQUESTCOPLAYS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_ACCOUNT_REQUESTCOPLAYS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_Account_RequestCoPlays)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Account_RequestCoPlays)
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_Account_RequestCoPlays.Player)
 
-CMsgGCCStrike15_v2_ClientToGCRequestTicket = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientToGCRequestTicket', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTTOGCREQUESTTICKET,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientToGCRequestTicket = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientToGCRequestTicket', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTTOGCREQUESTTICKET,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientToGCRequestTicket)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientToGCRequestTicket)
 
-CMsgGCToClientSteamDatagramTicket = _reflection.GeneratedProtocolMessageType('CMsgGCToClientSteamDatagramTicket', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCTOCLIENTSTEAMDATAGRAMTICKET,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCToClientSteamDatagramTicket = _reflection.GeneratedProtocolMessageType('CMsgGCToClientSteamDatagramTicket', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCTOCLIENTSTEAMDATAGRAMTICKET,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCToClientSteamDatagramTicket)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCToClientSteamDatagramTicket)
 
-CMsgGCCStrike15_v2_ClientRequestOffers = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestOffers', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREQUESTOFFERS,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientRequestOffers = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestOffers', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREQUESTOFFERS,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientRequestOffers)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientRequestOffers)
 
-CMsgGCCStrike15_v2_ClientRequestSouvenir = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestSouvenir', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREQUESTSOUVENIR,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientRequestSouvenir = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientRequestSouvenir', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREQUESTSOUVENIR,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientRequestSouvenir)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientRequestSouvenir)
 
-CMsgGCCStrike15_v2_ClientAccountBalance = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientAccountBalance', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTACCOUNTBALANCE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientAccountBalance = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientAccountBalance', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTACCOUNTBALANCE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientAccountBalance)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientAccountBalance)
 
-CMsgGCCStrike15_v2_ClientPartyJoinRelay = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientPartyJoinRelay', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTPARTYJOINRELAY,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientPartyJoinRelay = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientPartyJoinRelay', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTPARTYJOINRELAY,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientPartyJoinRelay)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientPartyJoinRelay)
 
-CMsgGCCStrike15_v2_ClientPartyWarning = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientPartyWarning', (_message.Message,), dict(
+CMsgGCCStrike15_v2_ClientPartyWarning = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientPartyWarning', (_message.Message,), {
 
-  Entry = _reflection.GeneratedProtocolMessageType('Entry', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTPARTYWARNING_ENTRY,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'Entry' : _reflection.GeneratedProtocolMessageType('Entry', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTPARTYWARNING_ENTRY,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientPartyWarning.Entry)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTPARTYWARNING,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTPARTYWARNING,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientPartyWarning)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientPartyWarning)
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientPartyWarning.Entry)
 
-CMsgGCCStrike15_v2_SetEventFavorite = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_SetEventFavorite', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_SETEVENTFAVORITE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_SetEventFavorite = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_SetEventFavorite', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_SETEVENTFAVORITE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_SetEventFavorite)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_SetEventFavorite)
 
-CMsgGCCStrike15_v2_GetEventFavorites_Request = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GetEventFavorites_Request', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GETEVENTFAVORITES_REQUEST,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_GetEventFavorites_Request = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GetEventFavorites_Request', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GETEVENTFAVORITES_REQUEST,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GetEventFavorites_Request)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_GetEventFavorites_Request)
 
-CMsgGCCStrike15_v2_GetEventFavorites_Response = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GetEventFavorites_Response', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GETEVENTFAVORITES_RESPONSE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_GetEventFavorites_Response = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GetEventFavorites_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GETEVENTFAVORITES_RESPONSE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GetEventFavorites_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_GetEventFavorites_Response)
 
-CMsgGCCStrike15_v2_ClientPerfReport = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientPerfReport', (_message.Message,), dict(
+CMsgGCCStrike15_v2_ClientPerfReport = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientPerfReport', (_message.Message,), {
 
-  Entry = _reflection.GeneratedProtocolMessageType('Entry', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTPERFREPORT_ENTRY,
-    __module__ = 'cstrike15_gcmessages_pb2'
+  'Entry' : _reflection.GeneratedProtocolMessageType('Entry', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTPERFREPORT_ENTRY,
+    '__module__' : 'cstrike15_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientPerfReport.Entry)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTPERFREPORT,
-  __module__ = 'cstrike15_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTPERFREPORT,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientPerfReport)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientPerfReport)
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientPerfReport.Entry)
 
-CVDiagnostic = _reflection.GeneratedProtocolMessageType('CVDiagnostic', (_message.Message,), dict(
-  DESCRIPTOR = _CVDIAGNOSTIC,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CVDiagnostic = _reflection.GeneratedProtocolMessageType('CVDiagnostic', (_message.Message,), {
+  'DESCRIPTOR' : _CVDIAGNOSTIC,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CVDiagnostic)
-  ))
+  })
 _sym_db.RegisterMessage(CVDiagnostic)
 
-CMsgGCCStrike15_v2_ClientReportValidation = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientReportValidation', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_CLIENTREPORTVALIDATION,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_ClientReportValidation = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_ClientReportValidation', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_CLIENTREPORTVALIDATION,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_ClientReportValidation)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_ClientReportValidation)
 
-CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GC2CLIENTREFUSESECUREMODE,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GC2CLIENTREFUSESECUREMODE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode)
 
-CMsgGCCStrike15_v2_GC2ClientRequestValidation = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ClientRequestValidation', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCCSTRIKE15_V2_GC2CLIENTREQUESTVALIDATION,
-  __module__ = 'cstrike15_gcmessages_pb2'
+CMsgGCCStrike15_v2_GC2ClientRequestValidation = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ClientRequestValidation', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GC2CLIENTREQUESTVALIDATION,
+  '__module__' : 'cstrike15_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GC2ClientRequestValidation)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCCStrike15_v2_GC2ClientRequestValidation)
 
+CMsgGCCStrike15_v2_GC2ClientInitSystem = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ClientInitSystem', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GC2CLIENTINITSYSTEM,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem)
+  })
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_GC2ClientInitSystem)
 
-DESCRIPTOR._options = None
+CMsgGCCStrike15_v2_GC2ClientInitSystem_Response = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_GC2ClientInitSystem_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_GC2CLIENTINITSYSTEM_RESPONSE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_GC2ClientInitSystem_Response)
+  })
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_GC2ClientInitSystem_Response)
+
+CMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName = _reflection.GeneratedProtocolMessageType('CMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCCSTRIKE15_V2_SETPLAYERLEADERBOARDSAFENAME,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName)
+  })
+_sym_db.RegisterMessage(CMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName)
+
+CMsgRequestRecurringMissionSchedule = _reflection.GeneratedProtocolMessageType('CMsgRequestRecurringMissionSchedule', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGREQUESTRECURRINGMISSIONSCHEDULE,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgRequestRecurringMissionSchedule)
+  })
+_sym_db.RegisterMessage(CMsgRequestRecurringMissionSchedule)
+
+CMsgRecurringMissionSchema = _reflection.GeneratedProtocolMessageType('CMsgRecurringMissionSchema', (_message.Message,), {
+
+  'MissionTemplateList' : _reflection.GeneratedProtocolMessageType('MissionTemplateList', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGRECURRINGMISSIONSCHEMA_MISSIONTEMPLATELIST,
+    '__module__' : 'cstrike15_gcmessages_pb2'
+    # @@protoc_insertion_point(class_scope:csgo.CMsgRecurringMissionSchema.MissionTemplateList)
+    })
+  ,
+  'DESCRIPTOR' : _CMSGRECURRINGMISSIONSCHEMA,
+  '__module__' : 'cstrike15_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgRecurringMissionSchema)
+  })
+_sym_db.RegisterMessage(CMsgRecurringMissionSchema)
+_sym_db.RegisterMessage(CMsgRecurringMissionSchema.MissionTemplateList)
+
+
 _CSOECONCOUPON.fields_by_name['entryid']._options = None
 _CSOQUESTPROGRESS.fields_by_name['questid']._options = None
 _CSOACCOUNTSEASONALOPERATION.fields_by_name['season_value']._options = None

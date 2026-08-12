@@ -1,8 +1,7 @@
 syntax = "proto2";
 package csgo;
-import "google/protobuf/descriptor.proto";
 
-option py_generic_services = false;
+import "google/protobuf/descriptor.proto";
 
 message CEngineGotvSyncPacket {
 	optional uint64 match_id = 1;

@@ -20,8 +20,8 @@ DESCRIPTOR = _descriptor.FileDescriptor(
   name='gcsystemmsgs.proto',
   package='csgo',
   syntax='proto2',
-  serialized_options=_b('H\001\220\001\000'),
-  serialized_pb=_b('\n\x12gcsystemmsgs.proto\x12\x04\x63sgo\"S\n\x1c\x43MsgGCHVacVerificationChange\x12\x0f\n\x07steamid\x18\x01 \x01(\x06\x12\r\n\x05\x61ppid\x18\x02 \x01(\r\x12\x13\n\x0bis_verified\x18\x03 \x01(\x08\"\x80\x01\n\x1f\x43MsgGCHAccountPhoneNumberChange\x12\x0f\n\x07steamid\x18\x01 \x01(\x06\x12\r\n\x05\x61ppid\x18\x02 \x01(\r\x12\x10\n\x08phone_id\x18\x03 \x01(\x04\x12\x13\n\x0bis_verified\x18\x04 \x01(\x08\x12\x16\n\x0eis_identifying\x18\x05 \x01(\x08\"j\n\x18\x43MsgGCHInviteUserToLobby\x12\x0f\n\x07steamid\x18\x01 \x01(\x06\x12\r\n\x05\x61ppid\x18\x02 \x01(\r\x12\x17\n\x0fsteamid_invited\x18\x03 \x01(\x06\x12\x15\n\rsteamid_lobby\x18\x04 \x01(\x06\"\xb4\x02\n1CQuest_PublisherAddCommunityItemsToPlayer_Request\x12\x0f\n\x07steamid\x18\x01 \x01(\x04\x12\r\n\x05\x61ppid\x18\x02 \x01(\r\x12\x17\n\x0fmatch_item_type\x18\x03 \x01(\r\x12\x18\n\x10match_item_class\x18\x04 \x01(\r\x12\x18\n\x10prefix_item_name\x18\x05 \x01(\t\x12U\n\nattributes\x18\x06 \x03(\x0b\x32\x41.csgo.CQuest_PublisherAddCommunityItemsToPlayer_Request.Attribute\x12\x0c\n\x04note\x18\x07 \x01(\t\x1a-\n\tAttribute\x12\x11\n\tattribute\x18\x01 \x01(\r\x12\r\n\x05value\x18\x02 \x01(\x04\"b\n2CQuest_PublisherAddCommunityItemsToPlayer_Response\x12\x15\n\ritems_matched\x18\x01 \x01(\r\x12\x15\n\ritems_granted\x18\x02 \x01(\r\"j\n\'CCommunity_GamePersonalDataCategoryInfo\x12\x0c\n\x04type\x18\x01 \x01(\t\x12\x1a\n\x12localization_token\x18\x02 \x01(\t\x12\x15\n\rtemplate_file\x18\x03 \x01(\t\"A\n0CCommunity_GetGamePersonalDataCategories_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\"\x93\x01\n1CCommunity_GetGamePersonalDataCategories_Response\x12\x41\n\ncategories\x18\x01 \x03(\x0b\x32-.csgo.CCommunity_GamePersonalDataCategoryInfo\x12\x1b\n\x13\x61pp_assets_basename\x18\x02 \x01(\t\"u\n-CCommunity_GetGamePersonalDataEntries_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x0f\n\x07steamid\x18\x02 \x01(\x04\x12\x0c\n\x04type\x18\x03 \x01(\t\x12\x16\n\x0e\x63ontinue_token\x18\x04 \x01(\t\"l\n.CCommunity_GetGamePersonalDataEntries_Response\x12\x11\n\tgceresult\x18\x01 \x01(\r\x12\x0f\n\x07\x65ntries\x18\x02 \x03(\t\x12\x16\n\x0e\x63ontinue_token\x18\x03 \x01(\t\"U\n3CCommunity_TerminateGamePersonalDataEntries_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x0f\n\x07steamid\x18\x02 \x01(\x04\"I\n4CCommunity_TerminateGamePersonalDataEntries_Response\x12\x11\n\tgceresult\x18\x01 \x01(\r*\xc6\x17\n\x0c\x45GCSystemMsg\x12\x13\n\x0fk_EGCMsgInvalid\x10\x00\x12\x11\n\rk_EGCMsgMulti\x10\x01\x12\x18\n\x14k_EGCMsgGenericReply\x10\n\x12\x16\n\x12k_EGCMsgSystemBase\x10\x32\x12\x1e\n\x1ak_EGCMsgAchievementAwarded\x10\x33\x12\x16\n\x12k_EGCMsgConCommand\x10\x34\x12\x18\n\x14k_EGCMsgStartPlaying\x10\x35\x12\x17\n\x13k_EGCMsgStopPlaying\x10\x36\x12\x1b\n\x17k_EGCMsgStartGameserver\x10\x37\x12\x1a\n\x16k_EGCMsgStopGameserver\x10\x38\x12\x15\n\x11k_EGCMsgWGRequest\x10\x39\x12\x16\n\x12k_EGCMsgWGResponse\x10:\x12\"\n\x1ek_EGCMsgGetUserGameStatsSchema\x10;\x12*\n&k_EGCMsgGetUserGameStatsSchemaResponse\x10<\x12\"\n\x1ek_EGCMsgGetUserStatsDEPRECATED\x10=\x12 \n\x1ck_EGCMsgGetUserStatsResponse\x10>\x12\x1a\n\x16k_EGCMsgAppInfoUpdated\x10?\x12\x1b\n\x17k_EGCMsgValidateSession\x10@\x12#\n\x1fk_EGCMsgValidateSessionResponse\x10\x41\x12\"\n\x1ek_EGCMsgLookupAccountFromInput\x10\x42\x12\x1b\n\x17k_EGCMsgSendHTTPRequest\x10\x43\x12#\n\x1fk_EGCMsgSendHTTPRequestResponse\x10\x44\x12\x18\n\x14k_EGCMsgPreTestSetup\x10\x45\x12\x1f\n\x1bk_EGCMsgRecordSupportAction\x10\x46\x12(\n$k_EGCMsgGetAccountDetails_DEPRECATED\x10G\x12\"\n\x1ek_EGCMsgReceiveInterAppMessage\x10I\x12\x18\n\x14k_EGCMsgFindAccounts\x10J\x12\x15\n\x11k_EGCMsgPostAlert\x10K\x12\x17\n\x13k_EGCMsgGetLicenses\x10L\x12\x18\n\x14k_EGCMsgGetUserStats\x10M\x12\x17\n\x13k_EGCMsgGetCommands\x10N\x12\x1f\n\x1bk_EGCMsgGetCommandsResponse\x10O\x12\x1a\n\x16k_EGCMsgAddFreeLicense\x10P\x12\"\n\x1ek_EGCMsgAddFreeLicenseResponse\x10Q\x12\x19\n\x15k_EGCMsgGetIPLocation\x10R\x12!\n\x1dk_EGCMsgGetIPLocationResponse\x10S\x12\x1d\n\x19k_EGCMsgSystemStatsSchema\x10T\x12\x1a\n\x16k_EGCMsgGetSystemStats\x10U\x12\"\n\x1ek_EGCMsgGetSystemStatsResponse\x10V\x12\x15\n\x11k_EGCMsgSendEmail\x10W\x12\x1d\n\x19k_EGCMsgSendEmailResponse\x10X\x12\x1c\n\x18k_EGCMsgGetEmailTemplate\x10Y\x12$\n k_EGCMsgGetEmailTemplateResponse\x10Z\x12\x1a\n\x16k_EGCMsgGrantGuestPass\x10[\x12\"\n\x1ek_EGCMsgGrantGuestPassResponse\x10\\\x12\x1d\n\x19k_EGCMsgGetAccountDetails\x10]\x12%\n!k_EGCMsgGetAccountDetailsResponse\x10^\x12\x1b\n\x17k_EGCMsgGetPersonaNames\x10_\x12#\n\x1fk_EGCMsgGetPersonaNamesResponse\x10`\x12\x18\n\x14k_EGCMsgMultiplexMsg\x10\x61\x12 \n\x1ck_EGCMsgMultiplexMsgResponse\x10\x62\x12$\n k_EGCMsgWebAPIRegisterInterfaces\x10\x65\x12\x1c\n\x18k_EGCMsgWebAPIJobRequest\x10\x66\x12(\n$k_EGCMsgWebAPIJobRequestHttpResponse\x10h\x12+\n\'k_EGCMsgWebAPIJobRequestForwardResponse\x10i\x12\x19\n\x14k_EGCMsgMemCachedGet\x10\xc8\x01\x12!\n\x1ck_EGCMsgMemCachedGetResponse\x10\xc9\x01\x12\x19\n\x14k_EGCMsgMemCachedSet\x10\xca\x01\x12\x1c\n\x17k_EGCMsgMemCachedDelete\x10\xcb\x01\x12\x1b\n\x16k_EGCMsgMemCachedStats\x10\xcc\x01\x12#\n\x1ek_EGCMsgMemCachedStatsResponse\x10\xcd\x01\x12\x1f\n\x1ak_EGCMsgMasterSetDirectory\x10\xdc\x01\x12\'\n\"k_EGCMsgMasterSetDirectoryResponse\x10\xdd\x01\x12#\n\x1ek_EGCMsgMasterSetWebAPIRouting\x10\xde\x01\x12+\n&k_EGCMsgMasterSetWebAPIRoutingResponse\x10\xdf\x01\x12&\n!k_EGCMsgMasterSetClientMsgRouting\x10\xe0\x01\x12.\n)k_EGCMsgMasterSetClientMsgRoutingResponse\x10\xe1\x01\x12\x17\n\x12k_EGCMsgSetOptions\x10\xe2\x01\x12\x1f\n\x1ak_EGCMsgSetOptionsResponse\x10\xe3\x01\x12\x18\n\x13k_EGCMsgSystemBase2\x10\xf4\x03\x12#\n\x1ek_EGCMsgGetPurchaseTrustStatus\x10\xf5\x03\x12+\n&k_EGCMsgGetPurchaseTrustStatusResponse\x10\xf6\x03\x12\x1a\n\x15k_EGCMsgUpdateSession\x10\xf7\x03\x12%\n k_EGCMsgGCAccountVacStatusChange\x10\xf8\x03\x12\x1c\n\x17k_EGCMsgCheckFriendship\x10\xf9\x03\x12$\n\x1fk_EGCMsgCheckFriendshipResponse\x10\xfa\x03\x12\"\n\x1dk_EGCMsgGetPartnerAccountLink\x10\xfb\x03\x12*\n%k_EGCMsgGetPartnerAccountLinkResponse\x10\xfc\x03\x12\x1f\n\x1ak_EGCMsgDPPartnerMicroTxns\x10\x80\x04\x12\'\n\"k_EGCMsgDPPartnerMicroTxnsResponse\x10\x81\x04\x12\"\n\x1dk_EGCMsgVacVerificationChange\x10\x86\x04\x12%\n k_EGCMsgAccountPhoneNumberChange\x10\x87\x04\x12\x1e\n\x19k_EGCMsgInviteUserToLobby\x10\x8b\x04\x12\x31\n,k_EGCMsgGetGamePersonalDataCategoriesRequest\x10\x8c\x04\x12\x32\n-k_EGCMsgGetGamePersonalDataCategoriesResponse\x10\x8d\x04\x12.\n)k_EGCMsgGetGamePersonalDataEntriesRequest\x10\x8e\x04\x12/\n*k_EGCMsgGetGamePersonalDataEntriesResponse\x10\x8f\x04\x12\x34\n/k_EGCMsgTerminateGamePersonalDataEntriesRequest\x10\x90\x04\x12\x35\n0k_EGCMsgTerminateGamePersonalDataEntriesResponse\x10\x91\x04*\xef\x01\n\x06\x45SOMsg\x12\x13\n\x0fk_ESOMsg_Create\x10\x15\x12\x13\n\x0fk_ESOMsg_Update\x10\x16\x12\x14\n\x10k_ESOMsg_Destroy\x10\x17\x12\x1c\n\x18k_ESOMsg_CacheSubscribed\x10\x18\x12\x1e\n\x1ak_ESOMsg_CacheUnsubscribed\x10\x19\x12\x1b\n\x17k_ESOMsg_UpdateMultiple\x10\x1a\x12#\n\x1fk_ESOMsg_CacheSubscriptionCheck\x10\x1b\x12%\n!k_ESOMsg_CacheSubscriptionRefresh\x10\x1c*\xd9\x02\n\x10\x45GCBaseClientMsg\x12\x1a\n\x15k_EMsgGCClientWelcome\x10\xa4\x1f\x12\x1a\n\x15k_EMsgGCServerWelcome\x10\xa5\x1f\x12\x18\n\x13k_EMsgGCClientHello\x10\xa6\x1f\x12\x18\n\x13k_EMsgGCServerHello\x10\xa7\x1f\x12#\n\x1ek_EMsgGCClientConnectionStatus\x10\xa9\x1f\x12#\n\x1ek_EMsgGCServerConnectionStatus\x10\xaa\x1f\x12\x1f\n\x1ak_EMsgGCClientHelloPartner\x10\xab\x1f\x12\x1a\n\x15k_EMsgGCClientHelloPW\x10\xac\x1f\x12\x1a\n\x15k_EMsgGCClientHelloR2\x10\xad\x1f\x12\x1a\n\x15k_EMsgGCClientHelloR3\x10\xae\x1f\x12\x1a\n\x15k_EMsgGCClientHelloR4\x10\xaf\x1f*\x89\x02\n\nEGCToGCMsg\x12\x1a\n\x15k_EGCToGCMsgMasterAck\x10\x96\x01\x12\"\n\x1dk_EGCToGCMsgMasterAckResponse\x10\x97\x01\x12\x17\n\x12k_EGCToGCMsgRouted\x10\x98\x01\x12\x1c\n\x17k_EGCToGCMsgRoutedReply\x10\x99\x01\x12\x1a\n\x15k_EMsgUpdateSessionIP\x10\x9a\x01\x12\x1b\n\x16k_EMsgRequestSessionIP\x10\x9b\x01\x12#\n\x1ek_EMsgRequestSessionIPResponse\x10\x9c\x01\x12&\n!k_EGCToGCMsgMasterStartupComplete\x10\x9d\x01*\xb0\x03\n\x13\x45\x43ommunityItemClass\x12!\n\x1dk_ECommunityItemClass_Invalid\x10\x00\x12\x1f\n\x1bk_ECommunityItemClass_Badge\x10\x01\x12\"\n\x1ek_ECommunityItemClass_GameCard\x10\x02\x12+\n\'k_ECommunityItemClass_ProfileBackground\x10\x03\x12\"\n\x1ek_ECommunityItemClass_Emoticon\x10\x04\x12%\n!k_ECommunityItemClass_BoosterPack\x10\x05\x12$\n k_ECommunityItemClass_Consumable\x10\x06\x12!\n\x1dk_ECommunityItemClass_GameGoo\x10\x07\x12)\n%k_ECommunityItemClass_ProfileModifier\x10\x08\x12\x1f\n\x1bk_ECommunityItemClass_Scene\x10\t\x12$\n k_ECommunityItemClass_SalienItem\x10\n*\xd6\x03\n\x17\x45\x43ommunityItemAttribute\x12%\n!k_ECommunityItemAttribute_Invalid\x10\x00\x12(\n$k_ECommunityItemAttribute_CardBorder\x10\x01\x12#\n\x1fk_ECommunityItemAttribute_Level\x10\x02\x12)\n%k_ECommunityItemAttribute_IssueNumber\x10\x03\x12*\n&k_ECommunityItemAttribute_TradableTime\x10\x04\x12,\n(k_ECommunityItemAttribute_StorePackageID\x10\x05\x12\x30\n,k_ECommunityItemAttribute_CommunityItemAppID\x10\x06\x12/\n+k_ECommunityItemAttribute_CommunityItemType\x10\x07\x12\x33\n/k_ECommunityItemAttribute_ProfileModiferEnabled\x10\x08\x12(\n$k_ECommunityItemAttribute_ExpiryTime\x10\tB\x05H\x01\x90\x01\x00')
+  serialized_options=None,
+  serialized_pb=_b('\n\x12gcsystemmsgs.proto\x12\x04\x63sgo\"S\n\x1c\x43MsgGCHVacVerificationChange\x12\x0f\n\x07steamid\x18\x01 \x01(\x06\x12\r\n\x05\x61ppid\x18\x02 \x01(\r\x12\x13\n\x0bis_verified\x18\x03 \x01(\x08\"\x80\x01\n\x1f\x43MsgGCHAccountPhoneNumberChange\x12\x0f\n\x07steamid\x18\x01 \x01(\x06\x12\r\n\x05\x61ppid\x18\x02 \x01(\r\x12\x10\n\x08phone_id\x18\x03 \x01(\x04\x12\x13\n\x0bis_verified\x18\x04 \x01(\x08\x12\x16\n\x0eis_identifying\x18\x05 \x01(\x08\"j\n\x18\x43MsgGCHInviteUserToLobby\x12\x0f\n\x07steamid\x18\x01 \x01(\x06\x12\r\n\x05\x61ppid\x18\x02 \x01(\r\x12\x17\n\x0fsteamid_invited\x18\x03 \x01(\x06\x12\x15\n\rsteamid_lobby\x18\x04 \x01(\x06\"o\n(CMsgGCHRecurringSubscriptionStatusChange\x12\x0f\n\x07steamid\x18\x01 \x01(\x06\x12\r\n\x05\x61ppid\x18\x02 \x01(\r\x12\x13\n\x0b\x61greementid\x18\x03 \x01(\x06\x12\x0e\n\x06\x61\x63tive\x18\x04 \x01(\x08\"\xb4\x02\n1CQuest_PublisherAddCommunityItemsToPlayer_Request\x12\x0f\n\x07steamid\x18\x01 \x01(\x04\x12\r\n\x05\x61ppid\x18\x02 \x01(\r\x12\x17\n\x0fmatch_item_type\x18\x03 \x01(\r\x12\x18\n\x10match_item_class\x18\x04 \x01(\r\x12\x18\n\x10prefix_item_name\x18\x05 \x01(\t\x12U\n\nattributes\x18\x06 \x03(\x0b\x32\x41.csgo.CQuest_PublisherAddCommunityItemsToPlayer_Request.Attribute\x12\x0c\n\x04note\x18\x07 \x01(\t\x1a-\n\tAttribute\x12\x11\n\tattribute\x18\x01 \x01(\r\x12\r\n\x05value\x18\x02 \x01(\x04\"b\n2CQuest_PublisherAddCommunityItemsToPlayer_Response\x12\x15\n\ritems_matched\x18\x01 \x01(\r\x12\x15\n\ritems_granted\x18\x02 \x01(\r\"j\n\'CCommunity_GamePersonalDataCategoryInfo\x12\x0c\n\x04type\x18\x01 \x01(\t\x12\x1a\n\x12localization_token\x18\x02 \x01(\t\x12\x15\n\rtemplate_file\x18\x03 \x01(\t\"A\n0CCommunity_GetGamePersonalDataCategories_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\"\x93\x01\n1CCommunity_GetGamePersonalDataCategories_Response\x12\x41\n\ncategories\x18\x01 \x03(\x0b\x32-.csgo.CCommunity_GamePersonalDataCategoryInfo\x12\x1b\n\x13\x61pp_assets_basename\x18\x02 \x01(\t\"u\n-CCommunity_GetGamePersonalDataEntries_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x0f\n\x07steamid\x18\x02 \x01(\x04\x12\x0c\n\x04type\x18\x03 \x01(\t\x12\x16\n\x0e\x63ontinue_token\x18\x04 \x01(\t\"\x83\x01\n.CCommunity_GetGamePersonalDataEntries_Response\x12\x11\n\tgceresult\x18\x01 \x01(\r\x12\x0f\n\x07\x65ntries\x18\x02 \x03(\t\x12\x16\n\x0e\x63ontinue_token\x18\x03 \x01(\t\x12\x15\n\rcontinue_text\x18\x04 \x01(\t\"U\n3CCommunity_TerminateGamePersonalDataEntries_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x0f\n\x07steamid\x18\x02 \x01(\x04\"I\n4CCommunity_TerminateGamePersonalDataEntries_Response\x12\x11\n\tgceresult\x18\x01 \x01(\r*\xc2\x18\n\x0c\x45GCSystemMsg\x12\x13\n\x0fk_EGCMsgInvalid\x10\x00\x12\x11\n\rk_EGCMsgMulti\x10\x01\x12\x18\n\x14k_EGCMsgGenericReply\x10\n\x12\x16\n\x12k_EGCMsgSystemBase\x10\x32\x12\x1e\n\x1ak_EGCMsgAchievementAwarded\x10\x33\x12\x16\n\x12k_EGCMsgConCommand\x10\x34\x12\x18\n\x14k_EGCMsgStartPlaying\x10\x35\x12\x17\n\x13k_EGCMsgStopPlaying\x10\x36\x12\x1b\n\x17k_EGCMsgStartGameserver\x10\x37\x12\x1a\n\x16k_EGCMsgStopGameserver\x10\x38\x12\x15\n\x11k_EGCMsgWGRequest\x10\x39\x12\x16\n\x12k_EGCMsgWGResponse\x10:\x12\"\n\x1ek_EGCMsgGetUserGameStatsSchema\x10;\x12*\n&k_EGCMsgGetUserGameStatsSchemaResponse\x10<\x12\"\n\x1ek_EGCMsgGetUserStatsDEPRECATED\x10=\x12 \n\x1ck_EGCMsgGetUserStatsResponse\x10>\x12\x1a\n\x16k_EGCMsgAppInfoUpdated\x10?\x12\x1b\n\x17k_EGCMsgValidateSession\x10@\x12#\n\x1fk_EGCMsgValidateSessionResponse\x10\x41\x12\"\n\x1ek_EGCMsgLookupAccountFromInput\x10\x42\x12\x1b\n\x17k_EGCMsgSendHTTPRequest\x10\x43\x12#\n\x1fk_EGCMsgSendHTTPRequestResponse\x10\x44\x12\x18\n\x14k_EGCMsgPreTestSetup\x10\x45\x12\x1f\n\x1bk_EGCMsgRecordSupportAction\x10\x46\x12(\n$k_EGCMsgGetAccountDetails_DEPRECATED\x10G\x12\"\n\x1ek_EGCMsgReceiveInterAppMessage\x10I\x12\x18\n\x14k_EGCMsgFindAccounts\x10J\x12\x15\n\x11k_EGCMsgPostAlert\x10K\x12\x17\n\x13k_EGCMsgGetLicenses\x10L\x12\x18\n\x14k_EGCMsgGetUserStats\x10M\x12\x17\n\x13k_EGCMsgGetCommands\x10N\x12\x1f\n\x1bk_EGCMsgGetCommandsResponse\x10O\x12\x1a\n\x16k_EGCMsgAddFreeLicense\x10P\x12\"\n\x1ek_EGCMsgAddFreeLicenseResponse\x10Q\x12\x19\n\x15k_EGCMsgGetIPLocation\x10R\x12!\n\x1dk_EGCMsgGetIPLocationResponse\x10S\x12\x1d\n\x19k_EGCMsgSystemStatsSchema\x10T\x12\x1a\n\x16k_EGCMsgGetSystemStats\x10U\x12\"\n\x1ek_EGCMsgGetSystemStatsResponse\x10V\x12\x15\n\x11k_EGCMsgSendEmail\x10W\x12\x1d\n\x19k_EGCMsgSendEmailResponse\x10X\x12\x1c\n\x18k_EGCMsgGetEmailTemplate\x10Y\x12$\n k_EGCMsgGetEmailTemplateResponse\x10Z\x12\x1a\n\x16k_EGCMsgGrantGuestPass\x10[\x12\"\n\x1ek_EGCMsgGrantGuestPassResponse\x10\\\x12\x1d\n\x19k_EGCMsgGetAccountDetails\x10]\x12%\n!k_EGCMsgGetAccountDetailsResponse\x10^\x12\x1b\n\x17k_EGCMsgGetPersonaNames\x10_\x12#\n\x1fk_EGCMsgGetPersonaNamesResponse\x10`\x12\x18\n\x14k_EGCMsgMultiplexMsg\x10\x61\x12 \n\x1ck_EGCMsgMultiplexMsgResponse\x10\x62\x12$\n k_EGCMsgWebAPIRegisterInterfaces\x10\x65\x12\x1c\n\x18k_EGCMsgWebAPIJobRequest\x10\x66\x12(\n$k_EGCMsgWebAPIJobRequestHttpResponse\x10h\x12+\n\'k_EGCMsgWebAPIJobRequestForwardResponse\x10i\x12\x19\n\x14k_EGCMsgMemCachedGet\x10\xc8\x01\x12!\n\x1ck_EGCMsgMemCachedGetResponse\x10\xc9\x01\x12\x19\n\x14k_EGCMsgMemCachedSet\x10\xca\x01\x12\x1c\n\x17k_EGCMsgMemCachedDelete\x10\xcb\x01\x12\x1b\n\x16k_EGCMsgMemCachedStats\x10\xcc\x01\x12#\n\x1ek_EGCMsgMemCachedStatsResponse\x10\xcd\x01\x12\x1f\n\x1ak_EGCMsgMasterSetDirectory\x10\xdc\x01\x12\'\n\"k_EGCMsgMasterSetDirectoryResponse\x10\xdd\x01\x12#\n\x1ek_EGCMsgMasterSetWebAPIRouting\x10\xde\x01\x12+\n&k_EGCMsgMasterSetWebAPIRoutingResponse\x10\xdf\x01\x12&\n!k_EGCMsgMasterSetClientMsgRouting\x10\xe0\x01\x12.\n)k_EGCMsgMasterSetClientMsgRoutingResponse\x10\xe1\x01\x12\x17\n\x12k_EGCMsgSetOptions\x10\xe2\x01\x12\x1f\n\x1ak_EGCMsgSetOptionsResponse\x10\xe3\x01\x12\x18\n\x13k_EGCMsgSystemBase2\x10\xf4\x03\x12#\n\x1ek_EGCMsgGetPurchaseTrustStatus\x10\xf5\x03\x12+\n&k_EGCMsgGetPurchaseTrustStatusResponse\x10\xf6\x03\x12\x1a\n\x15k_EGCMsgUpdateSession\x10\xf7\x03\x12%\n k_EGCMsgGCAccountVacStatusChange\x10\xf8\x03\x12\x1c\n\x17k_EGCMsgCheckFriendship\x10\xf9\x03\x12$\n\x1fk_EGCMsgCheckFriendshipResponse\x10\xfa\x03\x12\"\n\x1dk_EGCMsgGetPartnerAccountLink\x10\xfb\x03\x12*\n%k_EGCMsgGetPartnerAccountLinkResponse\x10\xfc\x03\x12\x1f\n\x1ak_EGCMsgDPPartnerMicroTxns\x10\x80\x04\x12\'\n\"k_EGCMsgDPPartnerMicroTxnsResponse\x10\x81\x04\x12\"\n\x1dk_EGCMsgVacVerificationChange\x10\x86\x04\x12%\n k_EGCMsgAccountPhoneNumberChange\x10\x87\x04\x12\x1e\n\x19k_EGCMsgInviteUserToLobby\x10\x8b\x04\x12\x31\n,k_EGCMsgGetGamePersonalDataCategoriesRequest\x10\x8c\x04\x12\x32\n-k_EGCMsgGetGamePersonalDataCategoriesResponse\x10\x8d\x04\x12.\n)k_EGCMsgGetGamePersonalDataEntriesRequest\x10\x8e\x04\x12/\n*k_EGCMsgGetGamePersonalDataEntriesResponse\x10\x8f\x04\x12\x34\n/k_EGCMsgTerminateGamePersonalDataEntriesRequest\x10\x90\x04\x12\x35\n0k_EGCMsgTerminateGamePersonalDataEntriesResponse\x10\x91\x04\x12.\n)k_EGCMsgRecurringSubscriptionStatusChange\x10\x92\x04\x12 \n\x1bk_EGCMsgDirectServiceMethod\x10\x93\x04\x12(\n#k_EGCMsgDirectServiceMethodResponse\x10\x94\x04*\xef\x01\n\x06\x45SOMsg\x12\x13\n\x0fk_ESOMsg_Create\x10\x15\x12\x13\n\x0fk_ESOMsg_Update\x10\x16\x12\x14\n\x10k_ESOMsg_Destroy\x10\x17\x12\x1c\n\x18k_ESOMsg_CacheSubscribed\x10\x18\x12\x1e\n\x1ak_ESOMsg_CacheUnsubscribed\x10\x19\x12\x1b\n\x17k_ESOMsg_UpdateMultiple\x10\x1a\x12#\n\x1fk_ESOMsg_CacheSubscriptionCheck\x10\x1b\x12%\n!k_ESOMsg_CacheSubscriptionRefresh\x10\x1c*\xd9\x02\n\x10\x45GCBaseClientMsg\x12\x1a\n\x15k_EMsgGCClientWelcome\x10\xa4\x1f\x12\x1a\n\x15k_EMsgGCServerWelcome\x10\xa5\x1f\x12\x18\n\x13k_EMsgGCClientHello\x10\xa6\x1f\x12\x18\n\x13k_EMsgGCServerHello\x10\xa7\x1f\x12#\n\x1ek_EMsgGCClientConnectionStatus\x10\xa9\x1f\x12#\n\x1ek_EMsgGCServerConnectionStatus\x10\xaa\x1f\x12\x1f\n\x1ak_EMsgGCClientHelloPartner\x10\xab\x1f\x12\x1a\n\x15k_EMsgGCClientHelloPW\x10\xac\x1f\x12\x1a\n\x15k_EMsgGCClientHelloR2\x10\xad\x1f\x12\x1a\n\x15k_EMsgGCClientHelloR3\x10\xae\x1f\x12\x1a\n\x15k_EMsgGCClientHelloR4\x10\xaf\x1f*\x89\x02\n\nEGCToGCMsg\x12\x1a\n\x15k_EGCToGCMsgMasterAck\x10\x96\x01\x12\"\n\x1dk_EGCToGCMsgMasterAckResponse\x10\x97\x01\x12\x17\n\x12k_EGCToGCMsgRouted\x10\x98\x01\x12\x1c\n\x17k_EGCToGCMsgRoutedReply\x10\x99\x01\x12\x1a\n\x15k_EMsgUpdateSessionIP\x10\x9a\x01\x12\x1b\n\x16k_EMsgRequestSessionIP\x10\x9b\x01\x12#\n\x1ek_EMsgRequestSessionIPResponse\x10\x9c\x01\x12&\n!k_EGCToGCMsgMasterStartupComplete\x10\x9d\x01*\xb0\x03\n\x13\x45\x43ommunityItemClass\x12!\n\x1dk_ECommunityItemClass_Invalid\x10\x00\x12\x1f\n\x1bk_ECommunityItemClass_Badge\x10\x01\x12\"\n\x1ek_ECommunityItemClass_GameCard\x10\x02\x12+\n\'k_ECommunityItemClass_ProfileBackground\x10\x03\x12\"\n\x1ek_ECommunityItemClass_Emoticon\x10\x04\x12%\n!k_ECommunityItemClass_BoosterPack\x10\x05\x12$\n k_ECommunityItemClass_Consumable\x10\x06\x12!\n\x1dk_ECommunityItemClass_GameGoo\x10\x07\x12)\n%k_ECommunityItemClass_ProfileModifier\x10\x08\x12\x1f\n\x1bk_ECommunityItemClass_Scene\x10\t\x12$\n k_ECommunityItemClass_SalienItem\x10\n*\xd6\x03\n\x17\x45\x43ommunityItemAttribute\x12%\n!k_ECommunityItemAttribute_Invalid\x10\x00\x12(\n$k_ECommunityItemAttribute_CardBorder\x10\x01\x12#\n\x1fk_ECommunityItemAttribute_Level\x10\x02\x12)\n%k_ECommunityItemAttribute_IssueNumber\x10\x03\x12*\n&k_ECommunityItemAttribute_TradableTime\x10\x04\x12,\n(k_ECommunityItemAttribute_StorePackageID\x10\x05\x12\x30\n,k_ECommunityItemAttribute_CommunityItemAppID\x10\x06\x12/\n+k_ECommunityItemAttribute_CommunityItemType\x10\x07\x12\x33\n/k_ECommunityItemAttribute_ProfileModiferEnabled\x10\x08\x12(\n$k_ECommunityItemAttribute_ExpiryTime\x10\t')
 )
 
 _EGCSYSTEMMSG = _descriptor.EnumDescriptor(
@@ -386,11 +386,23 @@ _EGCSYSTEMMSG = _descriptor.EnumDescriptor(
       name='k_EGCMsgTerminateGamePersonalDataEntriesResponse', index=88, number=529,
       serialized_options=None,
       type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EGCMsgRecurringSubscriptionStatusChange', index=89, number=530,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EGCMsgDirectServiceMethod', index=90, number=531,
+      serialized_options=None,
+      type=None),
+    _descriptor.EnumValueDescriptor(
+      name='k_EGCMsgDirectServiceMethodResponse', index=91, number=532,
+      serialized_options=None,
+      type=None),
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=1480,
-  serialized_end=4494,
+  serialized_start=1617,
+  serialized_end=4755,
 )
 _sym_db.RegisterEnumDescriptor(_EGCSYSTEMMSG)
 
@@ -436,8 +448,8 @@ _ESOMSG = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=4497,
-  serialized_end=4736,
+  serialized_start=4758,
+  serialized_end=4997,
 )
 _sym_db.RegisterEnumDescriptor(_ESOMSG)
 
@@ -495,8 +507,8 @@ _EGCBASECLIENTMSG = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=4739,
-  serialized_end=5084,
+  serialized_start=5000,
+  serialized_end=5345,
 )
 _sym_db.RegisterEnumDescriptor(_EGCBASECLIENTMSG)
 
@@ -542,8 +554,8 @@ _EGCTOGCMSG = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=5087,
-  serialized_end=5352,
+  serialized_start=5348,
+  serialized_end=5613,
 )
 _sym_db.RegisterEnumDescriptor(_EGCTOGCMSG)
 
@@ -601,8 +613,8 @@ _ECOMMUNITYITEMCLASS = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=5355,
-  serialized_end=5787,
+  serialized_start=5616,
+  serialized_end=6048,
 )
 _sym_db.RegisterEnumDescriptor(_ECOMMUNITYITEMCLASS)
 
@@ -656,8 +668,8 @@ _ECOMMUNITYITEMATTRIBUTE = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=5790,
-  serialized_end=6260,
+  serialized_start=6051,
+  serialized_end=6521,
 )
 _sym_db.RegisterEnumDescriptor(_ECOMMUNITYITEMATTRIBUTE)
 
@@ -751,6 +763,9 @@ k_EGCMsgGetGamePersonalDataEntriesRequest = 526
 k_EGCMsgGetGamePersonalDataEntriesResponse = 527
 k_EGCMsgTerminateGamePersonalDataEntriesRequest = 528
 k_EGCMsgTerminateGamePersonalDataEntriesResponse = 529
+k_EGCMsgRecurringSubscriptionStatusChange = 530
+k_EGCMsgDirectServiceMethod = 531
+k_EGCMsgDirectServiceMethodResponse = 532
 k_ESOMsg_Create = 21
 k_ESOMsg_Update = 22
 k_ESOMsg_Destroy = 23
@@ -958,6 +973,58 @@ _CMSGGCHINVITEUSERTOLOBBY = _descriptor.Descriptor(
 )
 
 
+_CMSGGCHRECURRINGSUBSCRIPTIONSTATUSCHANGE = _descriptor.Descriptor(
+  name='CMsgGCHRecurringSubscriptionStatusChange',
+  full_name='csgo.CMsgGCHRecurringSubscriptionStatusChange',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='steamid', full_name='csgo.CMsgGCHRecurringSubscriptionStatusChange.steamid', index=0,
+      number=1, type=6, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='appid', full_name='csgo.CMsgGCHRecurringSubscriptionStatusChange.appid', index=1,
+      number=2, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='agreementid', full_name='csgo.CMsgGCHRecurringSubscriptionStatusChange.agreementid', index=2,
+      number=3, type=6, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='active', full_name='csgo.CMsgGCHRecurringSubscriptionStatusChange.active', index=3,
+      number=4, type=8, cpp_type=7, label=1,
+      has_default_value=False, default_value=False,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=352,
+  serialized_end=463,
+)
+
+
 _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_REQUEST_ATTRIBUTE = _descriptor.Descriptor(
   name='Attribute',
   full_name='csgo.CQuest_PublisherAddCommunityItemsToPlayer_Request.Attribute',
@@ -991,8 +1058,8 @@ _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_REQUEST_ATTRIBUTE = _descriptor.Descr
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=616,
-  serialized_end=661,
+  serialized_start=729,
+  serialized_end=774,
 )
 
 _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_REQUEST = _descriptor.Descriptor(
@@ -1063,8 +1130,8 @@ _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_REQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=353,
-  serialized_end=661,
+  serialized_start=466,
+  serialized_end=774,
 )
 
 
@@ -1101,8 +1168,8 @@ _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_RESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=663,
-  serialized_end=761,
+  serialized_start=776,
+  serialized_end=874,
 )
 
 
@@ -1146,8 +1213,8 @@ _CCOMMUNITY_GAMEPERSONALDATACATEGORYINFO = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=763,
-  serialized_end=869,
+  serialized_start=876,
+  serialized_end=982,
 )
 
 
@@ -1177,8 +1244,8 @@ _CCOMMUNITY_GETGAMEPERSONALDATACATEGORIES_REQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=871,
-  serialized_end=936,
+  serialized_start=984,
+  serialized_end=1049,
 )
 
 
@@ -1215,8 +1282,8 @@ _CCOMMUNITY_GETGAMEPERSONALDATACATEGORIES_RESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=939,
-  serialized_end=1086,
+  serialized_start=1052,
+  serialized_end=1199,
 )
 
 
@@ -1267,8 +1334,8 @@ _CCOMMUNITY_GETGAMEPERSONALDATAENTRIES_REQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1088,
-  serialized_end=1205,
+  serialized_start=1201,
+  serialized_end=1318,
 )
 
 
@@ -1300,6 +1367,13 @@ _CCOMMUNITY_GETGAMEPERSONALDATAENTRIES_RESPONSE = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='continue_text', full_name='csgo.CCommunity_GetGamePersonalDataEntries_Response.continue_text', index=3,
+      number=4, type=9, cpp_type=9, label=1,
+      has_default_value=False, default_value=_b("").decode('utf-8'),
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -1312,8 +1386,8 @@ _CCOMMUNITY_GETGAMEPERSONALDATAENTRIES_RESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1207,
-  serialized_end=1315,
+  serialized_start=1321,
+  serialized_end=1452,
 )
 
 
@@ -1350,8 +1424,8 @@ _CCOMMUNITY_TERMINATEGAMEPERSONALDATAENTRIES_REQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1317,
-  serialized_end=1402,
+  serialized_start=1454,
+  serialized_end=1539,
 )
 
 
@@ -1381,8 +1455,8 @@ _CCOMMUNITY_TERMINATEGAMEPERSONALDATAENTRIES_RESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=1404,
-  serialized_end=1477,
+  serialized_start=1541,
+  serialized_end=1614,
 )
 
 _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_REQUEST_ATTRIBUTE.containing_type = _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_REQUEST
@@ -1391,6 +1465,7 @@ _CCOMMUNITY_GETGAMEPERSONALDATACATEGORIES_RESPONSE.fields_by_name['categories'].
 DESCRIPTOR.message_types_by_name['CMsgGCHVacVerificationChange'] = _CMSGGCHVACVERIFICATIONCHANGE
 DESCRIPTOR.message_types_by_name['CMsgGCHAccountPhoneNumberChange'] = _CMSGGCHACCOUNTPHONENUMBERCHANGE
 DESCRIPTOR.message_types_by_name['CMsgGCHInviteUserToLobby'] = _CMSGGCHINVITEUSERTOLOBBY
+DESCRIPTOR.message_types_by_name['CMsgGCHRecurringSubscriptionStatusChange'] = _CMSGGCHRECURRINGSUBSCRIPTIONSTATUSCHANGE
 DESCRIPTOR.message_types_by_name['CQuest_PublisherAddCommunityItemsToPlayer_Request'] = _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_REQUEST
 DESCRIPTOR.message_types_by_name['CQuest_PublisherAddCommunityItemsToPlayer_Response'] = _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_RESPONSE
 DESCRIPTOR.message_types_by_name['CCommunity_GamePersonalDataCategoryInfo'] = _CCOMMUNITY_GAMEPERSONALDATACATEGORYINFO
@@ -1408,98 +1483,104 @@ DESCRIPTOR.enum_types_by_name['ECommunityItemClass'] = _ECOMMUNITYITEMCLASS
 DESCRIPTOR.enum_types_by_name['ECommunityItemAttribute'] = _ECOMMUNITYITEMATTRIBUTE
 _sym_db.RegisterFileDescriptor(DESCRIPTOR)
 
-CMsgGCHVacVerificationChange = _reflection.GeneratedProtocolMessageType('CMsgGCHVacVerificationChange', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCHVACVERIFICATIONCHANGE,
-  __module__ = 'gcsystemmsgs_pb2'
+CMsgGCHVacVerificationChange = _reflection.GeneratedProtocolMessageType('CMsgGCHVacVerificationChange', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCHVACVERIFICATIONCHANGE,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCHVacVerificationChange)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCHVacVerificationChange)
 
-CMsgGCHAccountPhoneNumberChange = _reflection.GeneratedProtocolMessageType('CMsgGCHAccountPhoneNumberChange', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCHACCOUNTPHONENUMBERCHANGE,
-  __module__ = 'gcsystemmsgs_pb2'
+CMsgGCHAccountPhoneNumberChange = _reflection.GeneratedProtocolMessageType('CMsgGCHAccountPhoneNumberChange', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCHACCOUNTPHONENUMBERCHANGE,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCHAccountPhoneNumberChange)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCHAccountPhoneNumberChange)
 
-CMsgGCHInviteUserToLobby = _reflection.GeneratedProtocolMessageType('CMsgGCHInviteUserToLobby', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCHINVITEUSERTOLOBBY,
-  __module__ = 'gcsystemmsgs_pb2'
+CMsgGCHInviteUserToLobby = _reflection.GeneratedProtocolMessageType('CMsgGCHInviteUserToLobby', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCHINVITEUSERTOLOBBY,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCHInviteUserToLobby)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCHInviteUserToLobby)
 
-CQuest_PublisherAddCommunityItemsToPlayer_Request = _reflection.GeneratedProtocolMessageType('CQuest_PublisherAddCommunityItemsToPlayer_Request', (_message.Message,), dict(
+CMsgGCHRecurringSubscriptionStatusChange = _reflection.GeneratedProtocolMessageType('CMsgGCHRecurringSubscriptionStatusChange', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCHRECURRINGSUBSCRIPTIONSTATUSCHANGE,
+  '__module__' : 'gcsystemmsgs_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgGCHRecurringSubscriptionStatusChange)
+  })
+_sym_db.RegisterMessage(CMsgGCHRecurringSubscriptionStatusChange)
 
-  Attribute = _reflection.GeneratedProtocolMessageType('Attribute', (_message.Message,), dict(
-    DESCRIPTOR = _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_REQUEST_ATTRIBUTE,
-    __module__ = 'gcsystemmsgs_pb2'
+CQuest_PublisherAddCommunityItemsToPlayer_Request = _reflection.GeneratedProtocolMessageType('CQuest_PublisherAddCommunityItemsToPlayer_Request', (_message.Message,), {
+
+  'Attribute' : _reflection.GeneratedProtocolMessageType('Attribute', (_message.Message,), {
+    'DESCRIPTOR' : _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_REQUEST_ATTRIBUTE,
+    '__module__' : 'gcsystemmsgs_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CQuest_PublisherAddCommunityItemsToPlayer_Request.Attribute)
-    ))
+    })
   ,
-  DESCRIPTOR = _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_REQUEST,
-  __module__ = 'gcsystemmsgs_pb2'
+  'DESCRIPTOR' : _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_REQUEST,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CQuest_PublisherAddCommunityItemsToPlayer_Request)
-  ))
+  })
 _sym_db.RegisterMessage(CQuest_PublisherAddCommunityItemsToPlayer_Request)
 _sym_db.RegisterMessage(CQuest_PublisherAddCommunityItemsToPlayer_Request.Attribute)
 
-CQuest_PublisherAddCommunityItemsToPlayer_Response = _reflection.GeneratedProtocolMessageType('CQuest_PublisherAddCommunityItemsToPlayer_Response', (_message.Message,), dict(
-  DESCRIPTOR = _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_RESPONSE,
-  __module__ = 'gcsystemmsgs_pb2'
+CQuest_PublisherAddCommunityItemsToPlayer_Response = _reflection.GeneratedProtocolMessageType('CQuest_PublisherAddCommunityItemsToPlayer_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CQUEST_PUBLISHERADDCOMMUNITYITEMSTOPLAYER_RESPONSE,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CQuest_PublisherAddCommunityItemsToPlayer_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CQuest_PublisherAddCommunityItemsToPlayer_Response)
 
-CCommunity_GamePersonalDataCategoryInfo = _reflection.GeneratedProtocolMessageType('CCommunity_GamePersonalDataCategoryInfo', (_message.Message,), dict(
-  DESCRIPTOR = _CCOMMUNITY_GAMEPERSONALDATACATEGORYINFO,
-  __module__ = 'gcsystemmsgs_pb2'
+CCommunity_GamePersonalDataCategoryInfo = _reflection.GeneratedProtocolMessageType('CCommunity_GamePersonalDataCategoryInfo', (_message.Message,), {
+  'DESCRIPTOR' : _CCOMMUNITY_GAMEPERSONALDATACATEGORYINFO,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CCommunity_GamePersonalDataCategoryInfo)
-  ))
+  })
 _sym_db.RegisterMessage(CCommunity_GamePersonalDataCategoryInfo)
 
-CCommunity_GetGamePersonalDataCategories_Request = _reflection.GeneratedProtocolMessageType('CCommunity_GetGamePersonalDataCategories_Request', (_message.Message,), dict(
-  DESCRIPTOR = _CCOMMUNITY_GETGAMEPERSONALDATACATEGORIES_REQUEST,
-  __module__ = 'gcsystemmsgs_pb2'
+CCommunity_GetGamePersonalDataCategories_Request = _reflection.GeneratedProtocolMessageType('CCommunity_GetGamePersonalDataCategories_Request', (_message.Message,), {
+  'DESCRIPTOR' : _CCOMMUNITY_GETGAMEPERSONALDATACATEGORIES_REQUEST,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CCommunity_GetGamePersonalDataCategories_Request)
-  ))
+  })
 _sym_db.RegisterMessage(CCommunity_GetGamePersonalDataCategories_Request)
 
-CCommunity_GetGamePersonalDataCategories_Response = _reflection.GeneratedProtocolMessageType('CCommunity_GetGamePersonalDataCategories_Response', (_message.Message,), dict(
-  DESCRIPTOR = _CCOMMUNITY_GETGAMEPERSONALDATACATEGORIES_RESPONSE,
-  __module__ = 'gcsystemmsgs_pb2'
+CCommunity_GetGamePersonalDataCategories_Response = _reflection.GeneratedProtocolMessageType('CCommunity_GetGamePersonalDataCategories_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CCOMMUNITY_GETGAMEPERSONALDATACATEGORIES_RESPONSE,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CCommunity_GetGamePersonalDataCategories_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CCommunity_GetGamePersonalDataCategories_Response)
 
-CCommunity_GetGamePersonalDataEntries_Request = _reflection.GeneratedProtocolMessageType('CCommunity_GetGamePersonalDataEntries_Request', (_message.Message,), dict(
-  DESCRIPTOR = _CCOMMUNITY_GETGAMEPERSONALDATAENTRIES_REQUEST,
-  __module__ = 'gcsystemmsgs_pb2'
+CCommunity_GetGamePersonalDataEntries_Request = _reflection.GeneratedProtocolMessageType('CCommunity_GetGamePersonalDataEntries_Request', (_message.Message,), {
+  'DESCRIPTOR' : _CCOMMUNITY_GETGAMEPERSONALDATAENTRIES_REQUEST,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CCommunity_GetGamePersonalDataEntries_Request)
-  ))
+  })
 _sym_db.RegisterMessage(CCommunity_GetGamePersonalDataEntries_Request)
 
-CCommunity_GetGamePersonalDataEntries_Response = _reflection.GeneratedProtocolMessageType('CCommunity_GetGamePersonalDataEntries_Response', (_message.Message,), dict(
-  DESCRIPTOR = _CCOMMUNITY_GETGAMEPERSONALDATAENTRIES_RESPONSE,
-  __module__ = 'gcsystemmsgs_pb2'
+CCommunity_GetGamePersonalDataEntries_Response = _reflection.GeneratedProtocolMessageType('CCommunity_GetGamePersonalDataEntries_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CCOMMUNITY_GETGAMEPERSONALDATAENTRIES_RESPONSE,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CCommunity_GetGamePersonalDataEntries_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CCommunity_GetGamePersonalDataEntries_Response)
 
-CCommunity_TerminateGamePersonalDataEntries_Request = _reflection.GeneratedProtocolMessageType('CCommunity_TerminateGamePersonalDataEntries_Request', (_message.Message,), dict(
-  DESCRIPTOR = _CCOMMUNITY_TERMINATEGAMEPERSONALDATAENTRIES_REQUEST,
-  __module__ = 'gcsystemmsgs_pb2'
+CCommunity_TerminateGamePersonalDataEntries_Request = _reflection.GeneratedProtocolMessageType('CCommunity_TerminateGamePersonalDataEntries_Request', (_message.Message,), {
+  'DESCRIPTOR' : _CCOMMUNITY_TERMINATEGAMEPERSONALDATAENTRIES_REQUEST,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CCommunity_TerminateGamePersonalDataEntries_Request)
-  ))
+  })
 _sym_db.RegisterMessage(CCommunity_TerminateGamePersonalDataEntries_Request)
 
-CCommunity_TerminateGamePersonalDataEntries_Response = _reflection.GeneratedProtocolMessageType('CCommunity_TerminateGamePersonalDataEntries_Response', (_message.Message,), dict(
-  DESCRIPTOR = _CCOMMUNITY_TERMINATEGAMEPERSONALDATAENTRIES_RESPONSE,
-  __module__ = 'gcsystemmsgs_pb2'
+CCommunity_TerminateGamePersonalDataEntries_Response = _reflection.GeneratedProtocolMessageType('CCommunity_TerminateGamePersonalDataEntries_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CCOMMUNITY_TERMINATEGAMEPERSONALDATAENTRIES_RESPONSE,
+  '__module__' : 'gcsystemmsgs_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CCommunity_TerminateGamePersonalDataEntries_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CCommunity_TerminateGamePersonalDataEntries_Response)
 
 
-DESCRIPTOR._options = None
 # @@protoc_insertion_point(module_scope)

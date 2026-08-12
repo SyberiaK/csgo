@@ -12,10 +12,12 @@ __all__ = ['EClientReportingVersion',
            'EGCMsgResponse',
            'EGCSystemMsg',
            'EGCToGCMsg',
+           'EInitSystemResult',
            'ESOMsg',
            'EUnlockStyle',
            'GCClientLauncherType',
-           'GCConnectionStatus',]
+           'GCConnectionStatus',
+           'QuestType',]
 
 
 class EClientReportingVersion(IntEnum):
@@ -62,7 +64,6 @@ class ECsgoGCMsg(IntEnum):
     EMsgGCCStrike15_v2_MatchmakingClient2GCHello = 9109
     EMsgGCCStrike15_v2_MatchmakingGC2ClientHello = 9110
     EMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon = 9112
-    EMsgGCCStrike15_v2_MatchmakingGCOperationalStats = 9115
     EMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate = 9117
     EMsgGCCStrike15_v2_ServerNotificationForUserPenalty = 9118
     EMsgGCCStrike15_v2_ClientReportPlayer = 9119
@@ -147,6 +148,20 @@ class ECsgoGCMsg(IntEnum):
     EMsgGCCStrike15_v2_ClientRedeemMissionReward = 9209
     EMsgGCCStrike15_ClientDeepStats = 9210
     EMsgGCCStrike15_StartAgreementSessionInGame = 9211
+    EMsgGCCStrike15_v2_GC2ClientInitSystem = 9212
+    EMsgGCCStrike15_v2_GC2ClientInitSystem_Response = 9213
+    EMsgGCCStrike15_v2_PrivateQueues = 9214
+    EMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt = 9215
+    EMsgGCCStrike15_v2_BetaEnrollment = 9217
+    EMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName = 9218
+    EMsgGCCStrike15_v2_ClientRedeemFreeReward = 9219
+    EMsgGCCStrike15_v2_ClientNetworkConfig = 9220
+    EMsgGCCStrike15_v2_GC2ClientNotifyXPShop = 9221
+    EMsgGCCStrike15_v2_Client2GcAckXPShopTracks = 9222
+    EMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats = 9223
+    EMsgGCCStrike15_v2_PremierSeasonSummary = 9224
+    EMsgGCCStrike15_v2_RequestRecurringMissionSchedule = 9225
+    EMsgGCCStrike15_v2_RecurringMissionSchema = 9226
 
 
 class ECsgoSteamUserStat(IntEnum):
@@ -186,11 +201,16 @@ class EGCItemCustomizationNotification(IntEnum):
     StatTrakSwap = 1088
     RemovePatch = 1089
     ApplyPatch = 1090
+    ApplyKeychain = 1091
+    RemoveKeychain = 1092
     ActivateFanToken = 9178
     ActivateOperationCoin = 9179
     GraffitiUnseal = 9185
     GenerateSouvenir = 9204
     ClientRedeemMissionReward = 9209
+    ClientRedeemFreeReward = 9219
+    XpShopUseTicket = 9221
+    XpShopAckTracks = 9222
 
 
 class EGCItemMsg(IntEnum):
@@ -248,7 +268,6 @@ class EGCItemMsg(IntEnum):
     EMsgGCRemoveUniqueCraftIndexResponse = 1056
     EMsgGCSaxxyBroadcast = 1057
     EMsgGCBackpackSortFinished = 1058
-    EMsgGCAdjustItemEquippedState = 1059
     EMsgGCCollectItem = 1061
     EMsgGCItemAcknowledged__DEPRECATED = 1062
     EMsgGC_ReportAbuse = 1065
@@ -307,6 +326,7 @@ class EGCItemMsg(IntEnum):
     EMsgGCDev_NewItemRequest = 2001
     EMsgGCDev_NewItemRequestResponse = 2002
     EMsgGCDev_PaintKitDropItem = 2003
+    EMsgGCDev_SchemaReservationRequest = 2004
     EMsgGCStoreGetUserData = 2500
     EMsgGCStoreGetUserDataResponse = 2501
     EMsgGCStorePurchaseInit_DEPRECATED = 2502
@@ -330,13 +350,17 @@ class EGCItemMsg(IntEnum):
     EMsgGCToGCIsTrustedServerResponse = 2520
     EMsgGCToGCBroadcastConsoleCommand = 2521
     EMsgGCServerVersionUpdated = 2522
-    EMsgGCApplyAutograph = 2523
     EMsgGCToGCWebAPIAccountChanged = 2524
     EMsgGCRequestAnnouncements = 2525
     EMsgGCRequestAnnouncementsResponse = 2526
     EMsgGCRequestPassportItemGrant = 2527
     EMsgGCClientVersionUpdated = 2528
-    EMsgGCAdjustItemEquippedStateMulti = 2529
+    EMsgGCRecurringSubscriptionStatus = 2530
+    EMsgGCAdjustEquipSlotsManual = 2531
+    EMsgGCAdjustEquipSlotsShuffle = 2532
+    EMsgGCNameItemAndEquip = 2533
+    EMsgGCOpenCrate = 2534
+    EMsgGCAcknowledgeRentalExpiration = 2535
 
 
 class EGCMsgResponse(IntEnum):
@@ -443,6 +467,9 @@ class EGCSystemMsg(IntEnum):
     EGCMsgGetGamePersonalDataEntriesResponse = 527
     EGCMsgTerminateGamePersonalDataEntriesRequest = 528
     EGCMsgTerminateGamePersonalDataEntriesResponse = 529
+    EGCMsgRecurringSubscriptionStatusChange = 530
+    EGCMsgDirectServiceMethod = 531
+    EGCMsgDirectServiceMethodResponse = 532
 
 
 class EGCToGCMsg(IntEnum):
@@ -454,6 +481,19 @@ class EGCToGCMsg(IntEnum):
     EMsgRequestSessionIP = 155
     EMsgRequestSessionIPResponse = 156
     EGCToGCMsgMasterStartupComplete = 157
+
+
+EInitSystemResult = IntEnum('EInitSystemResult', {
+    'Invalid': 0,
+    'Success': 1,
+    'None': 2,
+    'NotFound': 3,
+    'Existing': 4,
+    'FailedOpen': 5,
+    'Mismatch': 6,
+    'FailedInit': 7,
+    'Max': 8,
+})
 
 
 class ESOMsg(IntEnum):
@@ -480,6 +520,7 @@ class GCClientLauncherType(IntEnum):
     DEFAULT = 0
     PERFECTWORLD = 1
     STEAMCHINA = 2
+    SOURCE2 = 3
 
 
 class GCConnectionStatus(IntEnum):
@@ -488,3 +529,8 @@ class GCConnectionStatus(IntEnum):
     NO_SESSION = 2
     NO_SESSION_IN_LOGON_QUEUE = 3
     NO_STEAM = 4
+
+
+class QuestType(IntEnum):
+    EQuestType_Operation = 1
+    EQuestType_RecurringMission = 2

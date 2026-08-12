@@ -1,10 +1,9 @@
 syntax = "proto2";
 package csgo;
+
 import "steammessages.proto";
 import "engine_gcmessages.proto";
-
-option optimize_for = SPEED;
-option py_generic_services = false;
+import "gcsdk_gcmessages.proto";
 
 enum ECsgoGCMsg {
 	k_EMsgGCCStrike15_v2_Base = 9100;
@@ -17,7 +16,6 @@ enum ECsgoGCMsg {
 	k_EMsgGCCStrike15_v2_MatchmakingClient2GCHello = 9109;
 	k_EMsgGCCStrike15_v2_MatchmakingGC2ClientHello = 9110;
 	k_EMsgGCCStrike15_v2_MatchmakingGC2ClientAbandon = 9112;
-	k_EMsgGCCStrike15_v2_MatchmakingGCOperationalStats = 9115;
 	k_EMsgGCCStrike15_v2_MatchmakingOperator2GCBlogUpdate = 9117;
 	k_EMsgGCCStrike15_v2_ServerNotificationForUserPenalty = 9118;
 	k_EMsgGCCStrike15_v2_ClientReportPlayer = 9119;
@@ -102,6 +100,20 @@ enum ECsgoGCMsg {
 	k_EMsgGCCStrike15_v2_ClientRedeemMissionReward = 9209;
 	k_EMsgGCCStrike15_ClientDeepStats = 9210;
 	k_EMsgGCCStrike15_StartAgreementSessionInGame = 9211;
+	k_EMsgGCCStrike15_v2_GC2ClientInitSystem = 9212;
+	k_EMsgGCCStrike15_v2_GC2ClientInitSystem_Response = 9213;
+	k_EMsgGCCStrike15_v2_PrivateQueues = 9214;
+	k_EMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt = 9215;
+	k_EMsgGCCStrike15_v2_BetaEnrollment = 9217;
+	k_EMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName = 9218;
+	k_EMsgGCCStrike15_v2_ClientRedeemFreeReward = 9219;
+	k_EMsgGCCStrike15_v2_ClientNetworkConfig = 9220;
+	k_EMsgGCCStrike15_v2_GC2ClientNotifyXPShop = 9221;
+	k_EMsgGCCStrike15_v2_Client2GcAckXPShopTracks = 9222;
+	k_EMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats = 9223;
+	k_EMsgGCCStrike15_v2_PremierSeasonSummary = 9224;
+	k_EMsgGCCStrike15_v2_RequestRecurringMissionSchedule = 9225;
+	k_EMsgGCCStrike15_v2_RecurringMissionSchema = 9226;
 }
 
 enum ECsgoSteamUserStat {
@@ -110,10 +122,27 @@ enum ECsgoSteamUserStat {
 	k_ECsgoSteamUserStat_SurvivedDangerZone = 3;
 }
 
+enum QuestType {
+	k_EQuestType_Operation = 1;
+	k_EQuestType_RecurringMission = 2;
+}
+
 enum EClientReportingVersion {
 	k_EClientReportingVersion_OldVersion = 0;
 	k_EClientReportingVersion_BetaVersion = 1;
 	k_EClientReportingVersion_SupportsTrustedMode = 2;
+}
+
+enum EInitSystemResult {
+	k_EInitSystemResult_Invalid = 0;
+	k_EInitSystemResult_Success = 1;
+	k_EInitSystemResult_None = 2;
+	k_EInitSystemResult_NotFound = 3;
+	k_EInitSystemResult_Existing = 4;
+	k_EInitSystemResult_FailedOpen = 5;
+	k_EInitSystemResult_Mismatch = 6;
+	k_EInitSystemResult_FailedInit = 7;
+	k_EInitSystemResult_Max = 8;
 }
 
 message GameServerPing {
@@ -179,6 +208,7 @@ message GlobalStatistics {
 	optional uint32 active_survey_id = 13;
 	optional uint32 rtime32_cur = 14;
 	optional uint32 rtime32_event_start = 15;
+	optional uint32 required_appid_version2 = 16;
 }
 
 message OperationalStatisticDescription {
@@ -197,13 +227,35 @@ message OperationalStatisticsPacket {
 	repeated csgo.OperationalStatisticElement values = 3;
 }
 
+message OperationalVarValue {
+	optional string name = 1;
+	optional int32 ivalue = 2;
+	optional float fvalue = 3;
+	optional bytes svalue = 4;
+}
+
 message PlayerRankingInfo {
+	message PerMapRank {
+		optional uint32 map_id = 1;
+		optional uint32 rank_id = 2;
+		optional uint32 wins = 3;
+	}
+
 	optional uint32 account_id = 1;
 	optional uint32 rank_id = 2;
 	optional uint32 wins = 3;
 	optional float rank_change = 4;
 	optional uint32 rank_type_id = 6;
 	optional uint32 tv_control = 7;
+	optional uint64 rank_window_stats = 8;
+	optional string leaderboard_name = 9;
+	optional uint32 rank_if_win = 10;
+	optional uint32 rank_if_lose = 11;
+	optional uint32 rank_if_tie = 12;
+	repeated csgo.PlayerRankingInfo.PerMapRank per_map_rank = 13;
+	optional uint32 leaderboard_name_status = 14;
+	optional uint32 highest_rank = 15;
+	optional uint32 rank_expiry = 16;
 }
 
 message PlayerCommendationInfo {
@@ -295,6 +347,7 @@ message ScoreLeaderboardData {
 	optional uint32 score = 2;
 	repeated csgo.ScoreLeaderboardData.AccountEntries accountentries = 3;
 	repeated csgo.ScoreLeaderboardData.Entry matchentries = 5;
+	optional string leaderboard_name = 6;
 }
 
 message PlayerQuestData {
@@ -302,6 +355,10 @@ message PlayerQuestData {
 		optional uint64 quest_id = 1;
 		optional int32 quest_normal_points_earned = 2;
 		optional int32 quest_bonus_points_earned = 3;
+		optional int32 quest_normal_points_required = 4;
+		optional int32 quest_reward_xp = 5;
+		optional int32 quest_period = 6;
+		optional csgo.QuestType quest_type = 7 [default = k_EQuestType_Operation];
 	}
 
 	optional uint32 quester_account_id = 1;
@@ -367,18 +424,14 @@ message CMsgGC_ServerQuestUpdateData {
 	optional bytes binary_data = 2;
 	optional uint32 mm_game_mode = 3;
 	optional csgo.ScoreLeaderboardData missionlbsdata = 4;
-}
-
-message CMsgGCCStrike15_v2_MatchmakingGCOperationalStats {
-	optional int32 packetid = 1;
-	repeated csgo.OperationalStatisticDescription namekeys = 2;
-	repeated csgo.OperationalStatisticsPacket packets = 3;
+	optional uint32 flags = 5;
 }
 
 message CMsgGCCStrike15_v2_MatchmakingGC2ServerConfirm {
 	optional uint32 token = 1;
 	optional uint32 stamp = 2;
 	optional uint64 exchange = 3;
+	optional uint32 retry = 4;
 }
 
 message CMsgGCCStrike15_v2_GC2ServerReservationUpdate {
@@ -393,10 +446,19 @@ message CMsgGCCStrike15_v2_MatchmakingStart {
 	optional uint32 client_version = 4;
 	optional csgo.TournamentMatchSetup tournament_match = 5;
 	optional bool prime_only = 6;
+	optional uint32 tv_control = 7;
+	optional uint64 lobby_id = 8;
 }
 
 message CMsgGCCStrike15_v2_MatchmakingStop {
 	optional int32 abandon = 1;
+}
+
+message CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note {
+	optional int32 type = 1;
+	optional int32 region_id = 2;
+	optional float region_r = 3;
+	optional float distance = 4;
 }
 
 message CMsgGCCStrike15_v2_MatchmakingClient2ServerPing {
@@ -406,16 +468,12 @@ message CMsgGCCStrike15_v2_MatchmakingClient2ServerPing {
 	repeated csgo.DataCenterPing data_center_pings = 4;
 	optional uint32 max_ping = 5;
 	optional fixed32 test_token = 6;
+	optional bytes search_key = 7;
+	repeated csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note notes = 8;
+	optional string debug_message = 9;
 }
 
 message CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate {
-	message Note {
-		optional int32 type = 1;
-		optional int32 region_id = 2;
-		optional float region_r = 3;
-		optional float distance = 4;
-	}
-
 	optional int32 matchmaking = 1;
 	repeated uint32 waiting_account_id_sessions = 2;
 	optional string error = 3;
@@ -426,7 +484,7 @@ message CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate {
 	repeated uint32 failready_account_id_sessions = 10;
 	repeated uint32 vacbanned_account_id_sessions = 11;
 	optional csgo.IpAddressMask server_ipaddress_mask = 12;
-	repeated csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate.Note notes = 13;
+	repeated csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientUpdate_Note notes = 13;
 	repeated uint32 penalty_account_id_sessions_green = 14;
 	repeated uint32 insufficientlevel_sessions = 15;
 	repeated uint32 vsncheck_account_id_sessions = 16;
@@ -450,6 +508,16 @@ message CDataGCCStrike15_v2_TournamentMatchDraft {
 	optional int32 team_id_veto1 = 8;
 	optional int32 team_id_pickn = 9;
 	repeated csgo.CDataGCCStrike15_v2_TournamentMatchDraft.Entry drafts = 10;
+	repeated int32 vote_mapid_0 = 11;
+	repeated int32 vote_mapid_1 = 12;
+	repeated int32 vote_mapid_2 = 13;
+	repeated int32 vote_mapid_3 = 14;
+	repeated int32 vote_mapid_4 = 15;
+	repeated int32 vote_mapid_5 = 16;
+	repeated int32 vote_starting_side = 17;
+	optional int32 vote_phase = 18;
+	optional float vote_phase_start = 19;
+	optional float vote_phase_length = 20;
 }
 
 message CPreMatchInfoData {
@@ -484,6 +552,10 @@ message CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve {
 	optional csgo.CPreMatchInfoData pre_match_data = 15;
 	optional uint32 rtime32_event_start = 16;
 	optional uint32 tv_control = 17;
+	repeated csgo.OperationalVarValue op_var_values = 19;
+	optional uint32 socache_control = 20;
+	repeated int32 teammate_colors = 21;
+	optional uint32 match_id_additional = 22;
 }
 
 message CMsgGCCStrike15_v2_MatchmakingServerReservationResponse {
@@ -504,6 +576,8 @@ message CMsgGCCStrike15_v2_MatchmakingServerReservationResponse {
 	optional uint32 steamdatagram_routing = 17;
 	optional fixed32 test_token = 15;
 	optional uint32 flags = 16;
+	optional uint32 system_load = 18;
+	optional uint32 cpus_online = 19;
 }
 
 message CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve {
@@ -514,6 +588,8 @@ message CMsgGCCStrike15_v2_MatchmakingGC2ClientReserve {
 	optional csgo.CMsgGCCStrike15_v2_MatchmakingGC2ServerReserve reservation = 5;
 	optional string map = 6;
 	optional string server_address = 7;
+	optional csgo.DataCenterPing gs_ping = 8;
+	optional uint32 gs_location_id = 9;
 }
 
 message CMsgGCCStrike15_v2_MatchmakingServerRoundStats {
@@ -551,6 +627,8 @@ message CMsgGCCStrike15_v2_MatchmakingServerRoundStats {
 	repeated int32 enemy_2ks = 28;
 	repeated int32 player_spawned = 29;
 	repeated int32 team_spawn_count = 30;
+	optional uint32 max_rounds = 31;
+	optional int32 map_id = 32;
 }
 
 message CMsgGCCStrike15_v2_MatchmakingClient2GCHello {
@@ -576,6 +654,7 @@ message CMsgGCCStrike15_v2_MatchmakingGC2ClientHello {
 	optional int32 player_cur_xp = 18;
 	optional int32 player_xp_bonus_flags = 19;
 	repeated csgo.PlayerRankingInfo rankings = 20;
+	optional uint64 owcaseid = 21;
 }
 
 message CMsgGCCStrike15_v2_AccountPrivacySettings {
@@ -702,6 +781,12 @@ message CMsgGCCstrike15_v2_ClientRedeemMissionReward {
 	optional uint32 expected_cost = 4;
 }
 
+message CMsgGCCstrike15_v2_ClientRedeemFreeReward {
+	optional uint32 generation_time = 1;
+	optional uint32 redeemable_balance = 2;
+	repeated uint64 items = 3;
+}
+
 message CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded {
 	repeated csgo.XpProgressData xp_progress_data = 1;
 	optional uint32 account_id = 2;
@@ -709,6 +794,14 @@ message CMsgGCCstrike15_v2_GC2ServerNotifyXPRewarded {
 	optional uint32 current_level = 4;
 	optional uint32 upgraded_defidx = 5;
 	optional uint32 operation_points_awarded = 6;
+	optional uint32 free_rewards = 7;
+	optional uint32 xp_trail_remaining = 8;
+	optional int32 xp_trail_xp_needed = 9;
+	optional uint32 xp_trail_level = 10;
+}
+
+message CMsgGCCStrike15_v2_ClientNetworkConfig {
+	optional bytes data = 1;
 }
 
 message CMsgGCCStrike15_ClientDeepStats {
@@ -745,6 +838,35 @@ message CMsgGCCStrike15_v2_ClientRequestPlayersProfile {
 message CMsgGCCStrike15_v2_PlayersProfile {
 	optional uint32 request_id = 1;
 	repeated csgo.CMsgGCCStrike15_v2_MatchmakingGC2ClientHello account_profiles = 2;
+}
+
+message CMsgGCCStrike15_v2_PremierSeasonSummary {
+	message DataPerWeek {
+		optional uint64 week_id = 1;
+		optional uint32 rank_id = 2;
+		optional uint32 matches_played = 3;
+	}
+
+	message DataPerMap {
+		optional uint32 map_id = 1;
+		optional uint32 wins = 2;
+		optional uint32 ties = 3;
+		optional uint32 losses = 4;
+		optional uint32 rounds = 5;
+		optional uint32 kills = 6;
+		optional uint32 headshots = 7;
+		optional uint32 assists = 8;
+		optional uint32 deaths = 9;
+		optional uint32 mvps = 10;
+		optional uint32 rounds_3k = 11;
+		optional uint32 rounds_4k = 12;
+		optional uint32 rounds_5k = 13;
+	}
+
+	optional uint32 account_id = 1;
+	optional uint32 season_id = 2;
+	repeated csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerWeek data_per_week = 3;
+	repeated csgo.CMsgGCCStrike15_v2_PremierSeasonSummary.DataPerMap data_per_map = 4;
 }
 
 message CMsgGCCStrike15_v2_PlayerOverwatchCaseUpdate {
@@ -806,6 +928,10 @@ message CEconItemPreviewDataBlock {
 		optional float scale = 4;
 		optional float rotation = 5;
 		optional uint32 tint_id = 6;
+		optional float offset_x = 7;
+		optional float offset_y = 8;
+		optional float offset_z = 9;
+		optional uint32 pattern = 10;
 	}
 
 	optional uint32 accountid = 1;
@@ -826,6 +952,8 @@ message CEconItemPreviewDataBlock {
 	optional uint32 dropreason = 16;
 	optional uint32 musicindex = 17;
 	optional int32 entindex = 18;
+	optional uint32 petindex = 19;
+	repeated csgo.CEconItemPreviewDataBlock.Sticker keychains = 20;
 }
 
 message CMsgGCCStrike15_v2_MatchEndRewardDropsNotification {
@@ -921,6 +1049,12 @@ message CMsgGCCStrike15_v2_MatchList {
 	optional csgo.CDataGCCStrike15_v2_TournamentInfo tournamentinfo = 6;
 }
 
+message CMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt {
+	optional int32 eventid = 1;
+	repeated csgo.CDataGCCStrike15_v2_MatchInfo matches = 2;
+	optional uint32 accountid = 3;
+}
+
 message CMsgGCCStrike15_v2_Predictions {
 	message GroupMatchTeamPick {
 		optional int32 sectionid = 1;
@@ -954,6 +1088,26 @@ message CAttribute_String {
 	optional string value = 1;
 }
 
+message CMsgLegacySource1ClientWelcome {
+	message Location {
+		optional float latitude = 1;
+		optional float longitude = 2;
+		optional string country = 3;
+	}
+
+	optional uint32 version = 1;
+	optional bytes game_data = 2;
+	repeated csgo.CMsgSOCacheSubscribed outofdate_subscribed_caches = 3;
+	repeated csgo.CMsgSOCacheSubscriptionCheck uptodate_subscribed_caches = 4;
+	optional csgo.CMsgLegacySource1ClientWelcome.Location location = 5;
+	optional bytes game_data2 = 6;
+	optional uint32 rtime32_gc_welcome_timestamp = 7;
+	optional uint32 currency = 8;
+	optional uint32 balance = 9;
+	optional string balance_url = 10;
+	optional string txn_country_code = 11;
+}
+
 message CMsgCStrike15Welcome {
 	optional uint32 store_item_hash = 5;
 	optional uint32 timeplayedconsecutively = 6;
@@ -976,6 +1130,7 @@ message CMsgGCCStrike15_v2_ServerVarValueNotificationInfo {
 	optional uint32 accountid = 1;
 	repeated uint32 viewangles = 2;
 	optional uint32 type = 3;
+	repeated uint32 userdata = 4;
 }
 
 message CMsgGCCStrike15_v2_GiftsLeaderboardRequest {
@@ -1016,6 +1171,22 @@ message CSOEconCoupon {
 	optional fixed32 expiration_date = 3;
 }
 
+message CSOAccountItemPersonalStore {
+	optional uint32 generation_time = 1;
+	optional uint32 redeemable_balance = 2;
+	repeated uint64 items = 3;
+}
+
+message CSOAccountXpShop {
+	optional uint32 generation_time = 1;
+	optional uint32 redeemable_balance = 2;
+	repeated uint32 xp_tracks = 3;
+}
+
+message CSOAccountKeychainRemoveToolCharges {
+	optional uint32 charges = 1;
+}
+
 message CSOQuestProgress {
 	optional uint32 questid = 1 [(key_field) = true];
 	optional uint32 points_remaining = 2;
@@ -1032,10 +1203,48 @@ message CSOAccountSeasonalOperation {
 	optional uint32 season_pass_time = 7;
 }
 
+message CSOAccountRecurringSubscription {
+	optional uint32 time_next_cycle = 1;
+	optional uint32 time_initiated = 2;
+}
+
+message CSOGameAccountSteamChina {
+	optional uint32 time_last_update = 1;
+	optional uint32 time_comms_ban = 2;
+	optional uint32 time_play_ban = 3;
+}
+
 message CSOPersonaDataPublic {
 	optional int32 player_level = 1;
 	optional csgo.PlayerCommendationInfo commendation = 2;
 	optional bool elevated_state = 3;
+	optional uint32 xp_trail_timestamp_refresh = 4;
+	optional uint32 xp_trail_level = 5;
+}
+
+message CSOAccountRecurringMission {
+	optional uint32 account_id = 1;
+	optional uint32 mission_id = 2;
+	optional uint32 period = 3;
+	optional uint32 progress = 4;
+}
+
+message CMsgGCCStrike15_v2_GC2ClientNotifyXPShop {
+	optional csgo.CSOAccountXpShop prematch = 1;
+	optional csgo.CSOAccountXpShop postmatch = 2;
+	optional uint32 current_xp = 3;
+	optional uint32 current_level = 4;
+}
+
+message CMsgGCCStrike15_v2_Client2GcAckXPShopTracks {
+}
+
+message CMsgGCCStrike15_v2_MatchmakingGC2ClientSearchStats {
+	optional uint32 gs_location_id = 1;
+	optional uint32 data_center_id = 2;
+	optional uint32 num_locked_in = 3;
+	optional uint32 num_found_nearby = 4;
+	optional uint32 note_level = 5;
 }
 
 message CMsgGC_GlobalGame_Subscribe {
@@ -1097,7 +1306,7 @@ message PlayerDecalDigitalSignature {
 	optional uint32 rtime = 3;
 	repeated float endpos = 4;
 	repeated float startpos = 5;
-	repeated float right = 6;
+	repeated float left = 6;
 	optional uint32 tx_defidx = 7;
 	optional int32 entindex = 8;
 	optional uint32 hitbox = 9;
@@ -1111,6 +1320,10 @@ message PlayerDecalDigitalSignature {
 message CMsgGCCStrike15_v2_ClientPlayerDecalSign {
 	optional csgo.PlayerDecalDigitalSignature data = 1;
 	optional uint64 itemid = 2;
+}
+
+message CMsgGCCStrike15_v2_BetaEnrollment {
+	optional uint32 eresult = 1;
 }
 
 message CMsgGCCStrike15_v2_ClientLogonFatalError {
@@ -1154,6 +1367,7 @@ message CMsgGCCStrike15_v2_Party_SearchResults {
 		optional uint32 apr = 4;
 		optional uint32 ark = 5;
 		optional uint32 loc = 6;
+		optional uint32 accountid = 7;
 	}
 
 	repeated csgo.CMsgGCCStrike15_v2_Party_SearchResults.Entry entries = 1;
@@ -1280,9 +1494,52 @@ message CMsgGCCStrike15_v2_GC2ClientRefuseSecureMode {
 	optional bool kick_user = 5;
 	optional bool show_trusted_ui = 6;
 	optional bool show_warning_not_trusted = 7;
+	optional bool show_warning_not_trusted_2 = 8;
+	optional string files_prevented_trusted = 9;
 }
 
 message CMsgGCCStrike15_v2_GC2ClientRequestValidation {
 	optional bool full_report = 1;
 	optional string module = 2;
+}
+
+message CMsgGCCStrike15_v2_GC2ClientInitSystem {
+	optional bool load = 1;
+	optional string name = 2;
+	optional string outputname = 3;
+	optional bytes key_data = 4;
+	optional bytes sha_hash = 5;
+	optional int32 cookie = 6;
+	optional string manifest = 7;
+	optional bytes system_package = 8;
+	optional bool load_system = 9;
+}
+
+message CMsgGCCStrike15_v2_GC2ClientInitSystem_Response {
+	optional bool success = 1;
+	optional string diagnostic = 2;
+	optional bytes sha_hash = 3;
+	optional int32 response = 4;
+	optional int32 error_code1 = 5;
+	optional int32 error_code2 = 6;
+	optional int64 handle = 7;
+	optional csgo.EInitSystemResult einit_result = 8 [default = k_EInitSystemResult_Invalid];
+	optional int32 aux_system1 = 9;
+	optional int32 aux_system2 = 10;
+}
+
+message CMsgGCCStrike15_v2_SetPlayerLeaderboardSafeName {
+	optional string leaderboard_safe_name = 1;
+}
+
+message CMsgRequestRecurringMissionSchedule {
+}
+
+message CMsgRecurringMissionSchema {
+	message MissionTemplateList {
+		optional uint32 period = 1;
+		repeated bytes mission_templates = 2;
+	}
+
+	repeated csgo.CMsgRecurringMissionSchema.MissionTemplateList missions = 1;
 }

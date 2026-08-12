@@ -21,8 +21,8 @@ DESCRIPTOR = _descriptor.FileDescriptor(
   name='gcsdk_gcmessages.proto',
   package='csgo',
   syntax='proto2',
-  serialized_options=_b('H\001\220\001\000'),
-  serialized_pb=_b('\n\x16gcsdk_gcmessages.proto\x12\x04\x63sgo\x1a\x13steammessages.proto\")\n\rCMsgSOIDOwner\x12\x0c\n\x04type\x18\x01 \x01(\r\x12\n\n\x02id\x18\x02 \x01(\x04\"t\n\x12\x43MsgSOSingleObject\x12\x0f\n\x07type_id\x18\x02 \x01(\x05\x12\x13\n\x0bobject_data\x18\x03 \x01(\x0c\x12\x0f\n\x07version\x18\x04 \x01(\x06\x12\'\n\nowner_soid\x18\x05 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\"\xd7\x01\n\x15\x43MsgSOMultipleObjects\x12\x42\n\x10objects_modified\x18\x02 \x03(\x0b\x32(.csgo.CMsgSOMultipleObjects.SingleObject\x12\x0f\n\x07version\x18\x03 \x01(\x06\x12\'\n\nowner_soid\x18\x06 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\x1a@\n\x0cSingleObject\x12\x0f\n\x07type_id\x18\x01 \x01(\x05\x12\x13\n\x0bobject_data\x18\x02 \x01(\x0c:\n\x80\xa6\x1d\x80\x02\x88\xa6\x1d\x80\x08\"\xc6\x01\n\x15\x43MsgSOCacheSubscribed\x12;\n\x07objects\x18\x02 \x03(\x0b\x32*.csgo.CMsgSOCacheSubscribed.SubscribedType\x12\x0f\n\x07version\x18\x03 \x01(\x06\x12\'\n\nowner_soid\x18\x04 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\x1a\x36\n\x0eSubscribedType\x12\x0f\n\x07type_id\x18\x01 \x01(\x05\x12\x13\n\x0bobject_data\x18\x02 \x03(\x0c\"B\n\x17\x43MsgSOCacheUnsubscribed\x12\'\n\nowner_soid\x18\x02 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\"X\n\x1c\x43MsgSOCacheSubscriptionCheck\x12\x0f\n\x07version\x18\x02 \x01(\x06\x12\'\n\nowner_soid\x18\x03 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\"I\n\x1e\x43MsgSOCacheSubscriptionRefresh\x12\'\n\nowner_soid\x18\x02 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\"%\n\x12\x43MsgSOCacheVersion\x12\x0f\n\x07version\x18\x01 \x01(\x06\"\xa8\x03\n\x12\x43MsgAccountDetails\x12\r\n\x05valid\x18\x01 \x01(\x08\x12\x14\n\x0c\x61\x63\x63ount_name\x18\x02 \x01(\t\x12\x16\n\x0epublic_profile\x18\x04 \x01(\x08\x12\x18\n\x10public_inventory\x18\x05 \x01(\x08\x12\x12\n\nvac_banned\x18\x06 \x01(\x08\x12\x12\n\ncyber_cafe\x18\x07 \x01(\x08\x12\x16\n\x0eschool_account\x18\x08 \x01(\x08\x12\x1a\n\x12\x66ree_trial_account\x18\t \x01(\x08\x12\x12\n\nsubscribed\x18\n \x01(\x08\x12\x14\n\x0clow_violence\x18\x0b \x01(\x08\x12\x0f\n\x07limited\x18\x0c \x01(\x08\x12\x0f\n\x07trusted\x18\r \x01(\x08\x12\x0f\n\x07package\x18\x0e \x01(\r\x12\x13\n\x0btime_cached\x18\x0f \x01(\x07\x12\x16\n\x0e\x61\x63\x63ount_locked\x18\x10 \x01(\x08\x12\x18\n\x10\x63ommunity_banned\x18\x11 \x01(\x08\x12\x14\n\x0ctrade_banned\x18\x12 \x01(\x08\x12%\n\x1d\x65ligible_for_community_market\x18\x13 \x01(\x08\"_\n\x16\x43MsgGCMultiplexMessage\x12\x0f\n\x07msgtype\x18\x01 \x01(\r\x12\x0f\n\x07payload\x18\x02 \x01(\x0c\x12\x10\n\x08steamids\x18\x03 \x03(\x06\x12\x11\n\treplytogc\x18\x04 \x01(\x08\"2\n\x1f\x43MsgGCMultiplexMessage_Response\x12\x0f\n\x07msgtype\x18\x01 \x01(\r\"9\n\x13\x43GCToGCMsgMasterAck\x12\x11\n\tdir_index\x18\x01 \x01(\r\x12\x0f\n\x07gc_type\x18\x02 \x01(\r\"2\n\x1c\x43GCToGCMsgMasterAck_Response\x12\x12\n\x07\x65result\x18\x01 \x01(\x05:\x01\x32\"!\n\x1f\x43GCToGCMsgMasterStartupComplete\"X\n\x10\x43GCToGCMsgRouted\x12\x10\n\x08msg_type\x18\x01 \x01(\r\x12\x11\n\tsender_id\x18\x02 \x01(\x06\x12\x13\n\x0bnet_message\x18\x03 \x01(\x0c\x12\n\n\x02ip\x18\x04 \x01(\r\">\n\x15\x43GCToGCMsgRoutedReply\x12\x10\n\x08msg_type\x18\x01 \x01(\r\x12\x13\n\x0bnet_message\x18\x02 \x01(\x0c\"4\n\x15\x43MsgGCUpdateSessionIP\x12\x0f\n\x07steamid\x18\x01 \x01(\x06\x12\n\n\x02ip\x18\x02 \x01(\x07\")\n\x16\x43MsgGCRequestSessionIP\x12\x0f\n\x07steamid\x18\x01 \x01(\x06\",\n\x1e\x43MsgGCRequestSessionIPResponse\x12\n\n\x02ip\x18\x01 \x01(\x07\"L\n\x16\x43MsgSOCacheHaveVersion\x12!\n\x04soid\x18\x01 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\x12\x0f\n\x07version\x18\x02 \x01(\x06\"\x9d\x02\n\x0f\x43MsgClientHello\x12\x0f\n\x07version\x18\x01 \x01(\r\x12;\n\x15socache_have_versions\x18\x02 \x03(\x0b\x32\x1c.csgo.CMsgSOCacheHaveVersion\x12\x1b\n\x13\x63lient_session_need\x18\x03 \x01(\r\x12\x17\n\x0f\x63lient_launcher\x18\x04 \x01(\r\x12\x15\n\rpartner_srcid\x18\x05 \x01(\r\x12\x19\n\x11partner_accountid\x18\x06 \x01(\r\x12\x1c\n\x14partner_accountflags\x18\x07 \x01(\r\x12\x1e\n\x16partner_accountbalance\x18\x08 \x01(\r\x12\x16\n\x0esteam_launcher\x18\t \x01(\r\"\xff\x01\n\x0f\x43MsgServerHello\x12\x0f\n\x07version\x18\x01 \x01(\r\x12;\n\x15socache_have_versions\x18\x02 \x03(\x0b\x32\x1c.csgo.CMsgSOCacheHaveVersion\x12\"\n\x1alegacy_client_session_need\x18\x03 \x01(\r\x12\x17\n\x0f\x63lient_launcher\x18\x04 \x01(\r\x12$\n\x1clegacy_steamdatagram_routing\x18\x06 \x01(\x0c\x12\x1e\n\x16required_internal_addr\x18\x07 \x01(\r\x12\x1b\n\x13steamdatagram_login\x18\x08 \x01(\x0c\"\xc3\x03\n\x11\x43MsgClientWelcome\x12\x0f\n\x07version\x18\x01 \x01(\r\x12\x11\n\tgame_data\x18\x02 \x01(\x0c\x12@\n\x1boutofdate_subscribed_caches\x18\x03 \x03(\x0b\x32\x1b.csgo.CMsgSOCacheSubscribed\x12\x46\n\x1auptodate_subscribed_caches\x18\x04 \x03(\x0b\x32\".csgo.CMsgSOCacheSubscriptionCheck\x12\x32\n\x08location\x18\x05 \x01(\x0b\x32 .csgo.CMsgClientWelcome.Location\x12\x12\n\ngame_data2\x18\x06 \x01(\x0c\x12$\n\x1crtime32_gc_welcome_timestamp\x18\x07 \x01(\r\x12\x10\n\x08\x63urrency\x18\x08 \x01(\r\x12\x0f\n\x07\x62\x61lance\x18\t \x01(\r\x12\x13\n\x0b\x62\x61lance_url\x18\n \x01(\t\x12\x18\n\x10txn_country_code\x18\x0b \x01(\t\x1a@\n\x08Location\x12\x10\n\x08latitude\x18\x01 \x01(\x02\x12\x11\n\tlongitude\x18\x02 \x01(\x02\x12\x0f\n\x07\x63ountry\x18\x03 \x01(\t\"\xea\x01\n\x14\x43MsgConnectionStatus\x12I\n\x06status\x18\x01 \x01(\x0e\x32\x18.csgo.GCConnectionStatus:\x1fGCConnectionStatus_HAVE_SESSION\x12\x1b\n\x13\x63lient_session_need\x18\x02 \x01(\r\x12\x16\n\x0equeue_position\x18\x03 \x01(\x05\x12\x12\n\nqueue_size\x18\x04 \x01(\x05\x12\x14\n\x0cwait_seconds\x18\x05 \x01(\x05\x12(\n estimated_wait_seconds_remaining\x18\x06 \x01(\x05\"\x90\x03\n*CWorkshop_PopulateItemDescriptions_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x61\n\tlanguages\x18\x02 \x03(\x0b\x32N.csgo.CWorkshop_PopulateItemDescriptions_Request.ItemDescriptionsLanguageBlock\x1a^\n\x15SingleItemDescription\x12\x12\n\ngameitemid\x18\x01 \x01(\r\x12\x18\n\x10item_description\x18\x02 \x01(\t\x12\x17\n\x0fone_per_account\x18\x03 \x01(\x08\x1a\x8f\x01\n\x1dItemDescriptionsLanguageBlock\x12\x10\n\x08language\x18\x01 \x01(\t\x12\\\n\x0c\x64\x65scriptions\x18\x02 \x03(\x0b\x32\x46.csgo.CWorkshop_PopulateItemDescriptions_Request.SingleItemDescription\"F\n!CWorkshop_GetContributors_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x12\n\ngameitemid\x18\x02 \x01(\r\":\n\"CWorkshop_GetContributors_Response\x12\x14\n\x0c\x63ontributors\x18\x01 \x03(\x06\"\x84\x06\n%CWorkshop_SetItemPaymentRules_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x12\n\ngameitemid\x18\x02 \x01(\r\x12\x66\n\x19\x61ssociated_workshop_files\x18\x03 \x03(\x0b\x32\x43.csgo.CWorkshop_SetItemPaymentRules_Request.WorkshopItemPaymentRule\x12\\\n\x10partner_accounts\x18\x04 \x03(\x0b\x32\x42.csgo.CWorkshop_SetItemPaymentRules_Request.PartnerItemPaymentRule\x12\x15\n\rvalidate_only\x18\x05 \x01(\x08\x12(\n make_workshop_files_subscribable\x18\x06 \x01(\x08\x12{\n,associated_workshop_file_for_direct_payments\x18\x07 \x01(\x0b\x32\x45.csgo.CWorkshop_SetItemPaymentRules_Request.WorkshopDirectPaymentRule\x1a\x7f\n\x17WorkshopItemPaymentRule\x12\x18\n\x10workshop_file_id\x18\x01 \x01(\x04\x12\x1a\n\x12revenue_percentage\x18\x02 \x01(\x02\x12\x18\n\x10rule_description\x18\x03 \x01(\t\x12\x14\n\trule_type\x18\x04 \x01(\r:\x01\x31\x1aO\n\x19WorkshopDirectPaymentRule\x12\x18\n\x10workshop_file_id\x18\x01 \x01(\x04\x12\x18\n\x10rule_description\x18\x02 \x01(\t\x1a\x62\n\x16PartnerItemPaymentRule\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x1a\n\x12revenue_percentage\x18\x02 \x01(\x02\x12\x18\n\x10rule_description\x18\x03 \x01(\t\"(\n&CWorkshop_SetItemPaymentRules_Response\"M\n%CGameServers_AggregationQuery_Request\x12\x0e\n\x06\x66ilter\x18\x01 \x01(\t\x12\x14\n\x0cgroup_fields\x18\x03 \x03(\t\"\x97\x02\n&CGameServers_AggregationQuery_Response\x12\x42\n\x06groups\x18\x01 \x03(\x0b\x32\x32.csgo.CGameServers_AggregationQuery_Response.Group\x1a\xa8\x01\n\x05Group\x12\x14\n\x0cgroup_values\x18\x01 \x03(\t\x12\x15\n\rservers_empty\x18\x02 \x01(\r\x12\x14\n\x0cservers_full\x18\x03 \x01(\r\x12\x15\n\rservers_total\x18\x04 \x01(\r\x12\x16\n\x0eplayers_humans\x18\x05 \x01(\r\x12\x14\n\x0cplayers_bots\x18\x06 \x01(\r\x12\x17\n\x0fplayer_capacity\x18\x07 \x01(\r\"\x87\x01\n#CWorkshop_AddSpecialPayment_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x12\n\ngameitemid\x18\x02 \x01(\r\x12\x0c\n\x04\x64\x61te\x18\x03 \x01(\t\x12\x16\n\x0epayment_us_usd\x18\x04 \x01(\x04\x12\x17\n\x0fpayment_row_usd\x18\x05 \x01(\x04\"&\n$CWorkshop_AddSpecialPayment_Response\"\xc7\x02\n0CProductInfo_SetRichPresenceLocalization_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12Y\n\tlanguages\x18\x02 \x03(\x0b\x32\x46.csgo.CProductInfo_SetRichPresenceLocalization_Request.LanguageSection\x12\x0f\n\x07steamid\x18\x03 \x01(\x04\x1a%\n\x05Token\x12\r\n\x05token\x18\x01 \x01(\t\x12\r\n\x05value\x18\x02 \x01(\t\x1aq\n\x0fLanguageSection\x12\x10\n\x08language\x18\x01 \x01(\t\x12L\n\x06tokens\x18\x02 \x03(\x0b\x32<.csgo.CProductInfo_SetRichPresenceLocalization_Request.Token\"3\n1CProductInfo_SetRichPresenceLocalization_Response*\x84\x01\n\x14GCClientLauncherType\x12 \n\x1cGCClientLauncherType_DEFAULT\x10\x00\x12%\n!GCClientLauncherType_PERFECTWORLD\x10\x01\x12#\n\x1fGCClientLauncherType_STEAMCHINA\x10\x02*\xd5\x01\n\x12GCConnectionStatus\x12#\n\x1fGCConnectionStatus_HAVE_SESSION\x10\x00\x12$\n GCConnectionStatus_GC_GOING_DOWN\x10\x01\x12!\n\x1dGCConnectionStatus_NO_SESSION\x10\x02\x12\x30\n,GCConnectionStatus_NO_SESSION_IN_LOGON_QUEUE\x10\x03\x12\x1f\n\x1bGCConnectionStatus_NO_STEAM\x10\x04\x42\x05H\x01\x90\x01\x00')
+  serialized_options=None,
+  serialized_pb=_b('\n\x16gcsdk_gcmessages.proto\x12\x04\x63sgo\x1a\x13steammessages.proto\")\n\rCMsgSOIDOwner\x12\x0c\n\x04type\x18\x01 \x01(\r\x12\n\n\x02id\x18\x02 \x01(\x04\"t\n\x12\x43MsgSOSingleObject\x12\x0f\n\x07type_id\x18\x02 \x01(\x05\x12\x13\n\x0bobject_data\x18\x03 \x01(\x0c\x12\x0f\n\x07version\x18\x04 \x01(\x06\x12\'\n\nowner_soid\x18\x05 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\"\xd7\x01\n\x15\x43MsgSOMultipleObjects\x12\x42\n\x10objects_modified\x18\x02 \x03(\x0b\x32(.csgo.CMsgSOMultipleObjects.SingleObject\x12\x0f\n\x07version\x18\x03 \x01(\x06\x12\'\n\nowner_soid\x18\x06 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\x1a@\n\x0cSingleObject\x12\x0f\n\x07type_id\x18\x01 \x01(\x05\x12\x13\n\x0bobject_data\x18\x02 \x01(\x0c:\n\x80\xa6\x1d\x80\x02\x88\xa6\x1d\x80\x08\"\xc6\x01\n\x15\x43MsgSOCacheSubscribed\x12;\n\x07objects\x18\x02 \x03(\x0b\x32*.csgo.CMsgSOCacheSubscribed.SubscribedType\x12\x0f\n\x07version\x18\x03 \x01(\x06\x12\'\n\nowner_soid\x18\x04 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\x1a\x36\n\x0eSubscribedType\x12\x0f\n\x07type_id\x18\x01 \x01(\x05\x12\x13\n\x0bobject_data\x18\x02 \x03(\x0c\"B\n\x17\x43MsgSOCacheUnsubscribed\x12\'\n\nowner_soid\x18\x02 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\"X\n\x1c\x43MsgSOCacheSubscriptionCheck\x12\x0f\n\x07version\x18\x02 \x01(\x06\x12\'\n\nowner_soid\x18\x03 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\"I\n\x1e\x43MsgSOCacheSubscriptionRefresh\x12\'\n\nowner_soid\x18\x02 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\"%\n\x12\x43MsgSOCacheVersion\x12\x0f\n\x07version\x18\x01 \x01(\x06\"\xa8\x03\n\x12\x43MsgAccountDetails\x12\r\n\x05valid\x18\x01 \x01(\x08\x12\x14\n\x0c\x61\x63\x63ount_name\x18\x02 \x01(\t\x12\x16\n\x0epublic_profile\x18\x04 \x01(\x08\x12\x18\n\x10public_inventory\x18\x05 \x01(\x08\x12\x12\n\nvac_banned\x18\x06 \x01(\x08\x12\x12\n\ncyber_cafe\x18\x07 \x01(\x08\x12\x16\n\x0eschool_account\x18\x08 \x01(\x08\x12\x1a\n\x12\x66ree_trial_account\x18\t \x01(\x08\x12\x12\n\nsubscribed\x18\n \x01(\x08\x12\x14\n\x0clow_violence\x18\x0b \x01(\x08\x12\x0f\n\x07limited\x18\x0c \x01(\x08\x12\x0f\n\x07trusted\x18\r \x01(\x08\x12\x0f\n\x07package\x18\x0e \x01(\r\x12\x13\n\x0btime_cached\x18\x0f \x01(\x07\x12\x16\n\x0e\x61\x63\x63ount_locked\x18\x10 \x01(\x08\x12\x18\n\x10\x63ommunity_banned\x18\x11 \x01(\x08\x12\x14\n\x0ctrade_banned\x18\x12 \x01(\x08\x12%\n\x1d\x65ligible_for_community_market\x18\x13 \x01(\x08\"_\n\x16\x43MsgGCMultiplexMessage\x12\x0f\n\x07msgtype\x18\x01 \x01(\r\x12\x0f\n\x07payload\x18\x02 \x01(\x0c\x12\x10\n\x08steamids\x18\x03 \x03(\x06\x12\x11\n\treplytogc\x18\x04 \x01(\x08\"2\n\x1f\x43MsgGCMultiplexMessage_Response\x12\x0f\n\x07msgtype\x18\x01 \x01(\r\"9\n\x13\x43GCToGCMsgMasterAck\x12\x11\n\tdir_index\x18\x01 \x01(\r\x12\x0f\n\x07gc_type\x18\x02 \x01(\r\"2\n\x1c\x43GCToGCMsgMasterAck_Response\x12\x12\n\x07\x65result\x18\x01 \x01(\x05:\x01\x32\"!\n\x1f\x43GCToGCMsgMasterStartupComplete\"X\n\x10\x43GCToGCMsgRouted\x12\x10\n\x08msg_type\x18\x01 \x01(\r\x12\x11\n\tsender_id\x18\x02 \x01(\x06\x12\x13\n\x0bnet_message\x18\x03 \x01(\x0c\x12\n\n\x02ip\x18\x04 \x01(\r\">\n\x15\x43GCToGCMsgRoutedReply\x12\x10\n\x08msg_type\x18\x01 \x01(\r\x12\x13\n\x0bnet_message\x18\x02 \x01(\x0c\"4\n\x15\x43MsgGCUpdateSessionIP\x12\x0f\n\x07steamid\x18\x01 \x01(\x06\x12\n\n\x02ip\x18\x02 \x01(\x07\")\n\x16\x43MsgGCRequestSessionIP\x12\x0f\n\x07steamid\x18\x01 \x01(\x06\",\n\x1e\x43MsgGCRequestSessionIPResponse\x12\n\n\x02ip\x18\x01 \x01(\x07\"L\n\x16\x43MsgSOCacheHaveVersion\x12!\n\x04soid\x18\x01 \x01(\x0b\x32\x13.csgo.CMsgSOIDOwner\x12\x0f\n\x07version\x18\x02 \x01(\x06\"\x9d\x02\n\x0f\x43MsgClientHello\x12\x0f\n\x07version\x18\x01 \x01(\r\x12;\n\x15socache_have_versions\x18\x02 \x03(\x0b\x32\x1c.csgo.CMsgSOCacheHaveVersion\x12\x1b\n\x13\x63lient_session_need\x18\x03 \x01(\r\x12\x17\n\x0f\x63lient_launcher\x18\x04 \x01(\r\x12\x15\n\rpartner_srcid\x18\x05 \x01(\r\x12\x19\n\x11partner_accountid\x18\x06 \x01(\r\x12\x1c\n\x14partner_accountflags\x18\x07 \x01(\r\x12\x1e\n\x16partner_accountbalance\x18\x08 \x01(\r\x12\x16\n\x0esteam_launcher\x18\t \x01(\r\"\x98\x02\n\x0f\x43MsgServerHello\x12\x0f\n\x07version\x18\x01 \x01(\r\x12;\n\x15socache_have_versions\x18\x02 \x03(\x0b\x32\x1c.csgo.CMsgSOCacheHaveVersion\x12\"\n\x1alegacy_client_session_need\x18\x03 \x01(\r\x12\x17\n\x0f\x63lient_launcher\x18\x04 \x01(\r\x12$\n\x1clegacy_steamdatagram_routing\x18\x06 \x01(\x0c\x12\x1e\n\x16required_internal_addr\x18\x07 \x01(\r\x12\x1b\n\x13steamdatagram_login\x18\x08 \x01(\x0c\x12\x17\n\x0fsocache_control\x18\t \x01(\r\"\xc3\x03\n\x11\x43MsgClientWelcome\x12\x0f\n\x07version\x18\x01 \x01(\r\x12\x11\n\tgame_data\x18\x02 \x01(\x0c\x12@\n\x1boutofdate_subscribed_caches\x18\x03 \x03(\x0b\x32\x1b.csgo.CMsgSOCacheSubscribed\x12\x46\n\x1auptodate_subscribed_caches\x18\x04 \x03(\x0b\x32\".csgo.CMsgSOCacheSubscriptionCheck\x12\x32\n\x08location\x18\x05 \x01(\x0b\x32 .csgo.CMsgClientWelcome.Location\x12\x12\n\ngame_data2\x18\x06 \x01(\x0c\x12$\n\x1crtime32_gc_welcome_timestamp\x18\x07 \x01(\r\x12\x10\n\x08\x63urrency\x18\x08 \x01(\r\x12\x0f\n\x07\x62\x61lance\x18\t \x01(\r\x12\x13\n\x0b\x62\x61lance_url\x18\n \x01(\t\x12\x18\n\x10txn_country_code\x18\x0b \x01(\t\x1a@\n\x08Location\x12\x10\n\x08latitude\x18\x01 \x01(\x02\x12\x11\n\tlongitude\x18\x02 \x01(\x02\x12\x0f\n\x07\x63ountry\x18\x03 \x01(\t\"\xea\x01\n\x14\x43MsgConnectionStatus\x12I\n\x06status\x18\x01 \x01(\x0e\x32\x18.csgo.GCConnectionStatus:\x1fGCConnectionStatus_HAVE_SESSION\x12\x1b\n\x13\x63lient_session_need\x18\x02 \x01(\r\x12\x16\n\x0equeue_position\x18\x03 \x01(\x05\x12\x12\n\nqueue_size\x18\x04 \x01(\x05\x12\x14\n\x0cwait_seconds\x18\x05 \x01(\x05\x12(\n estimated_wait_seconds_remaining\x18\x06 \x01(\x05\"\x90\x03\n*CWorkshop_PopulateItemDescriptions_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x61\n\tlanguages\x18\x02 \x03(\x0b\x32N.csgo.CWorkshop_PopulateItemDescriptions_Request.ItemDescriptionsLanguageBlock\x1a^\n\x15SingleItemDescription\x12\x12\n\ngameitemid\x18\x01 \x01(\r\x12\x18\n\x10item_description\x18\x02 \x01(\t\x12\x17\n\x0fone_per_account\x18\x03 \x01(\x08\x1a\x8f\x01\n\x1dItemDescriptionsLanguageBlock\x12\x10\n\x08language\x18\x01 \x01(\t\x12\\\n\x0c\x64\x65scriptions\x18\x02 \x03(\x0b\x32\x46.csgo.CWorkshop_PopulateItemDescriptions_Request.SingleItemDescription\"F\n!CWorkshop_GetContributors_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x12\n\ngameitemid\x18\x02 \x01(\r\":\n\"CWorkshop_GetContributors_Response\x12\x14\n\x0c\x63ontributors\x18\x01 \x03(\x06\"\x84\x06\n%CWorkshop_SetItemPaymentRules_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x12\n\ngameitemid\x18\x02 \x01(\r\x12\x66\n\x19\x61ssociated_workshop_files\x18\x03 \x03(\x0b\x32\x43.csgo.CWorkshop_SetItemPaymentRules_Request.WorkshopItemPaymentRule\x12\\\n\x10partner_accounts\x18\x04 \x03(\x0b\x32\x42.csgo.CWorkshop_SetItemPaymentRules_Request.PartnerItemPaymentRule\x12\x15\n\rvalidate_only\x18\x05 \x01(\x08\x12(\n make_workshop_files_subscribable\x18\x06 \x01(\x08\x12{\n,associated_workshop_file_for_direct_payments\x18\x07 \x01(\x0b\x32\x45.csgo.CWorkshop_SetItemPaymentRules_Request.WorkshopDirectPaymentRule\x1a\x7f\n\x17WorkshopItemPaymentRule\x12\x18\n\x10workshop_file_id\x18\x01 \x01(\x04\x12\x1a\n\x12revenue_percentage\x18\x02 \x01(\x02\x12\x18\n\x10rule_description\x18\x03 \x01(\t\x12\x14\n\trule_type\x18\x04 \x01(\r:\x01\x31\x1aO\n\x19WorkshopDirectPaymentRule\x12\x18\n\x10workshop_file_id\x18\x01 \x01(\x04\x12\x18\n\x10rule_description\x18\x02 \x01(\t\x1a\x62\n\x16PartnerItemPaymentRule\x12\x12\n\naccount_id\x18\x01 \x01(\r\x12\x1a\n\x12revenue_percentage\x18\x02 \x01(\x02\x12\x18\n\x10rule_description\x18\x03 \x01(\t\"(\n&CWorkshop_SetItemPaymentRules_Response\"M\n%CGameServers_AggregationQuery_Request\x12\x0e\n\x06\x66ilter\x18\x01 \x01(\t\x12\x14\n\x0cgroup_fields\x18\x03 \x03(\t\"\x97\x02\n&CGameServers_AggregationQuery_Response\x12\x42\n\x06groups\x18\x01 \x03(\x0b\x32\x32.csgo.CGameServers_AggregationQuery_Response.Group\x1a\xa8\x01\n\x05Group\x12\x14\n\x0cgroup_values\x18\x01 \x03(\t\x12\x15\n\rservers_empty\x18\x02 \x01(\r\x12\x14\n\x0cservers_full\x18\x03 \x01(\r\x12\x15\n\rservers_total\x18\x04 \x01(\r\x12\x16\n\x0eplayers_humans\x18\x05 \x01(\r\x12\x14\n\x0cplayers_bots\x18\x06 \x01(\r\x12\x17\n\x0fplayer_capacity\x18\x07 \x01(\r\"\x87\x01\n#CWorkshop_AddSpecialPayment_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12\x12\n\ngameitemid\x18\x02 \x01(\r\x12\x0c\n\x04\x64\x61te\x18\x03 \x01(\t\x12\x16\n\x0epayment_us_usd\x18\x04 \x01(\x04\x12\x17\n\x0fpayment_row_usd\x18\x05 \x01(\x04\"&\n$CWorkshop_AddSpecialPayment_Response\"\xc7\x02\n0CProductInfo_SetRichPresenceLocalization_Request\x12\r\n\x05\x61ppid\x18\x01 \x01(\r\x12Y\n\tlanguages\x18\x02 \x03(\x0b\x32\x46.csgo.CProductInfo_SetRichPresenceLocalization_Request.LanguageSection\x12\x0f\n\x07steamid\x18\x03 \x01(\x04\x1a%\n\x05Token\x12\r\n\x05token\x18\x01 \x01(\t\x12\r\n\x05value\x18\x02 \x01(\t\x1aq\n\x0fLanguageSection\x12\x10\n\x08language\x18\x01 \x01(\t\x12L\n\x06tokens\x18\x02 \x03(\x0b\x32<.csgo.CProductInfo_SetRichPresenceLocalization_Request.Token\"3\n1CProductInfo_SetRichPresenceLocalization_Response\"\x8b\x03\n\x15\x43MsgSerializedSOCache\x12\x14\n\x0c\x66ile_version\x18\x01 \x01(\r\x12\x31\n\x06\x63\x61\x63hes\x18\x02 \x03(\x0b\x32!.csgo.CMsgSerializedSOCache.Cache\x12\x1f\n\x17gc_socache_file_version\x18\x03 \x01(\r\x1a>\n\tTypeCache\x12\x0c\n\x04type\x18\x01 \x01(\r\x12\x0f\n\x07objects\x18\x02 \x03(\x0c\x12\x12\n\nservice_id\x18\x03 \x01(\r\x1a\xc7\x01\n\x05\x43\x61\x63he\x12\x0c\n\x04type\x18\x01 \x01(\r\x12\n\n\x02id\x18\x02 \x01(\x04\x12;\n\x08versions\x18\x03 \x03(\x0b\x32).csgo.CMsgSerializedSOCache.Cache.Version\x12:\n\x0btype_caches\x18\x04 \x03(\x0b\x32%.csgo.CMsgSerializedSOCache.TypeCache\x1a+\n\x07Version\x12\x0f\n\x07service\x18\x01 \x01(\r\x12\x0f\n\x07version\x18\x02 \x01(\x04*\xa6\x01\n\x14GCClientLauncherType\x12 \n\x1cGCClientLauncherType_DEFAULT\x10\x00\x12%\n!GCClientLauncherType_PERFECTWORLD\x10\x01\x12#\n\x1fGCClientLauncherType_STEAMCHINA\x10\x02\x12 \n\x1cGCClientLauncherType_SOURCE2\x10\x03*\xd5\x01\n\x12GCConnectionStatus\x12#\n\x1fGCConnectionStatus_HAVE_SESSION\x10\x00\x12$\n GCConnectionStatus_GC_GOING_DOWN\x10\x01\x12!\n\x1dGCConnectionStatus_NO_SESSION\x10\x02\x12\x30\n,GCConnectionStatus_NO_SESSION_IN_LOGON_QUEUE\x10\x03\x12\x1f\n\x1bGCConnectionStatus_NO_STEAM\x10\x04')
   ,
   dependencies=[steammessages__pb2.DESCRIPTOR,])
 
@@ -44,11 +44,15 @@ _GCCLIENTLAUNCHERTYPE = _descriptor.EnumDescriptor(
       name='GCClientLauncherType_STEAMCHINA', index=2, number=2,
       serialized_options=None,
       type=None),
+    _descriptor.EnumValueDescriptor(
+      name='GCClientLauncherType_SOURCE2', index=3, number=3,
+      serialized_options=None,
+      type=None),
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=5514,
-  serialized_end=5646,
+  serialized_start=5937,
+  serialized_end=6103,
 )
 _sym_db.RegisterEnumDescriptor(_GCCLIENTLAUNCHERTYPE)
 
@@ -82,8 +86,8 @@ _GCCONNECTIONSTATUS = _descriptor.EnumDescriptor(
   ],
   containing_type=None,
   serialized_options=None,
-  serialized_start=5649,
-  serialized_end=5862,
+  serialized_start=6106,
+  serialized_end=6319,
 )
 _sym_db.RegisterEnumDescriptor(_GCCONNECTIONSTATUS)
 
@@ -91,6 +95,7 @@ GCConnectionStatus = enum_type_wrapper.EnumTypeWrapper(_GCCONNECTIONSTATUS)
 GCClientLauncherType_DEFAULT = 0
 GCClientLauncherType_PERFECTWORLD = 1
 GCClientLauncherType_STEAMCHINA = 2
+GCClientLauncherType_SOURCE2 = 3
 GCConnectionStatus_HAVE_SESSION = 0
 GCConnectionStatus_GC_GOING_DOWN = 1
 GCConnectionStatus_NO_SESSION = 2
@@ -1181,6 +1186,13 @@ _CMSGSERVERHELLO = _descriptor.Descriptor(
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='socache_control', full_name='csgo.CMsgServerHello.socache_control', index=7,
+      number=9, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
   ],
   extensions=[
   ],
@@ -1194,7 +1206,7 @@ _CMSGSERVERHELLO = _descriptor.Descriptor(
   oneofs=[
   ],
   serialized_start=2291,
-  serialized_end=2546,
+  serialized_end=2571,
 )
 
 
@@ -1238,8 +1250,8 @@ _CMSGCLIENTWELCOME_LOCATION = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2936,
-  serialized_end=3000,
+  serialized_start=2961,
+  serialized_end=3025,
 )
 
 _CMSGCLIENTWELCOME = _descriptor.Descriptor(
@@ -1338,8 +1350,8 @@ _CMSGCLIENTWELCOME = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=2549,
-  serialized_end=3000,
+  serialized_start=2574,
+  serialized_end=3025,
 )
 
 
@@ -1404,8 +1416,8 @@ _CMSGCONNECTIONSTATUS = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3003,
-  serialized_end=3237,
+  serialized_start=3028,
+  serialized_end=3262,
 )
 
 
@@ -1449,8 +1461,8 @@ _CWORKSHOP_POPULATEITEMDESCRIPTIONS_REQUEST_SINGLEITEMDESCRIPTION = _descriptor.
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3400,
-  serialized_end=3494,
+  serialized_start=3425,
+  serialized_end=3519,
 )
 
 _CWORKSHOP_POPULATEITEMDESCRIPTIONS_REQUEST_ITEMDESCRIPTIONSLANGUAGEBLOCK = _descriptor.Descriptor(
@@ -1486,8 +1498,8 @@ _CWORKSHOP_POPULATEITEMDESCRIPTIONS_REQUEST_ITEMDESCRIPTIONSLANGUAGEBLOCK = _des
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3497,
-  serialized_end=3640,
+  serialized_start=3522,
+  serialized_end=3665,
 )
 
 _CWORKSHOP_POPULATEITEMDESCRIPTIONS_REQUEST = _descriptor.Descriptor(
@@ -1523,8 +1535,8 @@ _CWORKSHOP_POPULATEITEMDESCRIPTIONS_REQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3240,
-  serialized_end=3640,
+  serialized_start=3265,
+  serialized_end=3665,
 )
 
 
@@ -1561,8 +1573,8 @@ _CWORKSHOP_GETCONTRIBUTORS_REQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3642,
-  serialized_end=3712,
+  serialized_start=3667,
+  serialized_end=3737,
 )
 
 
@@ -1592,8 +1604,8 @@ _CWORKSHOP_GETCONTRIBUTORS_RESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3714,
-  serialized_end=3772,
+  serialized_start=3739,
+  serialized_end=3797,
 )
 
 
@@ -1644,8 +1656,8 @@ _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST_WORKSHOPITEMPAYMENTRULE = _descriptor.Des
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4239,
-  serialized_end=4366,
+  serialized_start=4264,
+  serialized_end=4391,
 )
 
 _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST_WORKSHOPDIRECTPAYMENTRULE = _descriptor.Descriptor(
@@ -1681,8 +1693,8 @@ _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST_WORKSHOPDIRECTPAYMENTRULE = _descriptor.D
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4368,
-  serialized_end=4447,
+  serialized_start=4393,
+  serialized_end=4472,
 )
 
 _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST_PARTNERITEMPAYMENTRULE = _descriptor.Descriptor(
@@ -1725,8 +1737,8 @@ _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST_PARTNERITEMPAYMENTRULE = _descriptor.Desc
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4449,
-  serialized_end=4547,
+  serialized_start=4474,
+  serialized_end=4572,
 )
 
 _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST = _descriptor.Descriptor(
@@ -1797,8 +1809,8 @@ _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=3775,
-  serialized_end=4547,
+  serialized_start=3800,
+  serialized_end=4572,
 )
 
 
@@ -1821,8 +1833,8 @@ _CWORKSHOP_SETITEMPAYMENTRULES_RESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4549,
-  serialized_end=4589,
+  serialized_start=4574,
+  serialized_end=4614,
 )
 
 
@@ -1859,8 +1871,8 @@ _CGAMESERVERS_AGGREGATIONQUERY_REQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4591,
-  serialized_end=4668,
+  serialized_start=4616,
+  serialized_end=4693,
 )
 
 
@@ -1932,8 +1944,8 @@ _CGAMESERVERS_AGGREGATIONQUERY_RESPONSE_GROUP = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4782,
-  serialized_end=4950,
+  serialized_start=4807,
+  serialized_end=4975,
 )
 
 _CGAMESERVERS_AGGREGATIONQUERY_RESPONSE = _descriptor.Descriptor(
@@ -1962,8 +1974,8 @@ _CGAMESERVERS_AGGREGATIONQUERY_RESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4671,
-  serialized_end=4950,
+  serialized_start=4696,
+  serialized_end=4975,
 )
 
 
@@ -2021,8 +2033,8 @@ _CWORKSHOP_ADDSPECIALPAYMENT_REQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=4953,
-  serialized_end=5088,
+  serialized_start=4978,
+  serialized_end=5113,
 )
 
 
@@ -2045,8 +2057,8 @@ _CWORKSHOP_ADDSPECIALPAYMENT_RESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5090,
-  serialized_end=5128,
+  serialized_start=5115,
+  serialized_end=5153,
 )
 
 
@@ -2083,8 +2095,8 @@ _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_TOKEN = _descriptor.Descriptor
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5306,
-  serialized_end=5343,
+  serialized_start=5331,
+  serialized_end=5368,
 )
 
 _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_LANGUAGESECTION = _descriptor.Descriptor(
@@ -2120,8 +2132,8 @@ _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_LANGUAGESECTION = _descriptor.
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5345,
-  serialized_end=5458,
+  serialized_start=5370,
+  serialized_end=5483,
 )
 
 _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST = _descriptor.Descriptor(
@@ -2164,8 +2176,8 @@ _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5131,
-  serialized_end=5458,
+  serialized_start=5156,
+  serialized_end=5483,
 )
 
 
@@ -2188,8 +2200,185 @@ _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_RESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=5460,
-  serialized_end=5511,
+  serialized_start=5485,
+  serialized_end=5536,
+)
+
+
+_CMSGSERIALIZEDSOCACHE_TYPECACHE = _descriptor.Descriptor(
+  name='TypeCache',
+  full_name='csgo.CMsgSerializedSOCache.TypeCache',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='type', full_name='csgo.CMsgSerializedSOCache.TypeCache.type', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='objects', full_name='csgo.CMsgSerializedSOCache.TypeCache.objects', index=1,
+      number=2, type=12, cpp_type=9, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='service_id', full_name='csgo.CMsgSerializedSOCache.TypeCache.service_id', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=5670,
+  serialized_end=5732,
+)
+
+_CMSGSERIALIZEDSOCACHE_CACHE_VERSION = _descriptor.Descriptor(
+  name='Version',
+  full_name='csgo.CMsgSerializedSOCache.Cache.Version',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='service', full_name='csgo.CMsgSerializedSOCache.Cache.Version.service', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='version', full_name='csgo.CMsgSerializedSOCache.Cache.Version.version', index=1,
+      number=2, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=5891,
+  serialized_end=5934,
+)
+
+_CMSGSERIALIZEDSOCACHE_CACHE = _descriptor.Descriptor(
+  name='Cache',
+  full_name='csgo.CMsgSerializedSOCache.Cache',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='type', full_name='csgo.CMsgSerializedSOCache.Cache.type', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='id', full_name='csgo.CMsgSerializedSOCache.Cache.id', index=1,
+      number=2, type=4, cpp_type=4, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='versions', full_name='csgo.CMsgSerializedSOCache.Cache.versions', index=2,
+      number=3, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='type_caches', full_name='csgo.CMsgSerializedSOCache.Cache.type_caches', index=3,
+      number=4, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[_CMSGSERIALIZEDSOCACHE_CACHE_VERSION, ],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=5735,
+  serialized_end=5934,
+)
+
+_CMSGSERIALIZEDSOCACHE = _descriptor.Descriptor(
+  name='CMsgSerializedSOCache',
+  full_name='csgo.CMsgSerializedSOCache',
+  filename=None,
+  file=DESCRIPTOR,
+  containing_type=None,
+  fields=[
+    _descriptor.FieldDescriptor(
+      name='file_version', full_name='csgo.CMsgSerializedSOCache.file_version', index=0,
+      number=1, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='caches', full_name='csgo.CMsgSerializedSOCache.caches', index=1,
+      number=2, type=11, cpp_type=10, label=3,
+      has_default_value=False, default_value=[],
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+    _descriptor.FieldDescriptor(
+      name='gc_socache_file_version', full_name='csgo.CMsgSerializedSOCache.gc_socache_file_version', index=2,
+      number=3, type=13, cpp_type=3, label=1,
+      has_default_value=False, default_value=0,
+      message_type=None, enum_type=None, containing_type=None,
+      is_extension=False, extension_scope=None,
+      serialized_options=None, file=DESCRIPTOR),
+  ],
+  extensions=[
+  ],
+  nested_types=[_CMSGSERIALIZEDSOCACHE_TYPECACHE, _CMSGSERIALIZEDSOCACHE_CACHE, ],
+  enum_types=[
+  ],
+  serialized_options=None,
+  is_extendable=False,
+  syntax='proto2',
+  extension_ranges=[],
+  oneofs=[
+  ],
+  serialized_start=5539,
+  serialized_end=5934,
 )
 
 _CMSGSOSINGLEOBJECT.fields_by_name['owner_soid'].message_type = _CMSGSOIDOWNER
@@ -2226,6 +2415,12 @@ _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_TOKEN.containing_type = _CPROD
 _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_LANGUAGESECTION.fields_by_name['tokens'].message_type = _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_TOKEN
 _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_LANGUAGESECTION.containing_type = _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST
 _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST.fields_by_name['languages'].message_type = _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_LANGUAGESECTION
+_CMSGSERIALIZEDSOCACHE_TYPECACHE.containing_type = _CMSGSERIALIZEDSOCACHE
+_CMSGSERIALIZEDSOCACHE_CACHE_VERSION.containing_type = _CMSGSERIALIZEDSOCACHE_CACHE
+_CMSGSERIALIZEDSOCACHE_CACHE.fields_by_name['versions'].message_type = _CMSGSERIALIZEDSOCACHE_CACHE_VERSION
+_CMSGSERIALIZEDSOCACHE_CACHE.fields_by_name['type_caches'].message_type = _CMSGSERIALIZEDSOCACHE_TYPECACHE
+_CMSGSERIALIZEDSOCACHE_CACHE.containing_type = _CMSGSERIALIZEDSOCACHE
+_CMSGSERIALIZEDSOCACHE.fields_by_name['caches'].message_type = _CMSGSERIALIZEDSOCACHE_CACHE
 DESCRIPTOR.message_types_by_name['CMsgSOIDOwner'] = _CMSGSOIDOWNER
 DESCRIPTOR.message_types_by_name['CMsgSOSingleObject'] = _CMSGSOSINGLEOBJECT
 DESCRIPTOR.message_types_by_name['CMsgSOMultipleObjects'] = _CMSGSOMULTIPLEOBJECTS
@@ -2261,344 +2456,375 @@ DESCRIPTOR.message_types_by_name['CWorkshop_AddSpecialPayment_Request'] = _CWORK
 DESCRIPTOR.message_types_by_name['CWorkshop_AddSpecialPayment_Response'] = _CWORKSHOP_ADDSPECIALPAYMENT_RESPONSE
 DESCRIPTOR.message_types_by_name['CProductInfo_SetRichPresenceLocalization_Request'] = _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST
 DESCRIPTOR.message_types_by_name['CProductInfo_SetRichPresenceLocalization_Response'] = _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_RESPONSE
+DESCRIPTOR.message_types_by_name['CMsgSerializedSOCache'] = _CMSGSERIALIZEDSOCACHE
 DESCRIPTOR.enum_types_by_name['GCClientLauncherType'] = _GCCLIENTLAUNCHERTYPE
 DESCRIPTOR.enum_types_by_name['GCConnectionStatus'] = _GCCONNECTIONSTATUS
 _sym_db.RegisterFileDescriptor(DESCRIPTOR)
 
-CMsgSOIDOwner = _reflection.GeneratedProtocolMessageType('CMsgSOIDOwner', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSOIDOWNER,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgSOIDOwner = _reflection.GeneratedProtocolMessageType('CMsgSOIDOwner', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSOIDOWNER,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSOIDOwner)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSOIDOwner)
 
-CMsgSOSingleObject = _reflection.GeneratedProtocolMessageType('CMsgSOSingleObject', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSOSINGLEOBJECT,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgSOSingleObject = _reflection.GeneratedProtocolMessageType('CMsgSOSingleObject', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSOSINGLEOBJECT,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSOSingleObject)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSOSingleObject)
 
-CMsgSOMultipleObjects = _reflection.GeneratedProtocolMessageType('CMsgSOMultipleObjects', (_message.Message,), dict(
+CMsgSOMultipleObjects = _reflection.GeneratedProtocolMessageType('CMsgSOMultipleObjects', (_message.Message,), {
 
-  SingleObject = _reflection.GeneratedProtocolMessageType('SingleObject', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGSOMULTIPLEOBJECTS_SINGLEOBJECT,
-    __module__ = 'gcsdk_gcmessages_pb2'
+  'SingleObject' : _reflection.GeneratedProtocolMessageType('SingleObject', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGSOMULTIPLEOBJECTS_SINGLEOBJECT,
+    '__module__' : 'gcsdk_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgSOMultipleObjects.SingleObject)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGSOMULTIPLEOBJECTS,
-  __module__ = 'gcsdk_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGSOMULTIPLEOBJECTS,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSOMultipleObjects)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSOMultipleObjects)
 _sym_db.RegisterMessage(CMsgSOMultipleObjects.SingleObject)
 
-CMsgSOCacheSubscribed = _reflection.GeneratedProtocolMessageType('CMsgSOCacheSubscribed', (_message.Message,), dict(
+CMsgSOCacheSubscribed = _reflection.GeneratedProtocolMessageType('CMsgSOCacheSubscribed', (_message.Message,), {
 
-  SubscribedType = _reflection.GeneratedProtocolMessageType('SubscribedType', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGSOCACHESUBSCRIBED_SUBSCRIBEDTYPE,
-    __module__ = 'gcsdk_gcmessages_pb2'
+  'SubscribedType' : _reflection.GeneratedProtocolMessageType('SubscribedType', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGSOCACHESUBSCRIBED_SUBSCRIBEDTYPE,
+    '__module__' : 'gcsdk_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgSOCacheSubscribed.SubscribedType)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGSOCACHESUBSCRIBED,
-  __module__ = 'gcsdk_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGSOCACHESUBSCRIBED,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSOCacheSubscribed)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSOCacheSubscribed)
 _sym_db.RegisterMessage(CMsgSOCacheSubscribed.SubscribedType)
 
-CMsgSOCacheUnsubscribed = _reflection.GeneratedProtocolMessageType('CMsgSOCacheUnsubscribed', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSOCACHEUNSUBSCRIBED,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgSOCacheUnsubscribed = _reflection.GeneratedProtocolMessageType('CMsgSOCacheUnsubscribed', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSOCACHEUNSUBSCRIBED,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSOCacheUnsubscribed)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSOCacheUnsubscribed)
 
-CMsgSOCacheSubscriptionCheck = _reflection.GeneratedProtocolMessageType('CMsgSOCacheSubscriptionCheck', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSOCACHESUBSCRIPTIONCHECK,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgSOCacheSubscriptionCheck = _reflection.GeneratedProtocolMessageType('CMsgSOCacheSubscriptionCheck', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSOCACHESUBSCRIPTIONCHECK,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSOCacheSubscriptionCheck)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSOCacheSubscriptionCheck)
 
-CMsgSOCacheSubscriptionRefresh = _reflection.GeneratedProtocolMessageType('CMsgSOCacheSubscriptionRefresh', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSOCACHESUBSCRIPTIONREFRESH,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgSOCacheSubscriptionRefresh = _reflection.GeneratedProtocolMessageType('CMsgSOCacheSubscriptionRefresh', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSOCACHESUBSCRIPTIONREFRESH,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSOCacheSubscriptionRefresh)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSOCacheSubscriptionRefresh)
 
-CMsgSOCacheVersion = _reflection.GeneratedProtocolMessageType('CMsgSOCacheVersion', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSOCACHEVERSION,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgSOCacheVersion = _reflection.GeneratedProtocolMessageType('CMsgSOCacheVersion', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSOCACHEVERSION,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSOCacheVersion)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSOCacheVersion)
 
-CMsgAccountDetails = _reflection.GeneratedProtocolMessageType('CMsgAccountDetails', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGACCOUNTDETAILS,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgAccountDetails = _reflection.GeneratedProtocolMessageType('CMsgAccountDetails', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGACCOUNTDETAILS,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgAccountDetails)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgAccountDetails)
 
-CMsgGCMultiplexMessage = _reflection.GeneratedProtocolMessageType('CMsgGCMultiplexMessage', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCMULTIPLEXMESSAGE,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgGCMultiplexMessage = _reflection.GeneratedProtocolMessageType('CMsgGCMultiplexMessage', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCMULTIPLEXMESSAGE,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCMultiplexMessage)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCMultiplexMessage)
 
-CMsgGCMultiplexMessage_Response = _reflection.GeneratedProtocolMessageType('CMsgGCMultiplexMessage_Response', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCMULTIPLEXMESSAGE_RESPONSE,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgGCMultiplexMessage_Response = _reflection.GeneratedProtocolMessageType('CMsgGCMultiplexMessage_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCMULTIPLEXMESSAGE_RESPONSE,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCMultiplexMessage_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCMultiplexMessage_Response)
 
-CGCToGCMsgMasterAck = _reflection.GeneratedProtocolMessageType('CGCToGCMsgMasterAck', (_message.Message,), dict(
-  DESCRIPTOR = _CGCTOGCMSGMASTERACK,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CGCToGCMsgMasterAck = _reflection.GeneratedProtocolMessageType('CGCToGCMsgMasterAck', (_message.Message,), {
+  'DESCRIPTOR' : _CGCTOGCMSGMASTERACK,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CGCToGCMsgMasterAck)
-  ))
+  })
 _sym_db.RegisterMessage(CGCToGCMsgMasterAck)
 
-CGCToGCMsgMasterAck_Response = _reflection.GeneratedProtocolMessageType('CGCToGCMsgMasterAck_Response', (_message.Message,), dict(
-  DESCRIPTOR = _CGCTOGCMSGMASTERACK_RESPONSE,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CGCToGCMsgMasterAck_Response = _reflection.GeneratedProtocolMessageType('CGCToGCMsgMasterAck_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CGCTOGCMSGMASTERACK_RESPONSE,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CGCToGCMsgMasterAck_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CGCToGCMsgMasterAck_Response)
 
-CGCToGCMsgMasterStartupComplete = _reflection.GeneratedProtocolMessageType('CGCToGCMsgMasterStartupComplete', (_message.Message,), dict(
-  DESCRIPTOR = _CGCTOGCMSGMASTERSTARTUPCOMPLETE,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CGCToGCMsgMasterStartupComplete = _reflection.GeneratedProtocolMessageType('CGCToGCMsgMasterStartupComplete', (_message.Message,), {
+  'DESCRIPTOR' : _CGCTOGCMSGMASTERSTARTUPCOMPLETE,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CGCToGCMsgMasterStartupComplete)
-  ))
+  })
 _sym_db.RegisterMessage(CGCToGCMsgMasterStartupComplete)
 
-CGCToGCMsgRouted = _reflection.GeneratedProtocolMessageType('CGCToGCMsgRouted', (_message.Message,), dict(
-  DESCRIPTOR = _CGCTOGCMSGROUTED,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CGCToGCMsgRouted = _reflection.GeneratedProtocolMessageType('CGCToGCMsgRouted', (_message.Message,), {
+  'DESCRIPTOR' : _CGCTOGCMSGROUTED,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CGCToGCMsgRouted)
-  ))
+  })
 _sym_db.RegisterMessage(CGCToGCMsgRouted)
 
-CGCToGCMsgRoutedReply = _reflection.GeneratedProtocolMessageType('CGCToGCMsgRoutedReply', (_message.Message,), dict(
-  DESCRIPTOR = _CGCTOGCMSGROUTEDREPLY,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CGCToGCMsgRoutedReply = _reflection.GeneratedProtocolMessageType('CGCToGCMsgRoutedReply', (_message.Message,), {
+  'DESCRIPTOR' : _CGCTOGCMSGROUTEDREPLY,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CGCToGCMsgRoutedReply)
-  ))
+  })
 _sym_db.RegisterMessage(CGCToGCMsgRoutedReply)
 
-CMsgGCUpdateSessionIP = _reflection.GeneratedProtocolMessageType('CMsgGCUpdateSessionIP', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCUPDATESESSIONIP,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgGCUpdateSessionIP = _reflection.GeneratedProtocolMessageType('CMsgGCUpdateSessionIP', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCUPDATESESSIONIP,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCUpdateSessionIP)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCUpdateSessionIP)
 
-CMsgGCRequestSessionIP = _reflection.GeneratedProtocolMessageType('CMsgGCRequestSessionIP', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCREQUESTSESSIONIP,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgGCRequestSessionIP = _reflection.GeneratedProtocolMessageType('CMsgGCRequestSessionIP', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCREQUESTSESSIONIP,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCRequestSessionIP)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCRequestSessionIP)
 
-CMsgGCRequestSessionIPResponse = _reflection.GeneratedProtocolMessageType('CMsgGCRequestSessionIPResponse', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGGCREQUESTSESSIONIPRESPONSE,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgGCRequestSessionIPResponse = _reflection.GeneratedProtocolMessageType('CMsgGCRequestSessionIPResponse', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGGCREQUESTSESSIONIPRESPONSE,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgGCRequestSessionIPResponse)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgGCRequestSessionIPResponse)
 
-CMsgSOCacheHaveVersion = _reflection.GeneratedProtocolMessageType('CMsgSOCacheHaveVersion', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSOCACHEHAVEVERSION,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgSOCacheHaveVersion = _reflection.GeneratedProtocolMessageType('CMsgSOCacheHaveVersion', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSOCACHEHAVEVERSION,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgSOCacheHaveVersion)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgSOCacheHaveVersion)
 
-CMsgClientHello = _reflection.GeneratedProtocolMessageType('CMsgClientHello', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGCLIENTHELLO,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgClientHello = _reflection.GeneratedProtocolMessageType('CMsgClientHello', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGCLIENTHELLO,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgClientHello)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgClientHello)
 
-CMsgServerHello = _reflection.GeneratedProtocolMessageType('CMsgServerHello', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGSERVERHELLO,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgServerHello = _reflection.GeneratedProtocolMessageType('CMsgServerHello', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGSERVERHELLO,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgServerHello)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgServerHello)
 
-CMsgClientWelcome = _reflection.GeneratedProtocolMessageType('CMsgClientWelcome', (_message.Message,), dict(
+CMsgClientWelcome = _reflection.GeneratedProtocolMessageType('CMsgClientWelcome', (_message.Message,), {
 
-  Location = _reflection.GeneratedProtocolMessageType('Location', (_message.Message,), dict(
-    DESCRIPTOR = _CMSGCLIENTWELCOME_LOCATION,
-    __module__ = 'gcsdk_gcmessages_pb2'
+  'Location' : _reflection.GeneratedProtocolMessageType('Location', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGCLIENTWELCOME_LOCATION,
+    '__module__' : 'gcsdk_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CMsgClientWelcome.Location)
-    ))
+    })
   ,
-  DESCRIPTOR = _CMSGCLIENTWELCOME,
-  __module__ = 'gcsdk_gcmessages_pb2'
+  'DESCRIPTOR' : _CMSGCLIENTWELCOME,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgClientWelcome)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgClientWelcome)
 _sym_db.RegisterMessage(CMsgClientWelcome.Location)
 
-CMsgConnectionStatus = _reflection.GeneratedProtocolMessageType('CMsgConnectionStatus', (_message.Message,), dict(
-  DESCRIPTOR = _CMSGCONNECTIONSTATUS,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CMsgConnectionStatus = _reflection.GeneratedProtocolMessageType('CMsgConnectionStatus', (_message.Message,), {
+  'DESCRIPTOR' : _CMSGCONNECTIONSTATUS,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CMsgConnectionStatus)
-  ))
+  })
 _sym_db.RegisterMessage(CMsgConnectionStatus)
 
-CWorkshop_PopulateItemDescriptions_Request = _reflection.GeneratedProtocolMessageType('CWorkshop_PopulateItemDescriptions_Request', (_message.Message,), dict(
+CWorkshop_PopulateItemDescriptions_Request = _reflection.GeneratedProtocolMessageType('CWorkshop_PopulateItemDescriptions_Request', (_message.Message,), {
 
-  SingleItemDescription = _reflection.GeneratedProtocolMessageType('SingleItemDescription', (_message.Message,), dict(
-    DESCRIPTOR = _CWORKSHOP_POPULATEITEMDESCRIPTIONS_REQUEST_SINGLEITEMDESCRIPTION,
-    __module__ = 'gcsdk_gcmessages_pb2'
+  'SingleItemDescription' : _reflection.GeneratedProtocolMessageType('SingleItemDescription', (_message.Message,), {
+    'DESCRIPTOR' : _CWORKSHOP_POPULATEITEMDESCRIPTIONS_REQUEST_SINGLEITEMDESCRIPTION,
+    '__module__' : 'gcsdk_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CWorkshop_PopulateItemDescriptions_Request.SingleItemDescription)
-    ))
+    })
   ,
 
-  ItemDescriptionsLanguageBlock = _reflection.GeneratedProtocolMessageType('ItemDescriptionsLanguageBlock', (_message.Message,), dict(
-    DESCRIPTOR = _CWORKSHOP_POPULATEITEMDESCRIPTIONS_REQUEST_ITEMDESCRIPTIONSLANGUAGEBLOCK,
-    __module__ = 'gcsdk_gcmessages_pb2'
+  'ItemDescriptionsLanguageBlock' : _reflection.GeneratedProtocolMessageType('ItemDescriptionsLanguageBlock', (_message.Message,), {
+    'DESCRIPTOR' : _CWORKSHOP_POPULATEITEMDESCRIPTIONS_REQUEST_ITEMDESCRIPTIONSLANGUAGEBLOCK,
+    '__module__' : 'gcsdk_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CWorkshop_PopulateItemDescriptions_Request.ItemDescriptionsLanguageBlock)
-    ))
+    })
   ,
-  DESCRIPTOR = _CWORKSHOP_POPULATEITEMDESCRIPTIONS_REQUEST,
-  __module__ = 'gcsdk_gcmessages_pb2'
+  'DESCRIPTOR' : _CWORKSHOP_POPULATEITEMDESCRIPTIONS_REQUEST,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CWorkshop_PopulateItemDescriptions_Request)
-  ))
+  })
 _sym_db.RegisterMessage(CWorkshop_PopulateItemDescriptions_Request)
 _sym_db.RegisterMessage(CWorkshop_PopulateItemDescriptions_Request.SingleItemDescription)
 _sym_db.RegisterMessage(CWorkshop_PopulateItemDescriptions_Request.ItemDescriptionsLanguageBlock)
 
-CWorkshop_GetContributors_Request = _reflection.GeneratedProtocolMessageType('CWorkshop_GetContributors_Request', (_message.Message,), dict(
-  DESCRIPTOR = _CWORKSHOP_GETCONTRIBUTORS_REQUEST,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CWorkshop_GetContributors_Request = _reflection.GeneratedProtocolMessageType('CWorkshop_GetContributors_Request', (_message.Message,), {
+  'DESCRIPTOR' : _CWORKSHOP_GETCONTRIBUTORS_REQUEST,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CWorkshop_GetContributors_Request)
-  ))
+  })
 _sym_db.RegisterMessage(CWorkshop_GetContributors_Request)
 
-CWorkshop_GetContributors_Response = _reflection.GeneratedProtocolMessageType('CWorkshop_GetContributors_Response', (_message.Message,), dict(
-  DESCRIPTOR = _CWORKSHOP_GETCONTRIBUTORS_RESPONSE,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CWorkshop_GetContributors_Response = _reflection.GeneratedProtocolMessageType('CWorkshop_GetContributors_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CWORKSHOP_GETCONTRIBUTORS_RESPONSE,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CWorkshop_GetContributors_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CWorkshop_GetContributors_Response)
 
-CWorkshop_SetItemPaymentRules_Request = _reflection.GeneratedProtocolMessageType('CWorkshop_SetItemPaymentRules_Request', (_message.Message,), dict(
+CWorkshop_SetItemPaymentRules_Request = _reflection.GeneratedProtocolMessageType('CWorkshop_SetItemPaymentRules_Request', (_message.Message,), {
 
-  WorkshopItemPaymentRule = _reflection.GeneratedProtocolMessageType('WorkshopItemPaymentRule', (_message.Message,), dict(
-    DESCRIPTOR = _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST_WORKSHOPITEMPAYMENTRULE,
-    __module__ = 'gcsdk_gcmessages_pb2'
+  'WorkshopItemPaymentRule' : _reflection.GeneratedProtocolMessageType('WorkshopItemPaymentRule', (_message.Message,), {
+    'DESCRIPTOR' : _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST_WORKSHOPITEMPAYMENTRULE,
+    '__module__' : 'gcsdk_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CWorkshop_SetItemPaymentRules_Request.WorkshopItemPaymentRule)
-    ))
+    })
   ,
 
-  WorkshopDirectPaymentRule = _reflection.GeneratedProtocolMessageType('WorkshopDirectPaymentRule', (_message.Message,), dict(
-    DESCRIPTOR = _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST_WORKSHOPDIRECTPAYMENTRULE,
-    __module__ = 'gcsdk_gcmessages_pb2'
+  'WorkshopDirectPaymentRule' : _reflection.GeneratedProtocolMessageType('WorkshopDirectPaymentRule', (_message.Message,), {
+    'DESCRIPTOR' : _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST_WORKSHOPDIRECTPAYMENTRULE,
+    '__module__' : 'gcsdk_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CWorkshop_SetItemPaymentRules_Request.WorkshopDirectPaymentRule)
-    ))
+    })
   ,
 
-  PartnerItemPaymentRule = _reflection.GeneratedProtocolMessageType('PartnerItemPaymentRule', (_message.Message,), dict(
-    DESCRIPTOR = _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST_PARTNERITEMPAYMENTRULE,
-    __module__ = 'gcsdk_gcmessages_pb2'
+  'PartnerItemPaymentRule' : _reflection.GeneratedProtocolMessageType('PartnerItemPaymentRule', (_message.Message,), {
+    'DESCRIPTOR' : _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST_PARTNERITEMPAYMENTRULE,
+    '__module__' : 'gcsdk_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CWorkshop_SetItemPaymentRules_Request.PartnerItemPaymentRule)
-    ))
+    })
   ,
-  DESCRIPTOR = _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST,
-  __module__ = 'gcsdk_gcmessages_pb2'
+  'DESCRIPTOR' : _CWORKSHOP_SETITEMPAYMENTRULES_REQUEST,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CWorkshop_SetItemPaymentRules_Request)
-  ))
+  })
 _sym_db.RegisterMessage(CWorkshop_SetItemPaymentRules_Request)
 _sym_db.RegisterMessage(CWorkshop_SetItemPaymentRules_Request.WorkshopItemPaymentRule)
 _sym_db.RegisterMessage(CWorkshop_SetItemPaymentRules_Request.WorkshopDirectPaymentRule)
 _sym_db.RegisterMessage(CWorkshop_SetItemPaymentRules_Request.PartnerItemPaymentRule)
 
-CWorkshop_SetItemPaymentRules_Response = _reflection.GeneratedProtocolMessageType('CWorkshop_SetItemPaymentRules_Response', (_message.Message,), dict(
-  DESCRIPTOR = _CWORKSHOP_SETITEMPAYMENTRULES_RESPONSE,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CWorkshop_SetItemPaymentRules_Response = _reflection.GeneratedProtocolMessageType('CWorkshop_SetItemPaymentRules_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CWORKSHOP_SETITEMPAYMENTRULES_RESPONSE,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CWorkshop_SetItemPaymentRules_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CWorkshop_SetItemPaymentRules_Response)
 
-CGameServers_AggregationQuery_Request = _reflection.GeneratedProtocolMessageType('CGameServers_AggregationQuery_Request', (_message.Message,), dict(
-  DESCRIPTOR = _CGAMESERVERS_AGGREGATIONQUERY_REQUEST,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CGameServers_AggregationQuery_Request = _reflection.GeneratedProtocolMessageType('CGameServers_AggregationQuery_Request', (_message.Message,), {
+  'DESCRIPTOR' : _CGAMESERVERS_AGGREGATIONQUERY_REQUEST,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CGameServers_AggregationQuery_Request)
-  ))
+  })
 _sym_db.RegisterMessage(CGameServers_AggregationQuery_Request)
 
-CGameServers_AggregationQuery_Response = _reflection.GeneratedProtocolMessageType('CGameServers_AggregationQuery_Response', (_message.Message,), dict(
+CGameServers_AggregationQuery_Response = _reflection.GeneratedProtocolMessageType('CGameServers_AggregationQuery_Response', (_message.Message,), {
 
-  Group = _reflection.GeneratedProtocolMessageType('Group', (_message.Message,), dict(
-    DESCRIPTOR = _CGAMESERVERS_AGGREGATIONQUERY_RESPONSE_GROUP,
-    __module__ = 'gcsdk_gcmessages_pb2'
+  'Group' : _reflection.GeneratedProtocolMessageType('Group', (_message.Message,), {
+    'DESCRIPTOR' : _CGAMESERVERS_AGGREGATIONQUERY_RESPONSE_GROUP,
+    '__module__' : 'gcsdk_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CGameServers_AggregationQuery_Response.Group)
-    ))
+    })
   ,
-  DESCRIPTOR = _CGAMESERVERS_AGGREGATIONQUERY_RESPONSE,
-  __module__ = 'gcsdk_gcmessages_pb2'
+  'DESCRIPTOR' : _CGAMESERVERS_AGGREGATIONQUERY_RESPONSE,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CGameServers_AggregationQuery_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CGameServers_AggregationQuery_Response)
 _sym_db.RegisterMessage(CGameServers_AggregationQuery_Response.Group)
 
-CWorkshop_AddSpecialPayment_Request = _reflection.GeneratedProtocolMessageType('CWorkshop_AddSpecialPayment_Request', (_message.Message,), dict(
-  DESCRIPTOR = _CWORKSHOP_ADDSPECIALPAYMENT_REQUEST,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CWorkshop_AddSpecialPayment_Request = _reflection.GeneratedProtocolMessageType('CWorkshop_AddSpecialPayment_Request', (_message.Message,), {
+  'DESCRIPTOR' : _CWORKSHOP_ADDSPECIALPAYMENT_REQUEST,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CWorkshop_AddSpecialPayment_Request)
-  ))
+  })
 _sym_db.RegisterMessage(CWorkshop_AddSpecialPayment_Request)
 
-CWorkshop_AddSpecialPayment_Response = _reflection.GeneratedProtocolMessageType('CWorkshop_AddSpecialPayment_Response', (_message.Message,), dict(
-  DESCRIPTOR = _CWORKSHOP_ADDSPECIALPAYMENT_RESPONSE,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CWorkshop_AddSpecialPayment_Response = _reflection.GeneratedProtocolMessageType('CWorkshop_AddSpecialPayment_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CWORKSHOP_ADDSPECIALPAYMENT_RESPONSE,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CWorkshop_AddSpecialPayment_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CWorkshop_AddSpecialPayment_Response)
 
-CProductInfo_SetRichPresenceLocalization_Request = _reflection.GeneratedProtocolMessageType('CProductInfo_SetRichPresenceLocalization_Request', (_message.Message,), dict(
+CProductInfo_SetRichPresenceLocalization_Request = _reflection.GeneratedProtocolMessageType('CProductInfo_SetRichPresenceLocalization_Request', (_message.Message,), {
 
-  Token = _reflection.GeneratedProtocolMessageType('Token', (_message.Message,), dict(
-    DESCRIPTOR = _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_TOKEN,
-    __module__ = 'gcsdk_gcmessages_pb2'
+  'Token' : _reflection.GeneratedProtocolMessageType('Token', (_message.Message,), {
+    'DESCRIPTOR' : _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_TOKEN,
+    '__module__' : 'gcsdk_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CProductInfo_SetRichPresenceLocalization_Request.Token)
-    ))
+    })
   ,
 
-  LanguageSection = _reflection.GeneratedProtocolMessageType('LanguageSection', (_message.Message,), dict(
-    DESCRIPTOR = _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_LANGUAGESECTION,
-    __module__ = 'gcsdk_gcmessages_pb2'
+  'LanguageSection' : _reflection.GeneratedProtocolMessageType('LanguageSection', (_message.Message,), {
+    'DESCRIPTOR' : _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST_LANGUAGESECTION,
+    '__module__' : 'gcsdk_gcmessages_pb2'
     # @@protoc_insertion_point(class_scope:csgo.CProductInfo_SetRichPresenceLocalization_Request.LanguageSection)
-    ))
+    })
   ,
-  DESCRIPTOR = _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST,
-  __module__ = 'gcsdk_gcmessages_pb2'
+  'DESCRIPTOR' : _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_REQUEST,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CProductInfo_SetRichPresenceLocalization_Request)
-  ))
+  })
 _sym_db.RegisterMessage(CProductInfo_SetRichPresenceLocalization_Request)
 _sym_db.RegisterMessage(CProductInfo_SetRichPresenceLocalization_Request.Token)
 _sym_db.RegisterMessage(CProductInfo_SetRichPresenceLocalization_Request.LanguageSection)
 
-CProductInfo_SetRichPresenceLocalization_Response = _reflection.GeneratedProtocolMessageType('CProductInfo_SetRichPresenceLocalization_Response', (_message.Message,), dict(
-  DESCRIPTOR = _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_RESPONSE,
-  __module__ = 'gcsdk_gcmessages_pb2'
+CProductInfo_SetRichPresenceLocalization_Response = _reflection.GeneratedProtocolMessageType('CProductInfo_SetRichPresenceLocalization_Response', (_message.Message,), {
+  'DESCRIPTOR' : _CPRODUCTINFO_SETRICHPRESENCELOCALIZATION_RESPONSE,
+  '__module__' : 'gcsdk_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CProductInfo_SetRichPresenceLocalization_Response)
-  ))
+  })
 _sym_db.RegisterMessage(CProductInfo_SetRichPresenceLocalization_Response)
 
+CMsgSerializedSOCache = _reflection.GeneratedProtocolMessageType('CMsgSerializedSOCache', (_message.Message,), {
 
-DESCRIPTOR._options = None
+  'TypeCache' : _reflection.GeneratedProtocolMessageType('TypeCache', (_message.Message,), {
+    'DESCRIPTOR' : _CMSGSERIALIZEDSOCACHE_TYPECACHE,
+    '__module__' : 'gcsdk_gcmessages_pb2'
+    # @@protoc_insertion_point(class_scope:csgo.CMsgSerializedSOCache.TypeCache)
+    })
+  ,
+
+  'Cache' : _reflection.GeneratedProtocolMessageType('Cache', (_message.Message,), {
+
+    'Version' : _reflection.GeneratedProtocolMessageType('Version', (_message.Message,), {
+      'DESCRIPTOR' : _CMSGSERIALIZEDSOCACHE_CACHE_VERSION,
+      '__module__' : 'gcsdk_gcmessages_pb2'
+      # @@protoc_insertion_point(class_scope:csgo.CMsgSerializedSOCache.Cache.Version)
+      })
+    ,
+    'DESCRIPTOR' : _CMSGSERIALIZEDSOCACHE_CACHE,
+    '__module__' : 'gcsdk_gcmessages_pb2'
+    # @@protoc_insertion_point(class_scope:csgo.CMsgSerializedSOCache.Cache)
+    })
+  ,
+  'DESCRIPTOR' : _CMSGSERIALIZEDSOCACHE,
+  '__module__' : 'gcsdk_gcmessages_pb2'
+  # @@protoc_insertion_point(class_scope:csgo.CMsgSerializedSOCache)
+  })
+_sym_db.RegisterMessage(CMsgSerializedSOCache)
+_sym_db.RegisterMessage(CMsgSerializedSOCache.TypeCache)
+_sym_db.RegisterMessage(CMsgSerializedSOCache.Cache)
+_sym_db.RegisterMessage(CMsgSerializedSOCache.Cache.Version)
+
+
 _CMSGSOMULTIPLEOBJECTS_SINGLEOBJECT._options = None
 # @@protoc_insertion_point(module_scope)

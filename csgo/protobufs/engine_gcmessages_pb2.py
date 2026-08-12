@@ -20,8 +20,8 @@ DESCRIPTOR = _descriptor.FileDescriptor(
   name='engine_gcmessages.proto',
   package='csgo',
   syntax='proto2',
-  serialized_options=_b('\220\001\000'),
-  serialized_pb=_b('\n\x17\x65ngine_gcmessages.proto\x12\x04\x63sgo\x1a google/protobuf/descriptor.proto\"\xdd\x01\n\x15\x43\x45ngineGotvSyncPacket\x12\x10\n\x08match_id\x18\x01 \x01(\x04\x12\x13\n\x0binstance_id\x18\x02 \x01(\r\x12\x16\n\x0esignupfragment\x18\x03 \x01(\r\x12\x17\n\x0f\x63urrentfragment\x18\x04 \x01(\r\x12\x10\n\x08tickrate\x18\x05 \x01(\x02\x12\x0c\n\x04tick\x18\x06 \x01(\r\x12\x0f\n\x07rtdelay\x18\x08 \x01(\x02\x12\x0e\n\x06rcvage\x18\t \x01(\x02\x12\x19\n\x11keyframe_interval\x18\n \x01(\x02\x12\x10\n\x08\x63\x64ndelay\x18\x0b \x01(\rB\x03\x90\x01\x00')
+  serialized_options=None,
+  serialized_pb=_b('\n\x17\x65ngine_gcmessages.proto\x12\x04\x63sgo\x1a google/protobuf/descriptor.proto\"\xdd\x01\n\x15\x43\x45ngineGotvSyncPacket\x12\x10\n\x08match_id\x18\x01 \x01(\x04\x12\x13\n\x0binstance_id\x18\x02 \x01(\r\x12\x16\n\x0esignupfragment\x18\x03 \x01(\r\x12\x17\n\x0f\x63urrentfragment\x18\x04 \x01(\r\x12\x10\n\x08tickrate\x18\x05 \x01(\x02\x12\x0c\n\x04tick\x18\x06 \x01(\r\x12\x0f\n\x07rtdelay\x18\x08 \x01(\x02\x12\x0e\n\x06rcvage\x18\t \x01(\x02\x12\x19\n\x11keyframe_interval\x18\n \x01(\x02\x12\x10\n\x08\x63\x64ndelay\x18\x0b \x01(\r')
   ,
   dependencies=[google_dot_protobuf_dot_descriptor__pb2.DESCRIPTOR,])
 
@@ -124,13 +124,12 @@ _CENGINEGOTVSYNCPACKET = _descriptor.Descriptor(
 DESCRIPTOR.message_types_by_name['CEngineGotvSyncPacket'] = _CENGINEGOTVSYNCPACKET
 _sym_db.RegisterFileDescriptor(DESCRIPTOR)
 
-CEngineGotvSyncPacket = _reflection.GeneratedProtocolMessageType('CEngineGotvSyncPacket', (_message.Message,), dict(
-  DESCRIPTOR = _CENGINEGOTVSYNCPACKET,
-  __module__ = 'engine_gcmessages_pb2'
+CEngineGotvSyncPacket = _reflection.GeneratedProtocolMessageType('CEngineGotvSyncPacket', (_message.Message,), {
+  'DESCRIPTOR' : _CENGINEGOTVSYNCPACKET,
+  '__module__' : 'engine_gcmessages_pb2'
   # @@protoc_insertion_point(class_scope:csgo.CEngineGotvSyncPacket)
-  ))
+  })
 _sym_db.RegisterMessage(CEngineGotvSyncPacket)
 
 
-DESCRIPTOR._options = None
 # @@protoc_insertion_point(module_scope)

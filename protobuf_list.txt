@@ -1,8 +1,8 @@
-https://raw.githubusercontent.com/SteamDatabase/GameTracking-CSGO/master/Protobufs/steammessages.proto
-https://raw.githubusercontent.com/SteamDatabase/GameTracking-CSGO/master/Protobufs/gcsystemmsgs.proto
-https://raw.githubusercontent.com/SteamDatabase/GameTracking-CSGO/master/Protobufs/base_gcmessages.proto
-https://raw.githubusercontent.com/SteamDatabase/GameTracking-CSGO/master/Protobufs/gcsdk_gcmessages.proto
-https://raw.githubusercontent.com/SteamDatabase/GameTracking-CSGO/master/Protobufs/engine_gcmessages.proto
-https://raw.githubusercontent.com/SteamDatabase/GameTracking-CSGO/master/Protobufs/cstrike15_gcmessages.proto
-https://raw.githubusercontent.com/SteamDatabase/GameTracking-CSGO/master/Protobufs/econ_gcmessages.proto
+https://raw.githubusercontent.com/SteamDatabase/GameTracking-CS2/master/Protobufs/steammessages.proto
+https://raw.githubusercontent.com/SteamDatabase/GameTracking-CS2/master/Protobufs/gcsystemmsgs.proto
+https://raw.githubusercontent.com/SteamDatabase/GameTracking-CS2/master/Protobufs/base_gcmessages.proto
+https://raw.githubusercontent.com/SteamDatabase/GameTracking-CS2/master/Protobufs/gcsdk_gcmessages.proto
+https://raw.githubusercontent.com/SteamDatabase/GameTracking-CS2/master/Protobufs/engine_gcmessages.proto
+https://raw.githubusercontent.com/SteamDatabase/GameTracking-CS2/master/Protobufs/cstrike15_gcmessages.proto
+https://raw.githubusercontent.com/SteamDatabase/GameTracking-CS2/master/Protobufs/econ_gcmessages.proto
 
