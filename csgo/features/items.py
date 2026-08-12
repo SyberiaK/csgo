@@ -10,7 +10,7 @@ if TYPE_CHECKING:
 
 class Items:
     def __init__(self: CSGOClient):
-        # register our handlers
+        # noinspection PyUnresolvedReferences
         self.on(ECsgoGCMsg.EMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse, self.__handle_preview_data_block)
 
     def request_preview_data_block(self: CSGOClient, s: int, a: int, d: int, m: int):

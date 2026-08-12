@@ -137,7 +137,7 @@ class CSGOClient(GameCoordinator, FeatureBase):
 
     def wait_msg(self, event, timeout: int = None, raises: bool = False):
         """
-        Wait for a message, similiar to :meth:`.wait_event`
+        Wait for a message, similar to :meth:`.wait_event`
 
         :param event: event id
         :type  event: :class:`.ECsgoGCMsg` or job id

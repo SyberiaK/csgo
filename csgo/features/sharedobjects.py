@@ -33,15 +33,19 @@ Even when removed, there is object instance returned, usually only with the key 
     print csgo_client.socache[ESOType.CSOEconItem][obj.id]
 
 """
+from __future__ import annotations
+
 import logging
 from eventemitter import EventEmitter
+from google.protobuf.descriptor import Descriptor
+from google.protobuf.reflection import GeneratedProtocolMessageType
 
 from csgo.enums import EGCBaseClientMsg, ESOMsg, ESOType
 from csgo.protobufs import base_gcmessages_pb2 as _gc_base
 from csgo.protobufs import cstrike15_gcmessages_pb2 as _gc_cstrike
 
 
-def find_so_proto(type_id):
+def find_so_proto(type_id) -> GeneratedProtocolMessageType | None:
     """
     Resolves proto massage for given type_id
 
@@ -78,12 +82,12 @@ so_key_fields = {
 
 
 # key is either one or a number of fields marked with option 'key_field'=true in protos
-def get_so_key_fields(desc):
-    if desc in so_key_fields:
-        return so_key_fields[desc]
+def get_so_key_fields(desc: Descriptor):
+    fields = so_key_fields.get(desc)
+    if fields:
+        return fields
 
     fields = []
-
     for field in desc.fields:
         for odesc, value in field.GetOptions().ListFields():
             if odesc.name == 'key_field' and value is True:
@@ -93,7 +97,7 @@ def get_so_key_fields(desc):
     return fields
 
 
-def get_key_for_object(obj):
+def get_key_for_object(obj: GeneratedProtocolMessageType):
     key = get_so_key_fields(obj.DESCRIPTOR)
 
     if key is NO_KEY:
@@ -103,7 +107,7 @@ def get_key_for_object(obj):
     if len(key) == 1:
         return getattr(obj, key[0])
 
-    return tuple(map(lambda x: getattr(obj, x), key))
+    return tuple(getattr(obj, x) for x in key)
 
 
 class SOBase:
@@ -165,7 +169,7 @@ class SOCache(EventEmitter, dict):
         self.clear()
         self._caches.clear()
 
-    def _get_proto_for_type(self, type_id):
+    def _get_proto_for_type(self, type_id: int) -> GeneratedProtocolMessageType | None:
         try:
             type_id = ESOType(type_id)
         except ValueError:
@@ -270,7 +274,7 @@ class SOCache(EventEmitter, dict):
 
         cache = self._caches[cache_key]
         cache['version'] = message.version
-        cache.setdefault('type_ids', set()).update(map(lambda x: x.type_id, message.objects))
+        cache.setdefault('type_ids', set()).update(x.type_id for x in message.objects)
 
         for objects in message.objects:
             for object_bytes in objects.object_data:

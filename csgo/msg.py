@@ -1,6 +1,7 @@
 """Various utility function for dealing with messages."""
 from __future__ import annotations
 
+from enum import IntEnum
 
 from google.protobuf.reflection import GeneratedProtocolMessageType
 
@@ -9,7 +10,7 @@ from csgo.protobufs import (gcsdk_gcmessages_pb2, cstrike15_gcmessages_pb2,
                             econ_gcmessages_pb2, base_gcmessages_pb2)
 
 
-def get_emsg_enum(emsg):
+def get_emsg_enum(emsg) -> IntEnum | int:
     """
     Attempts to find the Enum for the given :class:`int`
 
@@ -27,7 +28,7 @@ def get_emsg_enum(emsg):
     return emsg
 
 
-def find_proto(emsg) -> GeneratedProtocolMessageType | None:
+def find_proto(emsg: IntEnum | int) -> GeneratedProtocolMessageType | None:
     """
     Attempts to find the protobuf message for a given Enum
 
@@ -49,13 +50,16 @@ def find_proto(emsg) -> GeneratedProtocolMessageType | None:
         if proto is None:
             proto = getattr(module, emsg.name.replace("EMsgGC", "CMsg"), None)
 
+        if proto is None:
+            proto = getattr(module, emsg.name.replace("EMsgGCCStrike15_v2_", "CMsg"), None)
+
         if proto:
             return proto
 
     return proto  # should always be `None`
 
 
-_proto_map_why_cant_we_name_things_properly = {
+_proto_map_why_cant_we_name_things_properly:  dict[IntEnum, GeneratedProtocolMessageType] = {
     EGCBaseClientMsg.EMsgGCClientConnectionStatus: gcsdk_gcmessages_pb2.CMsgConnectionStatus,
     EGCBaseClientMsg.EMsgGCClientHelloPartner: gcsdk_gcmessages_pb2.CMsgClientHello,
     EGCBaseClientMsg.EMsgGCClientHelloPW: gcsdk_gcmessages_pb2.CMsgClientHello,
