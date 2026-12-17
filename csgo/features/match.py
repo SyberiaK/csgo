@@ -11,6 +11,7 @@ if TYPE_CHECKING:
 class Match:
     # noinspection PyUnresolvedReferences
     def __init__(self: CSGOClient):
+        super().__init__()
         # register our handlers
         self.on(ECsgoGCMsg.EMsgGCCStrike15_v2_MatchmakingGC2ClientHello, self.__handle_mmstats)
         self.on(ECsgoGCMsg.EMsgGCCStrike15_v2_MatchList, self.__handle_match_list)

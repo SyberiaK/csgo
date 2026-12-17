@@ -98,6 +98,7 @@ class Player:
     """:class:`dict` mapping level to name"""
 
     def __init__(self: CSGOClient):
+        super().__init__()
         # register our handlers
         self.on(ECsgoGCMsg.EMsgGCCStrike15_v2_PlayersProfile, self.__handle_player_profile)
 

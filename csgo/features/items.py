@@ -10,6 +10,7 @@ if TYPE_CHECKING:
 
 class Items:
     def __init__(self: CSGOClient):
+        super().__init__()
         # noinspection PyUnresolvedReferences
         self.on(ECsgoGCMsg.EMsgGCCStrike15_v2_Client2GCEconPreviewDataBlockResponse, self.__handle_preview_data_block)
 
