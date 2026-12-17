@@ -12,9 +12,7 @@ __all__ = ['EClientReportingVersion',
            'EGCMsgResponse',
            'EGCSystemMsg',
            'EGCToGCMsg',
-           'EInitSystemResult',
            'ESOMsg',
-           'EUnlockStyle',
            'GCClientLauncherType',
            'GCConnectionStatus',
            'QuestType',]
@@ -105,7 +103,6 @@ class ECsgoGCMsg(IntEnum):
     EMsgGCCStrike15_v2_DraftSummary = 9162
     EMsgGCCStrike15_v2_ClientRequestJoinFriendData = 9163
     EMsgGCCStrike15_v2_ClientRequestJoinServerData = 9164
-    EMsgGCCStrike15_v2_ClientRequestNewMission = 9165
     EMsgGCCStrike15_v2_GC2ClientTournamentInfo = 9167
     EMsgGC_GlobalGame_Subscribe = 9168
     EMsgGC_GlobalGame_Unsubscribe = 9169
@@ -142,14 +139,9 @@ class ECsgoGCMsg(IntEnum):
     EMsgGCCStrike15_v2_ClientPerfReport = 9202
     EMsgGCCStrike15_v2_GetEventFavorites_Response = 9203
     EMsgGCCStrike15_v2_ClientRequestSouvenir = 9204
-    EMsgGCCStrike15_v2_ClientReportValidation = 9205
-    EMsgGCCStrike15_v2_GC2ClientRefuseSecureMode = 9206
-    EMsgGCCStrike15_v2_GC2ClientRequestValidation = 9207
     EMsgGCCStrike15_v2_ClientRedeemMissionReward = 9209
     EMsgGCCStrike15_ClientDeepStats = 9210
     EMsgGCCStrike15_StartAgreementSessionInGame = 9211
-    EMsgGCCStrike15_v2_GC2ClientInitSystem = 9212
-    EMsgGCCStrike15_v2_GC2ClientInitSystem_Response = 9213
     EMsgGCCStrike15_v2_PrivateQueues = 9214
     EMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt = 9215
     EMsgGCCStrike15_v2_BetaEnrollment = 9217
@@ -162,6 +154,9 @@ class ECsgoGCMsg(IntEnum):
     EMsgGCCStrike15_v2_PremierSeasonSummary = 9224
     EMsgGCCStrike15_v2_RequestRecurringMissionSchedule = 9225
     EMsgGCCStrike15_v2_RecurringMissionSchema = 9226
+    EMsgGCCStrike15_v2_VolatileItemClaimReward = 9227
+    EMsgGCCStrike15_v2_VolatileShopSubscribe = 9228
+    EMsgGCCStrike15_v2_SetClanId = 9229
 
 
 class ECsgoSteamUserStat(IntEnum):
@@ -197,6 +192,8 @@ class EGCItemCustomizationNotification(IntEnum):
     NameBaseItem = 1019
     RemoveItemName = 1030
     RemoveSticker = 1053
+    ExtractSticker = 1054
+    EncapsulateSticker = 1055
     ApplySticker = 1086
     StatTrakSwap = 1088
     RemovePatch = 1089
@@ -219,15 +216,15 @@ class EGCItemMsg(IntEnum):
     EMsgGCCraft = 1002
     EMsgGCCraftResponse = 1003
     EMsgGCDelete = 1004
-    EMsgGCVerifyCacheSubscription = 1005
+    EMsgGCVerifyCacheSubscription_DEPRECATED = 1005
     EMsgGCNameItem = 1006
-    EMsgGCUnlockCrate = 1007
+    EMsgGCUnlockCrate_DEPRECATED = 1007
     EMsgGCUnlockCrateResponse = 1008
-    EMsgGCPaintItem = 1009
-    EMsgGCPaintItemResponse = 1010
-    EMsgGCGoldenWrenchBroadcast = 1011
-    EMsgGCMOTDRequest = 1012
-    EMsgGCMOTDRequestResponse = 1013
+    EMsgGCPaintItem_DEPRECATED = 1009
+    EMsgGCPaintItemResponse_DEPRECATED = 1010
+    EMsgGCGoldenWrenchBroadcast_DEPRECATED = 1011
+    EMsgGCMOTDRequest_DEPRECATED = 1012
+    EMsgGCMOTDRequestResponse_DEPRECATED = 1013
     EMsgGCAddItemToSocket_DEPRECATED = 1014
     EMsgGCAddItemToSocketResponse_DEPRECATED = 1015
     EMsgGCAddSocketToBaseItem_DEPRECATED = 1016
@@ -237,59 +234,59 @@ class EGCItemMsg(IntEnum):
     EMsgGCNameBaseItemResponse = 1020
     EMsgGCRemoveSocketItem_DEPRECATED = 1021
     EMsgGCRemoveSocketItemResponse_DEPRECATED = 1022
-    EMsgGCCustomizeItemTexture = 1023
-    EMsgGCCustomizeItemTextureResponse = 1024
+    EMsgGCCustomizeItemTexture_DEPRECATED = 1023
+    EMsgGCCustomizeItemTextureResponse_DEPRECATED = 1024
     EMsgGCUseItemRequest = 1025
     EMsgGCUseItemResponse = 1026
     EMsgGCGiftedItems_DEPRECATED = 1027
     EMsgGCRemoveItemName = 1030
-    EMsgGCRemoveItemPaint = 1031
-    EMsgGCGiftWrapItem = 1032
-    EMsgGCGiftWrapItemResponse = 1033
-    EMsgGCDeliverGift = 1034
-    EMsgGCDeliverGiftResponseGiver = 1035
-    EMsgGCDeliverGiftResponseReceiver = 1036
-    EMsgGCUnwrapGiftRequest = 1037
-    EMsgGCUnwrapGiftResponse = 1038
-    EMsgGCSetItemStyle = 1039
-    EMsgGCUsedClaimCodeItem = 1040
+    EMsgGCRemoveItemPaint_DEPRECATED = 1031
+    EMsgGCGiftWrapItem_DEPRECATED = 1032
+    EMsgGCGiftWrapItemResponse_DEPRECATED = 1033
+    EMsgGCDeliverGift_DEPRECATED = 1034
+    EMsgGCDeliverGiftResponseGiver_DEPRECATED = 1035
+    EMsgGCDeliverGiftResponseReceiver_DEPRECATED = 1036
+    EMsgGCUnwrapGiftRequest_DEPRECATED = 1037
+    EMsgGCUnwrapGiftResponse_DEPRECATED = 1038
+    EMsgGCSetItemStyle_DEPRECATED = 1039
+    EMsgGCUsedClaimCodeItem_DEPRECATED = 1040
     EMsgGCSortItems = 1041
     EMsgGC_RevolvingLootList_DEPRECATED = 1042
-    EMsgGCLookupAccount = 1043
-    EMsgGCLookupAccountResponse = 1044
-    EMsgGCLookupAccountName = 1045
-    EMsgGCLookupAccountNameResponse = 1046
+    EMsgGCLookupAccount_DEPRECATED = 1043
+    EMsgGCLookupAccountResponse_DEPRECATED = 1044
+    EMsgGCLookupAccountName_DEPRECATED = 1045
+    EMsgGCLookupAccountNameResponse_DEPRECATED = 1046
     EMsgGCUpdateItemSchema = 1049
-    EMsgGCRemoveCustomTexture = 1051
-    EMsgGCRemoveCustomTextureResponse = 1052
-    EMsgGCRemoveMakersMark = 1053
-    EMsgGCRemoveMakersMarkResponse = 1054
-    EMsgGCRemoveUniqueCraftIndex = 1055
-    EMsgGCRemoveUniqueCraftIndexResponse = 1056
+    EMsgGCRemoveCustomTexture_DEPRECATED = 1051
+    EMsgGCRemoveCustomTextureResponse_DEPRECATED = 1052
+    EMsgGCRemoveMakersMark_DEPRECATED = 1053
+    EMsgGCRemoveMakersMarkResponse_DEPRECATED = 1054
+    EMsgGCRemoveUniqueCraftIndex_DEPRECATED = 1055
+    EMsgGCRemoveUniqueCraftIndexResponse_DEPRECATED = 1056
     EMsgGCSaxxyBroadcast = 1057
     EMsgGCBackpackSortFinished = 1058
-    EMsgGCCollectItem = 1061
+    EMsgGCCollectItem_DEPRECATED = 1061
     EMsgGCItemAcknowledged__DEPRECATED = 1062
     EMsgGC_ReportAbuse = 1065
     EMsgGC_ReportAbuseResponse = 1066
     EMsgGCNameItemNotification = 1068
-    EMsgGCApplyConsumableEffects = 1069
+    EMsgGCApplyConsumableEffects_DEPRECATED = 1069
     EMsgGCConsumableExhausted = 1070
     EMsgGCShowItemsPickedUp = 1071
-    EMsgGCClientDisplayNotification = 1072
-    EMsgGCApplyStrangePart = 1073
+    EMsgGCClientDisplayNotification_DEPRECATED = 1072
+    EMsgGCApplyStrangePart_DEPRECATED = 1073
     EMsgGC_IncrementKillCountAttribute = 1074
     EMsgGC_IncrementKillCountResponse = 1075
-    EMsgGCApplyPennantUpgrade = 1076
+    EMsgGCApplyPennantUpgrade_DEPRECATED = 1076
     EMsgGCSetItemPositions = 1077
-    EMsgGCApplyEggEssence = 1078
-    EMsgGCNameEggEssenceResponse = 1079
-    EMsgGCPaintKitItem = 1080
-    EMsgGCPaintKitBaseItem = 1081
-    EMsgGCPaintKitItemResponse = 1082
+    EMsgGCApplyEggEssence_DEPRECATED = 1078
+    EMsgGCNameEggEssenceResponse_DEPRECATED = 1079
+    EMsgGCPaintKitItem_DEPRECATED = 1080
+    EMsgGCPaintKitBaseItem_DEPRECATED = 1081
+    EMsgGCPaintKitItemResponse_DEPRECATED = 1082
     EMsgGCGiftedItems = 1083
-    EMsgGCUnlockItemStyle = 1084
-    EMsgGCUnlockItemStyleResponse = 1085
+    EMsgGCUnlockItemStyle_DEPRECATED = 1084
+    EMsgGCUnlockItemStyleResponse_DEPRECATED = 1085
     EMsgGCApplySticker = 1086
     EMsgGCItemAcknowledged = 1087
     EMsgGCStatTrakSwap = 1088
@@ -299,33 +296,19 @@ class EGCItemMsg(IntEnum):
     EMsgGCCasketItemAdd = 1092
     EMsgGCCasketItemExtract = 1093
     EMsgGCCasketItemLoadContents = 1094
-    EMsgGCTradingBase = 1500
-    EMsgGCTrading_InitiateTradeRequest = 1501
-    EMsgGCTrading_InitiateTradeResponse = 1502
-    EMsgGCTrading_StartSession = 1503
-    EMsgGCTrading_SetItem = 1504
-    EMsgGCTrading_RemoveItem = 1505
-    EMsgGCTrading_UpdateTradeInfo = 1506
-    EMsgGCTrading_SetReadiness = 1507
-    EMsgGCTrading_ReadinessResponse = 1508
-    EMsgGCTrading_SessionClosed = 1509
-    EMsgGCTrading_CancelSession = 1510
-    EMsgGCTrading_TradeChatMsg = 1511
-    EMsgGCTrading_ConfirmOffer = 1512
-    EMsgGCTrading_TradeTypingChatMsg = 1513
-    EMsgGCServerBrowser_FavoriteServer = 1601
-    EMsgGCServerBrowser_BlacklistServer = 1602
-    EMsgGCServerRentalsBase = 1700
-    EMsgGCItemPreviewCheckStatus = 1701
-    EMsgGCItemPreviewStatusResponse = 1702
-    EMsgGCItemPreviewRequest = 1703
-    EMsgGCItemPreviewRequestResponse = 1704
-    EMsgGCItemPreviewExpire = 1705
-    EMsgGCItemPreviewExpireNotification = 1706
-    EMsgGCItemPreviewItemBoughtNotification = 1707
+    EMsgGCServerBrowser_FavoriteServer_DEPRECATED = 1601
+    EMsgGCServerBrowser_BlacklistServer_DEPRECATED = 1602
+    EMsgGCServerRentalsBase_DEPRECATED = 1700
+    EMsgGCItemPreviewCheckStatus_DEPRECATED = 1701
+    EMsgGCItemPreviewStatusResponse_DEPRECATED = 1702
+    EMsgGCItemPreviewRequest_DEPRECATED = 1703
+    EMsgGCItemPreviewRequestResponse_DEPRECATED = 1704
+    EMsgGCItemPreviewExpire_DEPRECATED = 1705
+    EMsgGCItemPreviewExpireNotification_DEPRECATED = 1706
+    EMsgGCItemPreviewItemBoughtNotification_DEPRECATED = 1707
     EMsgGCDev_NewItemRequest = 2001
     EMsgGCDev_NewItemRequestResponse = 2002
-    EMsgGCDev_PaintKitDropItem = 2003
+    EMsgGCDev_PaintKitDropItem_DEPRECATED = 2003
     EMsgGCDev_SchemaReservationRequest = 2004
     EMsgGCStoreGetUserData = 2500
     EMsgGCStoreGetUserDataResponse = 2501
@@ -335,8 +318,8 @@ class EGCItemMsg(IntEnum):
     EMsgGCStorePurchaseFinalizeResponse = 2505
     EMsgGCStorePurchaseCancel = 2506
     EMsgGCStorePurchaseCancelResponse = 2507
-    EMsgGCStorePurchaseQueryTxn = 2508
-    EMsgGCStorePurchaseQueryTxnResponse = 2509
+    EMsgGCStorePurchaseQueryTxn_DEPRECATED = 2508
+    EMsgGCStorePurchaseQueryTxnResponse_DEPRECATED = 2509
     EMsgGCStorePurchaseInit = 2510
     EMsgGCStorePurchaseInitResponse = 2511
     EMsgGCBannedWordListRequest = 2512
@@ -358,9 +341,9 @@ class EGCItemMsg(IntEnum):
     EMsgGCRecurringSubscriptionStatus = 2530
     EMsgGCAdjustEquipSlotsManual = 2531
     EMsgGCAdjustEquipSlotsShuffle = 2532
-    EMsgGCNameItemAndEquip = 2533
     EMsgGCOpenCrate = 2534
     EMsgGCAcknowledgeRentalExpiration = 2535
+    EMsgGCVolatileItemLoadContents = 2536
 
 
 class EGCMsgResponse(IntEnum):
@@ -400,7 +383,7 @@ class EGCSystemMsg(IntEnum):
     EGCMsgLookupAccountFromInput = 66
     EGCMsgSendHTTPRequest = 67
     EGCMsgSendHTTPRequestResponse = 68
-    EGCMsgPreTestSetup = 69
+    EGCMsgPreTestSetup_DEPRECATED = 69
     EGCMsgRecordSupportAction = 70
     EGCMsgGetAccountDetails_DEPRECATED = 71
     EGCMsgReceiveInterAppMessage = 73
@@ -470,6 +453,13 @@ class EGCSystemMsg(IntEnum):
     EGCMsgRecurringSubscriptionStatusChange = 530
     EGCMsgDirectServiceMethod = 531
     EGCMsgDirectServiceMethodResponse = 532
+    EGCMsgAppCheersReceived = 533
+    EGCMsgAppCheersGetAllowedTypes = 534
+    EGCMsgAppCheersGetAllowedTypesResponse = 535
+    EGCMsgReportMetrics = 536
+    EGCMsgReportMetricsResponse = 537
+    EGCMsgGetClanDetails = 538
+    EGCMsgGetClanDetailsResponse = 539
 
 
 class EGCToGCMsg(IntEnum):
@@ -483,19 +473,6 @@ class EGCToGCMsg(IntEnum):
     EGCToGCMsgMasterStartupComplete = 157
 
 
-EInitSystemResult = IntEnum('EInitSystemResult', {
-    'Invalid': 0,
-    'Success': 1,
-    'None': 2,
-    'NotFound': 3,
-    'Existing': 4,
-    'FailedOpen': 5,
-    'Mismatch': 6,
-    'FailedInit': 7,
-    'Max': 8,
-})
-
-
 class ESOMsg(IntEnum):
     Create = 21
     Update = 22
@@ -505,15 +482,6 @@ class ESOMsg(IntEnum):
     UpdateMultiple = 26
     CacheSubscriptionCheck = 27
     CacheSubscriptionRefresh = 28
-
-
-class EUnlockStyle(IntEnum):
-    UnlockStyle_Succeeded = 0
-    UnlockStyle_Failed_PreReq = 1
-    UnlockStyle_Failed_CantAfford = 2
-    UnlockStyle_Failed_CantCommit = 3
-    UnlockStyle_Failed_CantLockCache = 4
-    UnlockStyle_Failed_CantAffordAttrib = 5
 
 
 class GCClientLauncherType(IntEnum):
