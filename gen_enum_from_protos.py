@@ -1,13 +1,11 @@
 #!/usr/bin/env python
-from enum import EnumMeta
 import re
-from keyword import kwlist
+from keyword import iskeyword
 
 from google.protobuf.internal.enum_type_wrapper import EnumTypeWrapper
 
 from csgo import common_enums
 
-kwlist = set(kwlist)
 
 _proto_modules = ['gcsystemmsgs_pb2',
                   'gcsdk_gcmessages_pb2',
@@ -33,7 +31,7 @@ for name in _proto_modules:
             ikey = re.sub(r'^(k_)?(%s_)?' % class_name, '', ikey)
             attrs[ikey] = ivalue
 
-            if ikey[0].isdigit() or ikey in kwlist:
+            if ikey[0].isdigit() or iskeyword(ikey):
                 attrs_starting_with_number = True
 
         classes[class_name] = attrs, attrs_starting_with_number

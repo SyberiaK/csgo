@@ -3,7 +3,6 @@ from __future__ import annotations
 
 from enum import IntEnum
 
-from google.protobuf.reflection import GeneratedProtocolMessageType
 
 from csgo.enums import EGCBaseClientMsg, ECsgoGCMsg, EGCItemMsg
 from csgo.protobufs import (gcsdk_gcmessages_pb2, cstrike15_gcmessages_pb2,
@@ -28,7 +27,7 @@ def get_emsg_enum(emsg) -> IntEnum | int:
     return emsg
 
 
-def find_proto(emsg: IntEnum | int) -> GeneratedProtocolMessageType | None:
+def find_proto(emsg: IntEnum | int):
     """
     Attempts to find the protobuf message for a given Enum
 
@@ -59,7 +58,7 @@ def find_proto(emsg: IntEnum | int) -> GeneratedProtocolMessageType | None:
     return proto  # should always be `None`
 
 
-_proto_map_why_cant_we_name_things_properly:  dict[IntEnum, GeneratedProtocolMessageType] = {
+_proto_map_why_cant_we_name_things_properly:  dict[IntEnum, ...] = {
     EGCBaseClientMsg.EMsgGCClientConnectionStatus: gcsdk_gcmessages_pb2.CMsgConnectionStatus,
     EGCBaseClientMsg.EMsgGCClientHelloPartner: gcsdk_gcmessages_pb2.CMsgClientHello,
     EGCBaseClientMsg.EMsgGCClientHelloPW: gcsdk_gcmessages_pb2.CMsgClientHello,
