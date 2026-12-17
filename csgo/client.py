@@ -117,9 +117,8 @@ class CSGOClient(GameCoordinator, FeatureBase):
             self._logger.debug(f'Incoming: {emsg!r}')
 
         self.emit(emsg, message)
-
-        if header.proto.job_id_target != 18446744073709551615:
-            self.emit(f'job_{header.proto.job_id_target}', message)
+        if header.proto.jobid_target != 18446744073709551615:
+            self.emit(f'job_{header.proto.jobid_target}', message)
 
     def _set_connection_status(self, status):
         prev_status = self.connection_status
@@ -208,7 +207,7 @@ class CSGOClient(GameCoordinator, FeatureBase):
         header = GCMsgHdrProto(emsg)
 
         if jobid is not None:
-            header.proto.job_id_source = jobid
+            header.proto.jobid_source = jobid
 
         if self.verbose_debug:
             str_message = ''
