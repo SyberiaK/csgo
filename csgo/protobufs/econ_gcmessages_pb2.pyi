@@ -1,0 +1,412 @@
+import steammessages_pb2 as _steammessages_pb2
+from google.protobuf.internal import containers as _containers
+from google.protobuf.internal import enum_type_wrapper as _enum_type_wrapper
+from google.protobuf import descriptor as _descriptor
+from google.protobuf import message as _message
+from collections.abc import Iterable as _Iterable
+from typing import ClassVar as _ClassVar, Optional as _Optional
+
+DESCRIPTOR: _descriptor.FileDescriptor
+
+class EGCItemMsg(int, metaclass=_enum_type_wrapper.EnumTypeWrapper):
+    __slots__ = ()
+    k_EMsgGCBase: _ClassVar[EGCItemMsg]
+    k_EMsgGCSetItemPosition: _ClassVar[EGCItemMsg]
+    k_EMsgGCCraft: _ClassVar[EGCItemMsg]
+    k_EMsgGCCraftResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCDelete: _ClassVar[EGCItemMsg]
+    k_EMsgGCVerifyCacheSubscription_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCNameItem: _ClassVar[EGCItemMsg]
+    k_EMsgGCUnlockCrate_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCUnlockCrateResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCPaintItem_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCPaintItemResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCGoldenWrenchBroadcast_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCMOTDRequest_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCMOTDRequestResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCAddItemToSocket_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCAddItemToSocketResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCAddSocketToBaseItem_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCAddSocketToItem_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCAddSocketToItemResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCNameBaseItem: _ClassVar[EGCItemMsg]
+    k_EMsgGCNameBaseItemResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCRemoveSocketItem_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCRemoveSocketItemResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCCustomizeItemTexture_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCCustomizeItemTextureResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCUseItemRequest: _ClassVar[EGCItemMsg]
+    k_EMsgGCUseItemResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCGiftedItems_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCRemoveItemName: _ClassVar[EGCItemMsg]
+    k_EMsgGCRemoveItemPaint_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCGiftWrapItem_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCGiftWrapItemResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCDeliverGift_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCDeliverGiftResponseGiver_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCDeliverGiftResponseReceiver_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCUnwrapGiftRequest_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCUnwrapGiftResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCSetItemStyle_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCUsedClaimCodeItem_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCSortItems: _ClassVar[EGCItemMsg]
+    k_EMsgGC_RevolvingLootList_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCLookupAccount_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCLookupAccountResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCLookupAccountName_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCLookupAccountNameResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCUpdateItemSchema: _ClassVar[EGCItemMsg]
+    k_EMsgGCRemoveCustomTexture_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCRemoveCustomTextureResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCRemoveMakersMark_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCRemoveMakersMarkResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCRemoveUniqueCraftIndex_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCRemoveUniqueCraftIndexResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCSaxxyBroadcast: _ClassVar[EGCItemMsg]
+    k_EMsgGCBackpackSortFinished: _ClassVar[EGCItemMsg]
+    k_EMsgGCCollectItem_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCItemAcknowledged__DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGC_ReportAbuse: _ClassVar[EGCItemMsg]
+    k_EMsgGC_ReportAbuseResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCNameItemNotification: _ClassVar[EGCItemMsg]
+    k_EMsgGCApplyConsumableEffects_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCConsumableExhausted: _ClassVar[EGCItemMsg]
+    k_EMsgGCShowItemsPickedUp: _ClassVar[EGCItemMsg]
+    k_EMsgGCClientDisplayNotification_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCApplyStrangePart_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGC_IncrementKillCountAttribute: _ClassVar[EGCItemMsg]
+    k_EMsgGC_IncrementKillCountResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCApplyPennantUpgrade_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCSetItemPositions: _ClassVar[EGCItemMsg]
+    k_EMsgGCApplyEggEssence_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCNameEggEssenceResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCPaintKitItem_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCPaintKitBaseItem_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCPaintKitItemResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCGiftedItems: _ClassVar[EGCItemMsg]
+    k_EMsgGCUnlockItemStyle_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCUnlockItemStyleResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCApplySticker: _ClassVar[EGCItemMsg]
+    k_EMsgGCItemAcknowledged: _ClassVar[EGCItemMsg]
+    k_EMsgGCStatTrakSwap: _ClassVar[EGCItemMsg]
+    k_EMsgGCUserTrackTimePlayedConsecutively: _ClassVar[EGCItemMsg]
+    k_EMsgGCItemCustomizationNotification: _ClassVar[EGCItemMsg]
+    k_EMsgGCModifyItemAttribute: _ClassVar[EGCItemMsg]
+    k_EMsgGCCasketItemAdd: _ClassVar[EGCItemMsg]
+    k_EMsgGCCasketItemExtract: _ClassVar[EGCItemMsg]
+    k_EMsgGCCasketItemLoadContents: _ClassVar[EGCItemMsg]
+    k_EMsgGCServerBrowser_FavoriteServer_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCServerBrowser_BlacklistServer_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCServerRentalsBase_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCItemPreviewCheckStatus_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCItemPreviewStatusResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCItemPreviewRequest_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCItemPreviewRequestResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCItemPreviewExpire_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCItemPreviewExpireNotification_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCItemPreviewItemBoughtNotification_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCDev_NewItemRequest: _ClassVar[EGCItemMsg]
+    k_EMsgGCDev_NewItemRequestResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCDev_PaintKitDropItem_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCDev_SchemaReservationRequest: _ClassVar[EGCItemMsg]
+    k_EMsgGCStoreGetUserData: _ClassVar[EGCItemMsg]
+    k_EMsgGCStoreGetUserDataResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCStorePurchaseInit_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCStorePurchaseInitResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCStorePurchaseFinalize: _ClassVar[EGCItemMsg]
+    k_EMsgGCStorePurchaseFinalizeResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCStorePurchaseCancel: _ClassVar[EGCItemMsg]
+    k_EMsgGCStorePurchaseCancelResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCStorePurchaseQueryTxn_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCStorePurchaseQueryTxnResponse_DEPRECATED: _ClassVar[EGCItemMsg]
+    k_EMsgGCStorePurchaseInit: _ClassVar[EGCItemMsg]
+    k_EMsgGCStorePurchaseInitResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCBannedWordListRequest: _ClassVar[EGCItemMsg]
+    k_EMsgGCBannedWordListResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCToGCBannedWordListBroadcast: _ClassVar[EGCItemMsg]
+    k_EMsgGCToGCBannedWordListUpdated: _ClassVar[EGCItemMsg]
+    k_EMsgGCToGCDirtySDOCache: _ClassVar[EGCItemMsg]
+    k_EMsgGCToGCDirtyMultipleSDOCache: _ClassVar[EGCItemMsg]
+    k_EMsgGCToGCUpdateSQLKeyValue: _ClassVar[EGCItemMsg]
+    k_EMsgGCToGCIsTrustedServer: _ClassVar[EGCItemMsg]
+    k_EMsgGCToGCIsTrustedServerResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCToGCBroadcastConsoleCommand: _ClassVar[EGCItemMsg]
+    k_EMsgGCServerVersionUpdated: _ClassVar[EGCItemMsg]
+    k_EMsgGCToGCWebAPIAccountChanged: _ClassVar[EGCItemMsg]
+    k_EMsgGCRequestAnnouncements: _ClassVar[EGCItemMsg]
+    k_EMsgGCRequestAnnouncementsResponse: _ClassVar[EGCItemMsg]
+    k_EMsgGCRequestPassportItemGrant: _ClassVar[EGCItemMsg]
+    k_EMsgGCClientVersionUpdated: _ClassVar[EGCItemMsg]
+    k_EMsgGCRecurringSubscriptionStatus: _ClassVar[EGCItemMsg]
+    k_EMsgGCAdjustEquipSlotsManual: _ClassVar[EGCItemMsg]
+    k_EMsgGCAdjustEquipSlotsShuffle: _ClassVar[EGCItemMsg]
+    k_EMsgGCOpenCrate: _ClassVar[EGCItemMsg]
+    k_EMsgGCAcknowledgeRentalExpiration: _ClassVar[EGCItemMsg]
+    k_EMsgGCVolatileItemLoadContents: _ClassVar[EGCItemMsg]
+
+class EGCMsgResponse(int, metaclass=_enum_type_wrapper.EnumTypeWrapper):
+    __slots__ = ()
+    k_EGCMsgResponseOK: _ClassVar[EGCMsgResponse]
+    k_EGCMsgResponseDenied: _ClassVar[EGCMsgResponse]
+    k_EGCMsgResponseServerError: _ClassVar[EGCMsgResponse]
+    k_EGCMsgResponseTimeout: _ClassVar[EGCMsgResponse]
+    k_EGCMsgResponseInvalid: _ClassVar[EGCMsgResponse]
+    k_EGCMsgResponseNoMatch: _ClassVar[EGCMsgResponse]
+    k_EGCMsgResponseUnknownError: _ClassVar[EGCMsgResponse]
+    k_EGCMsgResponseNotLoggedOn: _ClassVar[EGCMsgResponse]
+    k_EGCMsgFailedToCreate: _ClassVar[EGCMsgResponse]
+    k_EGCMsgLimitExceeded: _ClassVar[EGCMsgResponse]
+    k_EGCMsgCommitUnfinalized: _ClassVar[EGCMsgResponse]
+
+class EGCItemCustomizationNotification(int, metaclass=_enum_type_wrapper.EnumTypeWrapper):
+    __slots__ = ()
+    k_EGCItemCustomizationNotification_NameItem: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_UnlockCrate: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_XRayItemReveal: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_XRayItemClaim: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_CasketTooFull: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_CasketContents: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_CasketAdded: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_CasketRemoved: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_CasketInvFull: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_NameBaseItem: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_RemoveItemName: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_RemoveSticker: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_ExtractSticker: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_EncapsulateSticker: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_ApplySticker: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_StatTrakSwap: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_RemovePatch: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_ApplyPatch: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_ApplyKeychain: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_RemoveKeychain: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_ActivateFanToken: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_ActivateOperationCoin: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_GraffitiUnseal: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_GenerateSouvenir: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_ClientRedeemMissionReward: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_ClientRedeemFreeReward: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_XpShopUseTicket: _ClassVar[EGCItemCustomizationNotification]
+    k_EGCItemCustomizationNotification_XpShopAckTracks: _ClassVar[EGCItemCustomizationNotification]
+k_EMsgGCBase: EGCItemMsg
+k_EMsgGCSetItemPosition: EGCItemMsg
+k_EMsgGCCraft: EGCItemMsg
+k_EMsgGCCraftResponse: EGCItemMsg
+k_EMsgGCDelete: EGCItemMsg
+k_EMsgGCVerifyCacheSubscription_DEPRECATED: EGCItemMsg
+k_EMsgGCNameItem: EGCItemMsg
+k_EMsgGCUnlockCrate_DEPRECATED: EGCItemMsg
+k_EMsgGCUnlockCrateResponse: EGCItemMsg
+k_EMsgGCPaintItem_DEPRECATED: EGCItemMsg
+k_EMsgGCPaintItemResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCGoldenWrenchBroadcast_DEPRECATED: EGCItemMsg
+k_EMsgGCMOTDRequest_DEPRECATED: EGCItemMsg
+k_EMsgGCMOTDRequestResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCAddItemToSocket_DEPRECATED: EGCItemMsg
+k_EMsgGCAddItemToSocketResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCAddSocketToBaseItem_DEPRECATED: EGCItemMsg
+k_EMsgGCAddSocketToItem_DEPRECATED: EGCItemMsg
+k_EMsgGCAddSocketToItemResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCNameBaseItem: EGCItemMsg
+k_EMsgGCNameBaseItemResponse: EGCItemMsg
+k_EMsgGCRemoveSocketItem_DEPRECATED: EGCItemMsg
+k_EMsgGCRemoveSocketItemResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCCustomizeItemTexture_DEPRECATED: EGCItemMsg
+k_EMsgGCCustomizeItemTextureResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCUseItemRequest: EGCItemMsg
+k_EMsgGCUseItemResponse: EGCItemMsg
+k_EMsgGCGiftedItems_DEPRECATED: EGCItemMsg
+k_EMsgGCRemoveItemName: EGCItemMsg
+k_EMsgGCRemoveItemPaint_DEPRECATED: EGCItemMsg
+k_EMsgGCGiftWrapItem_DEPRECATED: EGCItemMsg
+k_EMsgGCGiftWrapItemResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCDeliverGift_DEPRECATED: EGCItemMsg
+k_EMsgGCDeliverGiftResponseGiver_DEPRECATED: EGCItemMsg
+k_EMsgGCDeliverGiftResponseReceiver_DEPRECATED: EGCItemMsg
+k_EMsgGCUnwrapGiftRequest_DEPRECATED: EGCItemMsg
+k_EMsgGCUnwrapGiftResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCSetItemStyle_DEPRECATED: EGCItemMsg
+k_EMsgGCUsedClaimCodeItem_DEPRECATED: EGCItemMsg
+k_EMsgGCSortItems: EGCItemMsg
+k_EMsgGC_RevolvingLootList_DEPRECATED: EGCItemMsg
+k_EMsgGCLookupAccount_DEPRECATED: EGCItemMsg
+k_EMsgGCLookupAccountResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCLookupAccountName_DEPRECATED: EGCItemMsg
+k_EMsgGCLookupAccountNameResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCUpdateItemSchema: EGCItemMsg
+k_EMsgGCRemoveCustomTexture_DEPRECATED: EGCItemMsg
+k_EMsgGCRemoveCustomTextureResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCRemoveMakersMark_DEPRECATED: EGCItemMsg
+k_EMsgGCRemoveMakersMarkResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCRemoveUniqueCraftIndex_DEPRECATED: EGCItemMsg
+k_EMsgGCRemoveUniqueCraftIndexResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCSaxxyBroadcast: EGCItemMsg
+k_EMsgGCBackpackSortFinished: EGCItemMsg
+k_EMsgGCCollectItem_DEPRECATED: EGCItemMsg
+k_EMsgGCItemAcknowledged__DEPRECATED: EGCItemMsg
+k_EMsgGC_ReportAbuse: EGCItemMsg
+k_EMsgGC_ReportAbuseResponse: EGCItemMsg
+k_EMsgGCNameItemNotification: EGCItemMsg
+k_EMsgGCApplyConsumableEffects_DEPRECATED: EGCItemMsg
+k_EMsgGCConsumableExhausted: EGCItemMsg
+k_EMsgGCShowItemsPickedUp: EGCItemMsg
+k_EMsgGCClientDisplayNotification_DEPRECATED: EGCItemMsg
+k_EMsgGCApplyStrangePart_DEPRECATED: EGCItemMsg
+k_EMsgGC_IncrementKillCountAttribute: EGCItemMsg
+k_EMsgGC_IncrementKillCountResponse: EGCItemMsg
+k_EMsgGCApplyPennantUpgrade_DEPRECATED: EGCItemMsg
+k_EMsgGCSetItemPositions: EGCItemMsg
+k_EMsgGCApplyEggEssence_DEPRECATED: EGCItemMsg
+k_EMsgGCNameEggEssenceResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCPaintKitItem_DEPRECATED: EGCItemMsg
+k_EMsgGCPaintKitBaseItem_DEPRECATED: EGCItemMsg
+k_EMsgGCPaintKitItemResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCGiftedItems: EGCItemMsg
+k_EMsgGCUnlockItemStyle_DEPRECATED: EGCItemMsg
+k_EMsgGCUnlockItemStyleResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCApplySticker: EGCItemMsg
+k_EMsgGCItemAcknowledged: EGCItemMsg
+k_EMsgGCStatTrakSwap: EGCItemMsg
+k_EMsgGCUserTrackTimePlayedConsecutively: EGCItemMsg
+k_EMsgGCItemCustomizationNotification: EGCItemMsg
+k_EMsgGCModifyItemAttribute: EGCItemMsg
+k_EMsgGCCasketItemAdd: EGCItemMsg
+k_EMsgGCCasketItemExtract: EGCItemMsg
+k_EMsgGCCasketItemLoadContents: EGCItemMsg
+k_EMsgGCServerBrowser_FavoriteServer_DEPRECATED: EGCItemMsg
+k_EMsgGCServerBrowser_BlacklistServer_DEPRECATED: EGCItemMsg
+k_EMsgGCServerRentalsBase_DEPRECATED: EGCItemMsg
+k_EMsgGCItemPreviewCheckStatus_DEPRECATED: EGCItemMsg
+k_EMsgGCItemPreviewStatusResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCItemPreviewRequest_DEPRECATED: EGCItemMsg
+k_EMsgGCItemPreviewRequestResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCItemPreviewExpire_DEPRECATED: EGCItemMsg
+k_EMsgGCItemPreviewExpireNotification_DEPRECATED: EGCItemMsg
+k_EMsgGCItemPreviewItemBoughtNotification_DEPRECATED: EGCItemMsg
+k_EMsgGCDev_NewItemRequest: EGCItemMsg
+k_EMsgGCDev_NewItemRequestResponse: EGCItemMsg
+k_EMsgGCDev_PaintKitDropItem_DEPRECATED: EGCItemMsg
+k_EMsgGCDev_SchemaReservationRequest: EGCItemMsg
+k_EMsgGCStoreGetUserData: EGCItemMsg
+k_EMsgGCStoreGetUserDataResponse: EGCItemMsg
+k_EMsgGCStorePurchaseInit_DEPRECATED: EGCItemMsg
+k_EMsgGCStorePurchaseInitResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCStorePurchaseFinalize: EGCItemMsg
+k_EMsgGCStorePurchaseFinalizeResponse: EGCItemMsg
+k_EMsgGCStorePurchaseCancel: EGCItemMsg
+k_EMsgGCStorePurchaseCancelResponse: EGCItemMsg
+k_EMsgGCStorePurchaseQueryTxn_DEPRECATED: EGCItemMsg
+k_EMsgGCStorePurchaseQueryTxnResponse_DEPRECATED: EGCItemMsg
+k_EMsgGCStorePurchaseInit: EGCItemMsg
+k_EMsgGCStorePurchaseInitResponse: EGCItemMsg
+k_EMsgGCBannedWordListRequest: EGCItemMsg
+k_EMsgGCBannedWordListResponse: EGCItemMsg
+k_EMsgGCToGCBannedWordListBroadcast: EGCItemMsg
+k_EMsgGCToGCBannedWordListUpdated: EGCItemMsg
+k_EMsgGCToGCDirtySDOCache: EGCItemMsg
+k_EMsgGCToGCDirtyMultipleSDOCache: EGCItemMsg
+k_EMsgGCToGCUpdateSQLKeyValue: EGCItemMsg
+k_EMsgGCToGCIsTrustedServer: EGCItemMsg
+k_EMsgGCToGCIsTrustedServerResponse: EGCItemMsg
+k_EMsgGCToGCBroadcastConsoleCommand: EGCItemMsg
+k_EMsgGCServerVersionUpdated: EGCItemMsg
+k_EMsgGCToGCWebAPIAccountChanged: EGCItemMsg
+k_EMsgGCRequestAnnouncements: EGCItemMsg
+k_EMsgGCRequestAnnouncementsResponse: EGCItemMsg
+k_EMsgGCRequestPassportItemGrant: EGCItemMsg
+k_EMsgGCClientVersionUpdated: EGCItemMsg
+k_EMsgGCRecurringSubscriptionStatus: EGCItemMsg
+k_EMsgGCAdjustEquipSlotsManual: EGCItemMsg
+k_EMsgGCAdjustEquipSlotsShuffle: EGCItemMsg
+k_EMsgGCOpenCrate: EGCItemMsg
+k_EMsgGCAcknowledgeRentalExpiration: EGCItemMsg
+k_EMsgGCVolatileItemLoadContents: EGCItemMsg
+k_EGCMsgResponseOK: EGCMsgResponse
+k_EGCMsgResponseDenied: EGCMsgResponse
+k_EGCMsgResponseServerError: EGCMsgResponse
+k_EGCMsgResponseTimeout: EGCMsgResponse
+k_EGCMsgResponseInvalid: EGCMsgResponse
+k_EGCMsgResponseNoMatch: EGCMsgResponse
+k_EGCMsgResponseUnknownError: EGCMsgResponse
+k_EGCMsgResponseNotLoggedOn: EGCMsgResponse
+k_EGCMsgFailedToCreate: EGCMsgResponse
+k_EGCMsgLimitExceeded: EGCMsgResponse
+k_EGCMsgCommitUnfinalized: EGCMsgResponse
+k_EGCItemCustomizationNotification_NameItem: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_UnlockCrate: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_XRayItemReveal: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_XRayItemClaim: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_CasketTooFull: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_CasketContents: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_CasketAdded: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_CasketRemoved: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_CasketInvFull: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_NameBaseItem: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_RemoveItemName: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_RemoveSticker: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_ExtractSticker: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_EncapsulateSticker: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_ApplySticker: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_StatTrakSwap: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_RemovePatch: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_ApplyPatch: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_ApplyKeychain: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_RemoveKeychain: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_ActivateFanToken: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_ActivateOperationCoin: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_GraffitiUnseal: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_GenerateSouvenir: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_ClientRedeemMissionReward: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_ClientRedeemFreeReward: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_XpShopUseTicket: EGCItemCustomizationNotification
+k_EGCItemCustomizationNotification_XpShopAckTracks: EGCItemCustomizationNotification
+
+class CMsgGCGiftedItems(_message.Message):
+    __slots__ = ("accountid", "giftdefindex", "max_gifts_possible", "num_eligible_recipients", "recipients_accountids")
+    ACCOUNTID_FIELD_NUMBER: _ClassVar[int]
+    GIFTDEFINDEX_FIELD_NUMBER: _ClassVar[int]
+    MAX_GIFTS_POSSIBLE_FIELD_NUMBER: _ClassVar[int]
+    NUM_ELIGIBLE_RECIPIENTS_FIELD_NUMBER: _ClassVar[int]
+    RECIPIENTS_ACCOUNTIDS_FIELD_NUMBER: _ClassVar[int]
+    accountid: int
+    giftdefindex: int
+    max_gifts_possible: int
+    num_eligible_recipients: int
+    recipients_accountids: _containers.RepeatedScalarFieldContainer[int]
+    def __init__(self, accountid: _Optional[int] = ..., giftdefindex: _Optional[int] = ..., max_gifts_possible: _Optional[int] = ..., num_eligible_recipients: _Optional[int] = ..., recipients_accountids: _Optional[_Iterable[int]] = ...) -> None: ...
+
+class CMsgGCDev_SchemaReservationRequest(_message.Message):
+    __slots__ = ("schema_typename", "instance_name", "context", "id")
+    SCHEMA_TYPENAME_FIELD_NUMBER: _ClassVar[int]
+    INSTANCE_NAME_FIELD_NUMBER: _ClassVar[int]
+    CONTEXT_FIELD_NUMBER: _ClassVar[int]
+    ID_FIELD_NUMBER: _ClassVar[int]
+    schema_typename: str
+    instance_name: str
+    context: int
+    id: int
+    def __init__(self, schema_typename: _Optional[str] = ..., instance_name: _Optional[str] = ..., context: _Optional[int] = ..., id: _Optional[int] = ...) -> None: ...
+
+class CMsgCasketItem(_message.Message):
+    __slots__ = ("casket_item_id", "item_item_id")
+    CASKET_ITEM_ID_FIELD_NUMBER: _ClassVar[int]
+    ITEM_ITEM_ID_FIELD_NUMBER: _ClassVar[int]
+    casket_item_id: int
+    item_item_id: int
+    def __init__(self, casket_item_id: _Optional[int] = ..., item_item_id: _Optional[int] = ...) -> None: ...
+
+class CMsgGCUserTrackTimePlayedConsecutively(_message.Message):
+    __slots__ = ("state",)
+    STATE_FIELD_NUMBER: _ClassVar[int]
+    state: int
+    def __init__(self, state: _Optional[int] = ...) -> None: ...
+
+class CMsgGCItemCustomizationNotification(_message.Message):
+    __slots__ = ("item_id", "request", "extra_data")
+    ITEM_ID_FIELD_NUMBER: _ClassVar[int]
+    REQUEST_FIELD_NUMBER: _ClassVar[int]
+    EXTRA_DATA_FIELD_NUMBER: _ClassVar[int]
+    item_id: _containers.RepeatedScalarFieldContainer[int]
+    request: int
+    extra_data: _containers.RepeatedScalarFieldContainer[int]
+    def __init__(self, item_id: _Optional[_Iterable[int]] = ..., request: _Optional[int] = ..., extra_data: _Optional[_Iterable[int]] = ...) -> None: ...
